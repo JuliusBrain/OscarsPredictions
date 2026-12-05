@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-12-05",
  "tmdb_enabled": true,
  "films": {
   "american-doctor": {
@@ -29,10 +29,22 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "artificial": {
-   "estimate": null,
+   "estimate": {
+    "rent_buy": [
+     "2027-03-22",
+     "2027-05-06"
+    ],
+    "streaming": [
+     "2027-05-06",
+     "2027-08-04"
+    ],
+    "basis": "Typical gap after the Polish cinema release: rent/buy about 6 to 13 weeks, subscription streaming about 3 to 6 months.",
+    "basis_kind": "typical",
+    "hint": null
+   },
    "tmdb_id": 1492198,
    "tmdb_title": "Artificial",
    "tmdb_release_date": "2026-12-25",
@@ -46,7 +58,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "avengers-doomsday": {
    "estimate": {
@@ -75,7 +87,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "behemoth": {
    "estimate": {
@@ -104,7 +116,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "being-heumann": {
    "tmdb_id": 1050981,
@@ -142,7 +154,7 @@
     "country": "AR"
    },
    "pl_digital": "2026-11-13",
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "disclosure-day": {
    "estimate": {
@@ -191,7 +203,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "dune-part-three": {
    "estimate": {
@@ -220,21 +232,24 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "ebenezer-a-christmas-carol": {
    "estimate": {
     "rent_buy": [
-     "2026-12-28",
-     "2027-02-11"
+     "2026-12-29",
+     "2027-01-28"
     ],
     "streaming": [
      "2027-02-11",
      "2027-05-12"
     ],
-    "basis": "Typical gap after the Polish cinema release: rent/buy about 6 to 13 weeks, subscription streaming about 3 to 6 months.",
-    "basis_kind": "typical",
-    "hint": null
+    "basis": "A digital release is already dated 2026-12-29 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-12-29",
+     "country": "US"
+    }
    },
    "tmdb_id": 1567605,
    "tmdb_title": "Ebenezer",
@@ -247,9 +262,12 @@
     "free": []
    },
    "link": null,
-   "digital_hint": null,
+   "digital_hint": {
+    "date": "2026-12-29",
+    "country": "US"
+   },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "elsinore": {
    "estimate": {
@@ -278,7 +296,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "fjord": {
    "estimate": {
@@ -313,22 +331,25 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "i-play-rocky": {
    "tmdb_id": 1286656,
    "estimate": {
     "rent_buy": [
-     "2027-01-04",
-     "2027-02-18"
+     "2026-12-15",
+     "2027-01-14"
     ],
     "streaming": [
      "2027-02-18",
      "2027-05-19"
     ],
-    "basis": "Typical gap after the Polish cinema release: rent/buy about 6 to 13 weeks, subscription streaming about 3 to 6 months.",
-    "basis_kind": "typical",
-    "hint": null
+    "basis": "A digital release is already dated 2026-12-15 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-12-15",
+     "country": "US"
+    }
    },
    "tmdb_title": "I Play Rocky",
    "tmdb_release_date": "2026-11-06",
@@ -340,9 +361,12 @@
     "free": []
    },
    "link": null,
-   "digital_hint": null,
+   "digital_hint": {
+    "date": "2026-12-15",
+    "country": "US"
+   },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "iron-boy": {
    "estimate": {
@@ -371,7 +395,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "la-bola-negra": {
    "estimate": {
@@ -406,7 +430,7 @@
     "country": "CA"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "maserati-the-brothers": {
    "estimate": null,
@@ -423,7 +447,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "michael": {
    "estimate": {
@@ -475,7 +499,7 @@
     "country": "DE"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "minotaur": {
    "estimate": {
@@ -504,7 +528,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "musk": {
    "estimate": {
@@ -539,21 +563,24 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "naza": {
    "estimate": {
     "rent_buy": [
      "2026-12-07",
-     "2027-01-21"
+     "2027-01-06"
     ],
     "streaming": [
      "2027-01-21",
      "2027-04-21"
     ],
-    "basis": "Typical gap after the Polish cinema release: rent/buy about 6 to 13 weeks, subscription streaming about 3 to 6 months.",
-    "basis_kind": "typical",
-    "hint": null
+    "basis": "A digital release is already dated 2026-12-07 in GB; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-12-07",
+     "country": "GB"
+    }
    },
    "tmdb_id": 1755291,
    "tmdb_title": "NAZA",
@@ -566,9 +593,12 @@
     "free": []
    },
    "link": null,
-   "digital_hint": null,
+   "digital_hint": {
+    "date": "2026-12-07",
+    "country": "GB"
+   },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "obsession": {
    "estimate": {
@@ -597,7 +627,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "once-upon-a-time-in-harlem": {
    "estimate": null,
@@ -614,7 +644,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "one-in-a-million": {
    "estimate": {
@@ -649,7 +679,7 @@
     "country": "DE"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "possible-love": {
    "estimate": {
@@ -686,7 +716,7 @@
     "country": "AS"
    },
    "pl_digital": "2026-11-06",
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "project-hail-mary": {
    "estimate": {
@@ -737,7 +767,7 @@
     "country": "DE"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "ray-gunn": {
    "estimate": {
@@ -746,8 +776,8 @@
      "2027-01-17"
     ],
     "streaming": [
-     "2027-03-18",
-     "2027-06-16"
+     "2027-03-04",
+     "2027-06-02"
     ],
     "basis": "A digital release is already dated 2026-12-18 in AE; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
     "basis_kind": "digital",
@@ -772,10 +802,22 @@
     "country": "AE"
    },
    "pl_digital": "2026-12-18",
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "rehearsals-for-a-revolution": {
-   "estimate": null,
+   "estimate": {
+    "rent_buy": [
+     "2027-01-19",
+     "2027-03-05"
+    ],
+    "streaming": [
+     "2027-03-05",
+     "2027-06-03"
+    ],
+    "basis": "Typical gap after the Polish cinema release: rent/buy about 6 to 13 weeks, subscription streaming about 3 to 6 months.",
+    "basis_kind": "typical",
+    "hint": null
+   },
    "tmdb_id": 1666864,
    "tmdb_title": "Rehearsals for a Revolution",
    "tmdb_release_date": "2026-12-09",
@@ -789,7 +831,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "rose": {
    "estimate": {
@@ -818,7 +860,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "sense-and-sensibility": {
    "estimate": {
@@ -853,7 +895,7 @@
     "country": "GB"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "tangles": {
    "estimate": null,
@@ -870,7 +912,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "tender-loving-care": {
    "estimate": null,
@@ -887,7 +929,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "the-debut": {
    "estimate": {
@@ -916,7 +958,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "the-drama": {
    "tmdb_id": 1325734,
@@ -985,7 +1027,7 @@
     }
    },
    "tmdb_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "tmdb_release_date": "2026-11-24",
+   "tmdb_release_date": "2026-11-25",
    "providers": {
     "flatrate": [],
     "rent": [],
@@ -999,7 +1041,7 @@
     "country": "AR"
    },
    "pl_digital": "2026-12-23",
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "the-invite": {
    "estimate": {
@@ -1047,7 +1089,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "the-odyssey": {
    "estimate": {
@@ -1088,7 +1130,7 @@
     "country": "BR"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "the-only-living-pickpocket-in-new-york": {
    "estimate": null,
@@ -1105,7 +1147,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "toy-story-5": {
    "estimate": {
@@ -1154,7 +1196,7 @@
     "country": "RO"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "werwulf": {
    "estimate": {
@@ -1183,7 +1225,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "whalefall": {
    "estimate": {
@@ -1195,11 +1237,11 @@
      "2027-01-14",
      "2027-04-14"
     ],
-    "basis": "A digital release is already dated 2026-12-01 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis": "A digital release is already dated 2026-12-01 in RO; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
     "basis_kind": "digital",
     "hint": {
      "date": "2026-12-01",
-     "country": "US"
+     "country": "RO"
     }
    },
    "tmdb_id": 1255833,
@@ -1207,18 +1249,28 @@
    "tmdb_release_date": "2026-10-14",
    "providers": {
     "flatrate": [],
-    "rent": [],
-    "buy": [],
+    "rent": [
+     "Amazon Video",
+     "Pilot WP",
+     "Player",
+     "Premiery Canal+",
+     "Rakuten TV"
+    ],
+    "buy": [
+     "Amazon Video",
+     "Pilot WP",
+     "Rakuten TV"
+    ],
     "ads": [],
     "free": []
    },
-   "link": null,
+   "link": "https://www.themoviedb.org/movie/1255833-whalefall/watch?locale=PL",
    "digital_hint": {
     "date": "2026-12-01",
-    "country": "US"
+    "country": "RO"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "wicker": {
    "estimate": {
@@ -1253,7 +1305,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "wild-horse-nine": {
    "estimate": {
@@ -1282,7 +1334,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "wildwood": {
    "estimate": {
@@ -1317,7 +1369,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   },
   "wuthering-heights": {
    "estimate": {
@@ -1403,7 +1455,7 @@
     "country": "CA"
    },
    "pl_digital": null,
-   "checked": "2026-11-26"
+   "checked": "2026-12-05"
   }
  }
 }
