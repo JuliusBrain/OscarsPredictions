@@ -354,6 +354,97 @@
     return box;
   }
 
+  /* Precursors tab: a matrix (Oscar category x event) for the overview, then one card per event made of small category cards. */
+  var AW_MAIN = ['Best Picture', 'Directing', 'Actor', 'Actress', 'Supporting Actor', 'Supporting Actress', 'Original Screenplay', 'Adapted Screenplay', 'Screenplay'];
+  var AW_MORE = ['Animated Feature', 'International Feature', 'Documentary Feature'];
+  var AW_PERSON = { 'Directing': 1, 'Actor': 1, 'Actress': 1, 'Supporting Actor': 1, 'Supporting Actress': 1 };
+  var AW_WHO = { 'Directing': 1, 'Actor': 1, 'Actress': 1, 'Supporting Actor': 1, 'Supporting Actress': 1, 'Original Screenplay': 1, 'Adapted Screenplay': 1, 'Screenplay': 1 };
+  var AW_MINOR = /breakthrough|debut|young|ensemble|tribute|stunt|casting|body of work|emerging|spotlight|hair|legacy|vanguard/i;
+
+  /* An entry reads "Person – Film as Role", "Film – People, director; ..." or "Film • Country": pull out the film and the people. */
+  function awSplit(e, oscar) {
+    var parts = e.text.split(/\s+[–—•]\s+/), film = '', who = '';
+    var known = (e.films && e.films[0]) || (e.film_id && registry.films[e.film_id] ? registry.films[e.film_id].name : '');
+    if (parts.length > 1) {
+      var idx = -1;
+      if (known) parts.forEach(function (p, i) { if (idx < 0 && p.toLowerCase().indexOf(known.toLowerCase()) === 0) idx = i; });
+      if (idx < 0) idx = AW_PERSON[oscar] ? 1 : 0;
+      film = parts[idx];
+      who = parts.filter(function (p, i) { return i !== idx; }).join(' · ');
+    } else film = parts[0];
+    film = film.replace(/\s+as\s+.+$/, '').replace(/\s*\(tie\)/i, '').trim();
+    who = who.replace(/\s+as\s+.+$/, '').replace(/,\s*(co-)?(directors?|producers?|writers?|screenwriters?)\b/gi, '').replace(/;\s*/g, ' · ').replace(/\s*\(tie\)/i, '').trim();
+    if (who.length > 64) who = who.slice(0, 61).replace(/[ ,·]+$/, '') + '…';
+    return { film: film, who: AW_WHO[oscar] ? who : '', tie: /\(tie\)/i.test(e.text) };
+  }
+  function awMine(e) { return !!e.film_id; }
+  function awSeen(e) { return !!(e.film_id && watched[e.film_id]); }
+
+  function awMainCats(ev, oscar) {
+    return (ev.categories || []).filter(function (c) { return c.oscar === oscar && !AW_MINOR.test(c.label); });
+  }
+
+  function awMatrix(evs) {
+    var box = document.getElementById('awardsmatrix');
+    box.textContent = '';
+    var live = evs.filter(function (e) { return e.status !== 'pending'; });
+    if (!live.length) return;
+    var rows = AW_MAIN.concat(AW_MORE).filter(function (o) { return live.some(function (ev) { return awMainCats(ev, o).length; }); });
+    var wrap = el('div', 'awmwrap'), table = el('table', 'awmatrix');
+    table.appendChild(el('caption', 'sr', t('awards.matrix')));
+    var hr = el('tr'); hr.appendChild(el('th', 'awm-corner', t('awards.matrixHead')));
+    live.forEach(function (ev) { var th = el('th', '', ev.short); th.scope = 'col'; th.title = ev.name; hr.appendChild(th); });
+    var thead = el('thead'); thead.appendChild(hr); table.appendChild(thead);
+    var tb = el('tbody');
+    rows.forEach(function (o) {
+      var tr = el('tr'), rh = el('th', '', cl(o)); rh.scope = 'row'; tr.appendChild(rh);
+      live.forEach(function (ev) {
+        var td = el('td'), cats = awMainCats(ev, o);
+        if (!cats.length) { td.appendChild(el('span', 'awnone', '–')); tr.appendChild(td); return; }
+        cats.forEach(function (c) {
+          var wins = c.entries.filter(function (e) { return e.winner; });
+          if (wins.length) {
+            wins.forEach(function (e) {
+              var p = awSplit(e, o), main = AW_PERSON[o] && p.who ? p.who : p.film, sub = AW_PERSON[o] && p.who ? p.film : '';
+              var d = el('div', 'awmwin' + (awMine(e) ? ' mine' : '') + (awSeen(e) ? ' seen' : ''));
+              d.appendChild(el('b', '', (awSeen(e) ? '✓ ' : '') + main));
+              if (sub) d.appendChild(el('span', '', sub));
+              td.appendChild(d);
+            });
+          } else {
+            var mine = c.entries.filter(awMine).length;
+            var d2 = el('div', 'awmnom');
+            d2.appendChild(el('span', '', t('awards.nominees', { n: c.entries.length })));
+            if (mine) d2.appendChild(el('b', '', t('awards.yours', { n: mine })));
+            td.appendChild(d2);
+          }
+        });
+        tr.appendChild(td);
+      });
+      tb.appendChild(tr);
+    });
+    table.appendChild(tb); wrap.appendChild(table); box.appendChild(wrap);
+  }
+
+  function awCard(c) {
+    var entries = c.entries.filter(function (e) { return !state.awardsTracked || awMine(e); });
+    if (!entries.length) return null;
+    var card = el('section', 'awcat');
+    card.appendChild(el('h4', '', c.label.replace(/^Best\s+/i, '').replace(/^Outstanding Performance by an?\s+/i, '').replace(/:$/, '')));
+    entries.slice().sort(function (a, b) { return (b.winner ? 1 : 0) - (a.winner ? 1 : 0); }).forEach(function (e) {
+      var p = awSplit(e, c.oscar), main = AW_PERSON[c.oscar] && p.who ? p.who : p.film, sub = AW_PERSON[c.oscar] && p.who ? p.film : p.who;
+      var row = el('div', 'awrow' + (e.winner ? ' win' : '') + (awMine(e) ? ' mine' : '') + (awSeen(e) ? ' seen' : ''));
+      row.title = e.text;
+      var line = el('span', 'awl');
+      line.appendChild(el('b', '', (awSeen(e) ? '✓ ' : '') + main));
+      if (sub) line.appendChild(el('span', 'aws', sub));
+      row.appendChild(line);
+      if (e.winner) row.appendChild(el('span', 'tag', t(p.tie ? 'awards.tie' : 'tag.winner')));
+      card.appendChild(row);
+    });
+    return card;
+  }
+
   function renderAwards() {
     var box = document.getElementById('awardslist');
     if (!box) return;
@@ -362,39 +453,42 @@
     tog.textContent = t('awards.tracked');
     tog.setAttribute('aria-pressed', String(state.awardsTracked));
     var evs = (precursors.events || []).slice().sort(function (a, b) { return a.order - b.order; });
+    document.getElementById('awardslegend').textContent = t('awards.legend');
+    awMatrix(evs);
     if (!evs.length) { box.appendChild(el('div', 'none', t('awards.none'))); return; }
-    evs.forEach(function (ev) {
-      var det = el('details', 'awardev' + (ev.status === 'pending' ? ' pending' : ''));
-      if (ev.status !== 'pending') det.open = true;
+    evs.filter(function (ev) { return ev.status !== 'pending'; }).forEach(function (ev) {
+      var det = el('details', 'awev');
+      det.open = true;
       var sum = el('summary', '');
       sum.appendChild(el('b', '', ev.name));
-      sum.appendChild(el('span', 'awardst ' + ev.status, t('awards.status.' + ev.status)));
+      sum.appendChild(el('span', 'awpill ' + ev.status, t('awards.status.' + ev.status)));
+      if (ev.stale) sum.appendChild(el('span', 'awpill stale', t('awards.staleShort')));
       det.appendChild(sum);
-      if (ev.status === 'pending') det.appendChild(el('p', 'psub', t('awards.pending')));
-      if (ev.stale) det.appendChild(el('p', 'psub', t('awards.stale')));
-      (ev.categories || []).forEach(function (c) {
-        var entries = c.entries.filter(function (e) { return !state.awardsTracked || e.film_id; });
-        if (!c.oscar || !entries.length) return;
-        var card = el('div', 'awardcat');
-        card.appendChild(el('h4', '', c.label));
-        var ul = el('ul');
-        entries.forEach(function (e) {
-          var li = el('li', (e.winner ? 'win' : '') + (e.film_id ? ' tracked' : ''));
-          var txt = e.film_id && registry.films[e.film_id] ? e.text : e.text;
-          if (e.film_id && watched[e.film_id]) txt = '✓ ' + txt;
-          li.appendChild(el('span', '', txt));
-          if (e.winner) li.appendChild(el('span', 'tag', t('tag.winner')));
-          ul.appendChild(li);
-        });
-        card.appendChild(ul);
-        det.appendChild(card);
-      });
+      var cats = (ev.categories || []).filter(function (c) { return c.oscar; });
+      var main = cats.filter(function (c) { return AW_MAIN.indexOf(c.oscar) >= 0 && !AW_MINOR.test(c.label); });
+      var more = cats.filter(function (c) { return main.indexOf(c) < 0; });
+      main.sort(function (a, b) { return AW_MAIN.indexOf(a.oscar) - AW_MAIN.indexOf(b.oscar); });
+      function grid(list) {
+        var g = el('div', 'awgrid');
+        list.forEach(function (c) { var k = awCard(c); if (k) g.appendChild(k); });
+        return g.firstChild ? g : null;
+      }
+      var g1 = grid(main);
+      if (g1) det.appendChild(g1);
+      var g2 = grid(more);
+      if (g2) {
+        var mo = el('details', 'awmore'); mo.appendChild(el('summary', '', t('awards.more', { n: g2.childNodes.length }))); mo.appendChild(g2);
+        det.appendChild(mo);
+      }
+      if (!g1 && !g2) det.appendChild(el('p', 'psub', t('awards.noneTracked')));
       if (ev.url) {
-        var a = el('a', 'psub', t('awards.source')); a.href = ev.url; a.target = '_blank'; a.rel = 'noopener';
+        var a = el('a', 'awsrc', t('awards.source')); a.href = ev.url; a.target = '_blank'; a.rel = 'noopener';
         det.appendChild(a);
       }
       box.appendChild(det);
     });
+    var waiting = evs.filter(function (ev) { return ev.status === 'pending'; });
+    if (waiting.length) box.appendChild(el('p', 'awwait', t('awards.waiting', { list: waiting.map(function (e) { return e.short; }).join(', ') })));
   }
 
   function filmRow(f) {
