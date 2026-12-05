@@ -1,16 +1,1105 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-05",
  "events": [
   {
    "id": "nbr",
    "name": "National Board of Review",
    "short": "NBR",
    "order": 1,
-   "status": "pending",
-   "source": null,
-   "page": null,
-   "url": null,
-   "categories": [],
+   "status": "winners",
+   "source": "wikipedia",
+   "page": "National Board of Review Awards 2026",
+   "url": "https://en.wikipedia.org/wiki/National_Board_of_Review_Awards_2026",
+   "categories": [
+    {
+     "label": "Project Hail Mary",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Club Kid",
+       "films": [
+        "Club Kid"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "The Further Mis-Adventures of Cliff Booth",
+       "films": [
+        "The Further Mis-Adventures of Cliff Booth"
+       ],
+       "winner": true,
+       "film_id": "the-further-mis-adventures-of-cliff-booth"
+      },
+      {
+       "text": "Heart of the Beast",
+       "films": [
+        "Heart of the Beast"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "I Play Rocky",
+       "films": [
+        "I Play Rocky"
+       ],
+       "winner": true,
+       "film_id": "i-play-rocky"
+      },
+      {
+       "text": "The Odyssey",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": true,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Paper Tiger",
+       "films": [
+        "Paper Tiger"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "Tender Loving Care",
+       "films": [
+        "Tender Loving Care"
+       ],
+       "winner": true,
+       "film_id": "tender-loving-care"
+      },
+      {
+       "text": "Wild Horse Nine",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": true,
+       "film_id": "wild-horse-nine"
+      },
+      {
+       "text": "You Can See Everything",
+       "films": [
+        "You Can See Everything"
+       ],
+       "winner": true,
+       "film_id": "you-can-see-everything"
+      }
+     ]
+    },
+    {
+     "label": "Best Film:",
+     "oscar": "Best Picture",
+     "entries": [
+      {
+       "text": "Project Hail Mary",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": true,
+       "film_id": "project-hail-mary"
+      }
+     ]
+    },
+    {
+     "label": "Best Director:",
+     "oscar": "Directing",
+     "entries": [
+      {
+       "text": "Phil Lord and Christopher Miller – Project Hail Mary",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": true,
+       "film_id": "project-hail-mary"
+      }
+     ]
+    },
+    {
+     "label": "Best Actor:",
+     "oscar": "Actor",
+     "entries": [
+      {
+       "text": "John Malkovich – Wild Horse Nine",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": true,
+       "film_id": "wild-horse-nine"
+      }
+     ]
+    },
+    {
+     "label": "Best Actress:",
+     "oscar": "Actress",
+     "entries": [
+      {
+       "text": "Sandra Hüller – Rose",
+       "films": [
+        "Rose"
+       ],
+       "winner": true,
+       "film_id": "rose"
+      }
+     ]
+    },
+    {
+     "label": "Best Supporting Actor:",
+     "oscar": "Supporting Actor",
+     "entries": [
+      {
+       "text": "Steve Buscemi – Wild Horse Nine",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": true,
+       "film_id": "wild-horse-nine"
+      }
+     ]
+    },
+    {
+     "label": "Best Supporting Actress:",
+     "oscar": "Supporting Actress",
+     "entries": [
+      {
+       "text": "Scarlett Johansson – Paper Tiger",
+       "films": [
+        "Paper Tiger"
+       ],
+       "winner": true,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Best Directorial Debut:",
+     "oscar": "Directing",
+     "entries": [
+      {
+       "text": "Jordan Firstman – Club Kid",
+       "films": [
+        "Club Kid"
+       ],
+       "winner": true,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Breakthrough Performance:",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Anthony Ippolito – I Play Rocky",
+       "films": [
+        "I Play Rocky"
+       ],
+       "winner": true,
+       "film_id": "i-play-rocky"
+      }
+     ]
+    },
+    {
+     "label": "Best Original Screenplay:",
+     "oscar": "Original Screenplay",
+     "entries": [
+      {
+       "text": "Martin McDonagh – Wild Horse Nine",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": true,
+       "film_id": "wild-horse-nine"
+      }
+     ]
+    },
+    {
+     "label": "Best Adapted Screenplay:",
+     "oscar": "Adapted Screenplay",
+     "entries": [
+      {
+       "text": "Drew Goddard – Project Hail Mary",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": true,
+       "film_id": "project-hail-mary"
+      }
+     ]
+    },
+    {
+     "label": "Best Animated Feature:",
+     "oscar": "Animated Feature",
+     "entries": [
+      {
+       "text": "Wildwood",
+       "films": [
+        "Wildwood"
+       ],
+       "winner": true,
+       "film_id": "wildwood"
+      }
+     ]
+    },
+    {
+     "label": "Best International Feature:",
+     "oscar": "International Feature",
+     "entries": [
+      {
+       "text": "Minotaur",
+       "films": [
+        "Minotaur"
+       ],
+       "winner": true,
+       "film_id": "minotaur"
+      }
+     ]
+    },
+    {
+     "label": "Best Documentary:",
+     "oscar": "Documentary Feature",
+     "entries": [
+      {
+       "text": "Once Upon a Time in Harlem",
+       "films": [
+        "Once Upon a Time in Harlem"
+       ],
+       "winner": true,
+       "film_id": "once-upon-a-time-in-harlem"
+      }
+     ]
+    },
+    {
+     "label": "Outstanding Achievement in Cinematography:",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Hoyte van Hoytema – The Odyssey",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": true,
+       "film_id": "the-odyssey"
+      }
+     ]
+    },
+    {
+     "label": "Outstanding Achievement in Stunt Artistry:",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "The Furious",
+       "films": [
+        "The Furious"
+       ],
+       "winner": true,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "NBR Freedom of Expression Award:",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "NAZA",
+       "films": [
+        "NAZA"
+       ],
+       "winner": true,
+       "film_id": "naza"
+      }
+     ]
+    },
+    {
+     "label": "William K. Everson Award for Film History:",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Sam Wasson – Frank Capra: A Life",
+       "films": [
+        "Frank Capra: A Life"
+       ],
+       "winner": true,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Minotaur",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "The Dreamed Adventure",
+       "films": [
+        "The Dreamed Adventure"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "Everytime",
+       "films": [
+        "Everytime"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "La Gradiva",
+       "films": [
+        "La Gradiva"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "Possible Love",
+       "films": [
+        "Possible Love"
+       ],
+       "winner": true,
+       "film_id": "possible-love"
+      },
+      {
+       "text": "Rose",
+       "films": [
+        "Rose"
+       ],
+       "winner": true,
+       "film_id": "rose"
+      }
+     ]
+    },
+    {
+     "label": "Once Upon a Time in Harlem",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "American Doctor",
+       "films": [
+        "American Doctor"
+       ],
+       "winner": true,
+       "film_id": "american-doctor"
+      },
+      {
+       "text": "Avedon",
+       "films": [
+        "Avedon"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "The History of Concrete",
+       "films": [
+        "The History of Concrete"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "One in a Million",
+       "films": [
+        "One in a Million"
+       ],
+       "winner": true,
+       "film_id": "one-in-a-million"
+      },
+      {
+       "text": "Rehearsals for a Revolution",
+       "films": [
+        "Rehearsals for a Revolution"
+       ],
+       "winner": true,
+       "film_id": "rehearsals-for-a-revolution"
+      }
+     ]
+    },
+    {
+     "label": "Top 10 Independent Films",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Blue Heron",
+       "films": [
+        "Blue Heron"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "The Christophers",
+       "films": [
+        "The Christophers"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "Late Fame",
+       "films": [
+        "Late Fame"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "Mile End Kicks",
+       "films": [
+        "Mile End Kicks"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "Mouse",
+       "films": [
+        "Mouse"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "The Only Living Pickpocket in New York",
+       "films": [
+        "The Only Living Pickpocket in New York"
+       ],
+       "winner": true,
+       "film_id": "the-only-living-pickpocket-in-new-york"
+      },
+      {
+       "text": "Teenage Sex and Death at Camp Miasma",
+       "films": [
+        "Teenage Sex and Death at Camp Miasma"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "Tuner",
+       "films": [
+        "Tuner"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "Union County",
+       "films": [
+        "Union County"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "Your Mother Your Mother Your Mother",
+       "films": [
+        "Your Mother Your Mother Your Mother"
+       ],
+       "winner": true,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Film year",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "1929",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1930",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1931",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1932",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1933",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1934",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1935",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1936",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1937",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1938",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1939",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1940",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1941",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1942",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1943",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1944",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1945",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1946",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1947",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1948",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1949",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1950",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1951",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1952",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1953",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1954",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1955",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1956",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1957",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1958",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1959",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1960",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1961",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1962",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1963",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1964",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1965",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1966",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1967",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1968",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1969",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1970",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1971",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1972",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1973",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1974",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1975",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1976",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1977",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1978",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1979",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1980",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1981",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1982",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1983",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1984",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1985",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1986",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1987",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1988",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1989",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1990",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1991",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1992",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1993",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1994",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1995",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1996",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1997",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1998",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "1999",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2000",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2001",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2002",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2003",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2004",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2005",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2006",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2007",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2008",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2009",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2010",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2011",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2012",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2013",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2014",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2015",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2016",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2017",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2018",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2019",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2020",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2021",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2022",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2023",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2024",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2025",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "2026",
+       "films": [],
+       "winner": true,
+       "film_id": null
+      }
+     ]
+    }
+   ],
    "stale": false
   },
   {
@@ -18,7 +1107,7 @@
    "name": "Gotham Awards",
    "short": "Gotham",
    "order": 2,
-   "status": "nominees",
+   "status": "winners",
    "source": "wikipedia",
    "page": "Gotham Independent Film Awards 2026",
    "url": "https://en.wikipedia.org/wiki/Gotham_Independent_Film_Awards_2026",
@@ -27,6 +1116,14 @@
      "label": "Best Feature",
      "oscar": "Best Picture",
      "entries": [
+      {
+       "text": "The Invite – Olivia Wilde, director; Ben Browning, Megan Ellison, David Permut, producers",
+       "films": [
+        "The Invite"
+       ],
+       "winner": true,
+       "film_id": "the-invite"
+      },
       {
        "text": "Clarissa – Arie Esiri, Chuko Esiri, directors; Arie Esiri, Chuko Esiri, Theresa Park, Nicholas Weinstock, producers",
        "films": [
@@ -58,14 +1155,6 @@
        ],
        "winner": false,
        "film_id": null
-      },
-      {
-       "text": "The Invite – Olivia Wilde, director; Ben Browning, Megan Ellison, David Permut, producers",
-       "films": [
-        "The Invite"
-       ],
-       "winner": false,
-       "film_id": "the-invite"
       },
       {
        "text": "Josephine – Beth de Araújo, director; Beth de Araújo, Josh Beirne-Golden, Gemma Chan, David Kaplan, Josh Peters, Jordan Rapaport, Mark H. Rapaport, Robina Riccitiello, Marina Stabile, Channing Tatum, Crystine Zhang, producers",
@@ -122,6 +1211,22 @@
      "oscar": "Directing",
      "entries": [
       {
+       "text": "Andrey Zvyagintsev – Minotaur (tie)",
+       "films": [
+        "Minotaur"
+       ],
+       "winner": true,
+       "film_id": "minotaur"
+      },
+      {
+       "text": "Jane Schoenbrun – Teenage Sex and Death at Camp Miasma (tie)",
+       "films": [
+        "Teenage Sex and Death at Camp Miasma"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
        "text": "Ryusuke Hamaguchi – All of a Sudden",
        "films": [
         "All of a Sudden"
@@ -133,22 +1238,6 @@
        "text": "Sandra Wollner – Everytime",
        "films": [
         "Everytime"
-       ],
-       "winner": false,
-       "film_id": null
-      },
-      {
-       "text": "Andrey Zvyagintsev – Minotaur",
-       "films": [
-        "Minotaur"
-       ],
-       "winner": false,
-       "film_id": "minotaur"
-      },
-      {
-       "text": "Jane Schoenbrun – Teenage Sex and Death at Camp Miasma",
-       "films": [
-        "Teenage Sex and Death at Camp Miasma"
        ],
        "winner": false,
        "film_id": null
@@ -167,6 +1256,14 @@
      "label": "Breakthrough Director",
      "oscar": "Directing",
      "entries": [
+      {
+       "text": "Marine Atlan – La Gradiva",
+       "films": [
+        "La Gradiva"
+       ],
+       "winner": true,
+       "film_id": null
+      },
       {
        "text": "Sophy Romvari – Blue Heron",
        "films": [
@@ -187,14 +1284,6 @@
        "text": "Aleshea Harris – Is God Is",
        "films": [
         "Is God Is"
-       ],
-       "winner": false,
-       "film_id": null
-      },
-      {
-       "text": "Marine Atlan – La Gradiva",
-       "films": [
-        "La Gradiva"
        ],
        "winner": false,
        "film_id": null
@@ -222,6 +1311,14 @@
      "oscar": "Original Screenplay",
      "entries": [
       {
+       "text": "Possible Love – Lee Chang-dong and Oh Jung-mi",
+       "films": [
+        "Possible Love"
+       ],
+       "winner": true,
+       "film_id": "possible-love"
+      },
+      {
        "text": "Everytime – Sandra Wollner",
        "films": [
         "Everytime"
@@ -236,14 +1333,6 @@
        ],
        "winner": false,
        "film_id": null
-      },
-      {
-       "text": "Possible Love – Lee Chang-dong and Oh Jung-mi",
-       "films": [
-        "Possible Love"
-       ],
-       "winner": false,
-       "film_id": "possible-love"
       },
       {
        "text": "Tender Loving Care – Mike Leigh",
@@ -268,17 +1357,17 @@
      "oscar": "Adapted Screenplay",
      "entries": [
       {
-       "text": "All of a Sudden – Ryusuke Hamaguchi",
-       "films": [
-        "All of a Sudden"
-       ],
-       "winner": false,
-       "film_id": null
-      },
-      {
        "text": "Clarissa – Chuko Esiri",
        "films": [
         "Clarissa"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "All of a Sudden – Ryusuke Hamaguchi",
+       "films": [
+        "All of a Sudden"
        ],
        "winner": false,
        "film_id": null
@@ -314,17 +1403,17 @@
      "oscar": "Documentary Feature",
      "entries": [
       {
-       "text": "Closure – Michal Marczak, director; Monika Braid, Rémi Grellety, Karolina Marczak, Michal Marczak, Katarzyna Szczerba, producers",
-       "films": [
-        "Closure"
-       ],
-       "winner": false,
-       "film_id": null
-      },
-      {
        "text": "A Fox Under a Pink Moon – Soraya Akhlaghi, Mehrdad Oskouei, directors; Siavash Jamali, Mehrdad Oskouei, producers",
        "films": [
         "A Fox Under a Pink Moon"
+       ],
+       "winner": true,
+       "film_id": null
+      },
+      {
+       "text": "Closure – Michal Marczak, director; Monika Braid, Rémi Grellety, Karolina Marczak, Michal Marczak, Katarzyna Szczerba, producers",
+       "films": [
+        "Closure"
        ],
        "winner": false,
        "film_id": null
@@ -360,17 +1449,25 @@
      "oscar": "International Feature",
      "entries": [
       {
-       "text": "All of a Sudden – Ryusuke Hamaguchi, director; Julien Deris, David Gauquié, Kosuke Oshida, Yuji Sadai, producers",
+       "text": "Ben'Imana – Marie Clémentine Dusabejambo, director; Samantha Biffot, Pierre-Adrien Ceccaldi, Marie Clémentine Dusabejambo, Marie Epiphanie Uwayezu, producers (tie)",
        "films": [
-        "All of a Sudden"
+        "Ben'Imana"
        ],
-       "winner": false,
+       "winner": true,
        "film_id": null
       },
       {
-       "text": "Ben'Imana – Marie Clémentine Dusabejambo, director; Samantha Biffot, Pierre-Adrien Ceccaldi, Marie Clémentine Dusabejambo, Marie Epiphanie Uwayezu, producers",
+       "text": "Possible Love – Lee Chang-dong, director; Lee Joon-dong, Lee Chang-dong, David Levine, Chadwick Prichard, producers (tie)",
        "films": [
-        "Ben'Imana"
+        "Possible Love"
+       ],
+       "winner": true,
+       "film_id": "possible-love"
+      },
+      {
+       "text": "All of a Sudden – Ryusuke Hamaguchi, director; Julien Deris, David Gauquié, Kosuke Oshida, Yuji Sadai, producers",
+       "films": [
+        "All of a Sudden"
        ],
        "winner": false,
        "film_id": null
@@ -424,14 +1521,6 @@
        "film_id": "minotaur"
       },
       {
-       "text": "Possible Love – Lee Chang-dong, director; Lee Joon-dong, Lee Chang-dong, David Levine, Chadwick Prichard, producers",
-       "films": [
-        "Possible Love"
-       ],
-       "winner": false,
-       "film_id": "possible-love"
-      },
-      {
        "text": "Tender Loving Care – Mike Leigh, director; Georgina Lowe, producer",
        "films": [
         "Tender Loving Care"
@@ -445,6 +1534,22 @@
      "label": "Outstanding Lead Performance",
      "oscar": null,
      "entries": [
+      {
+       "text": "John Malkovich – Wild Horse Nine as Chris Carlisle (tie)",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": true,
+       "film_id": "wild-horse-nine"
+      },
+      {
+       "text": "Julianne Moore – The Debut as Mona Friedman (tie)",
+       "films": [
+        "The Debut"
+       ],
+       "winner": true,
+       "film_id": "the-debut"
+      },
       {
        "text": "Mahershala Ali – Your Mother Your Mother Your Mother as Latif",
        "films": [
@@ -478,28 +1583,12 @@
        "film_id": null
       },
       {
-       "text": "John Malkovich – Wild Horse Nine as Chris Carlisle",
-       "films": [
-        "Wild Horse Nine"
-       ],
-       "winner": false,
-       "film_id": "wild-horse-nine"
-      },
-      {
        "text": "Ian McKellen – The Christophers as Julian Sklar",
        "films": [
         "The Christophers"
        ],
        "winner": false,
        "film_id": null
-      },
-      {
-       "text": "Julianne Moore – The Debut as Mona Friedman",
-       "films": [
-        "The Debut"
-       ],
-       "winner": false,
-       "film_id": "the-debut"
       },
       {
        "text": "Sophie Okonedo – Clarissa as Clarissa",
@@ -532,12 +1621,20 @@
      "oscar": null,
      "entries": [
       {
-       "text": "Tom Courtenay – Queen at Sea as Martin",
+       "text": "Tom Courtenay – Queen at Sea as Martin (tie)",
        "films": [
         "Queen at Sea"
        ],
-       "winner": false,
+       "winner": true,
        "film_id": null
+      },
+      {
+       "text": "Penélope Cruz – The Invite as Pina (tie)",
+       "films": [
+        "The Invite"
+       ],
+       "winner": true,
+       "film_id": "the-invite"
       },
       {
        "text": "Esmé Creed-Miles – Sense and Sensibility as Marianne Dashwood",
@@ -546,14 +1643,6 @@
        ],
        "winner": false,
        "film_id": "sense-and-sensibility"
-      },
-      {
-       "text": "Penélope Cruz – The Invite as Pina",
-       "films": [
-        "The Invite"
-       ],
-       "winner": false,
-       "film_id": "the-invite"
       },
       {
        "text": "Adam Driver – Paper Tiger as Gary Pearl",
@@ -622,7 +1711,7 @@
        "films": [
         "Your Mother Your Mother Your Mother"
        ],
-       "winner": false,
+       "winner": true,
        "film_id": null
       },
       {
@@ -664,20 +1753,20 @@
      "oscar": null,
      "entries": [
       {
+       "text": "La bola negra",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": true,
+       "film_id": "la-bola-negra"
+      },
+      {
        "text": "Backrooms",
        "films": [
         "Backrooms"
        ],
        "winner": false,
        "film_id": null
-      },
-      {
-       "text": "La bola negra",
-       "films": [
-        "La bola negra"
-       ],
-       "winner": false,
-       "film_id": "la-bola-negra"
       },
       {
        "text": "The Drama",
@@ -1211,11 +2300,1730 @@
    "name": "Critics' Choice Awards",
    "short": "Critics' Choice",
    "order": 5,
-   "status": "pending",
-   "source": null,
-   "page": null,
-   "url": null,
-   "categories": [],
+   "status": "nominees",
+   "source": "wikipedia",
+   "page": "32nd Critics' Choice Awards",
+   "url": "https://en.wikipedia.org/wiki/32nd_Critics%27_Choice_Awards",
+   "categories": [
+    {
+     "label": "Best Picture",
+     "oscar": "Best Picture",
+     "entries": [
+      {
+       "text": "Dune: Part Three",
+       "films": [
+        "Dune: Part Three"
+       ],
+       "winner": false,
+       "film_id": "dune-part-three"
+      },
+      {
+       "text": "Elsinore",
+       "films": [
+        "Elsinore"
+       ],
+       "winner": false,
+       "film_id": "elsinore"
+      },
+      {
+       "text": "I Play Rocky",
+       "films": [
+        "I Play Rocky"
+       ],
+       "winner": false,
+       "film_id": "i-play-rocky"
+      },
+      {
+       "text": "The Invite",
+       "films": [
+        "The Invite"
+       ],
+       "winner": false,
+       "film_id": "the-invite"
+      },
+      {
+       "text": "La bola negra",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
+      },
+      {
+       "text": "The Odyssey",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Possible Love",
+       "films": [
+        "Possible Love"
+       ],
+       "winner": false,
+       "film_id": "possible-love"
+      },
+      {
+       "text": "Project Hail Mary",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": false,
+       "film_id": "project-hail-mary"
+      },
+      {
+       "text": "Wild Horse Nine",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": false,
+       "film_id": "wild-horse-nine"
+      },
+      {
+       "text": "You Can See Everything",
+       "films": [
+        "You Can See Everything"
+       ],
+       "winner": false,
+       "film_id": "you-can-see-everything"
+      }
+     ]
+    },
+    {
+     "label": "Best Director",
+     "oscar": "Directing",
+     "entries": [
+      {
+       "text": "Javier Calvo and Javier Ambrossi – La bola negra",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
+      },
+      {
+       "text": "Nathan Fielder and Lance Oppenheim – You Can See Everything",
+       "films": [
+        "You Can See Everything"
+       ],
+       "winner": false,
+       "film_id": "you-can-see-everything"
+      },
+      {
+       "text": "Martin McDonagh – Wild Horse Nine",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": false,
+       "film_id": "wild-horse-nine"
+      },
+      {
+       "text": "Christopher Nolan – The Odyssey",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Denis Villeneuve – Dune: Part Three",
+       "films": [
+        "Dune: Part Three"
+       ],
+       "winner": false,
+       "film_id": "dune-part-three"
+      },
+      {
+       "text": "Olivia Wilde – The Invite",
+       "films": [
+        "The Invite"
+       ],
+       "winner": false,
+       "film_id": "the-invite"
+      }
+     ]
+    },
+    {
+     "label": "Best Actor",
+     "oscar": "Actor",
+     "entries": [
+      {
+       "text": "Matt Damon – The Odyssey as Odysseus",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Ryan Gosling – Project Hail Mary as Dr. Ryland Grace",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": false,
+       "film_id": "project-hail-mary"
+      },
+      {
+       "text": "Anthony Ippolito – I Play Rocky as Sylvester Stallone / Rocky Balboa",
+       "films": [
+        "I Play Rocky"
+       ],
+       "winner": false,
+       "film_id": "i-play-rocky"
+      },
+      {
+       "text": "John Malkovich – Wild Horse Nine as Chris Carlisle",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": false,
+       "film_id": "wild-horse-nine"
+      },
+      {
+       "text": "Andrew Scott – Elsinore as Ian Charleson",
+       "films": [
+        "Elsinore"
+       ],
+       "winner": false,
+       "film_id": "elsinore"
+      },
+      {
+       "text": "John Turturro – The Only Living Pickpocket in New York as Harry Lehman",
+       "films": [
+        "The Only Living Pickpocket in New York"
+       ],
+       "winner": false,
+       "film_id": "the-only-living-pickpocket-in-new-york"
+      }
+     ]
+    },
+    {
+     "label": "Best Actress",
+     "oscar": "Actress",
+     "entries": [
+      {
+       "text": "Emily Blunt – Disclosure Day as Margaret Fairchild",
+       "films": [
+        "Disclosure Day"
+       ],
+       "winner": false,
+       "film_id": "disclosure-day"
+      },
+      {
+       "text": "Sandra Hüller – Rose as Rose",
+       "films": [
+        "Rose"
+       ],
+       "winner": false,
+       "film_id": "rose"
+      },
+      {
+       "text": "Jeon Do-yeon – Possible Love as Ahn Mi-ok",
+       "films": [
+        "Possible Love"
+       ],
+       "winner": false,
+       "film_id": "possible-love"
+      },
+      {
+       "text": "Julianne Moore – The Debut as Mona Friedman",
+       "films": [
+        "The Debut"
+       ],
+       "winner": false,
+       "film_id": "the-debut"
+      },
+      {
+       "text": "Inde Navarrette – Obsession as Nikki Freeman",
+       "films": [
+        "Obsession"
+       ],
+       "winner": false,
+       "film_id": "obsession"
+      },
+      {
+       "text": "Olivia Wilde – The Invite as Angela",
+       "films": [
+        "The Invite"
+       ],
+       "winner": false,
+       "film_id": "the-invite"
+      }
+     ]
+    },
+    {
+     "label": "Best Supporting Actor",
+     "oscar": "Supporting Actor",
+     "entries": [
+      {
+       "text": "Andrew Garfield – Artificial as Sam Altman",
+       "films": [
+        "Artificial"
+       ],
+       "winner": false,
+       "film_id": "artificial"
+      },
+      {
+       "text": "Paul Giamatti – The Debut as Jerry Blankenbuehler",
+       "films": [
+        "The Debut"
+       ],
+       "winner": false,
+       "film_id": "the-debut"
+      },
+      {
+       "text": "Guitarricadelafuente – La bola negra as Sebastián",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
+      },
+      {
+       "text": "John Leguizamo – The Odyssey as Eumaeus",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Robert Pattinson – The Odyssey as Antinous",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Sam Rockwell – Wild Horse Nine as Lee Chesterfield",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": false,
+       "film_id": "wild-horse-nine"
+      }
+     ]
+    },
+    {
+     "label": "Best Supporting Actress",
+     "oscar": "Supporting Actress",
+     "entries": [
+      {
+       "text": "Penélope Cruz – The Invite as Pina",
+       "films": [
+        "The Invite"
+       ],
+       "winner": false,
+       "film_id": "the-invite"
+      },
+      {
+       "text": "Anne Hathaway – The Odyssey as Penelope",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Samantha Morton – The Odyssey as Circe",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Tao Okamoto – All of a Sudden as Mari Morisaki",
+       "films": [
+        "All of a Sudden"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Sophie Okonedo – Mouse as Helen Bell",
+       "films": [
+        "Mouse"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Amanda Seyfried – You Can See Everything as Elizabeth Holmes",
+       "films": [
+        "You Can See Everything"
+       ],
+       "winner": false,
+       "film_id": "you-can-see-everything"
+      }
+     ]
+    },
+    {
+     "label": "Best Young Actor/Actress",
+     "oscar": "Actress",
+     "entries": [
+      {
+       "text": "Reggie Absolom – Club Kid",
+       "films": [
+        "Club Kid"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Vanessa Ceban – Fjord",
+       "films": [
+        "Fjord"
+       ],
+       "winner": false,
+       "film_id": "fjord"
+      },
+      {
+       "text": "Katherine Mallen Kupferer – Mouse",
+       "films": [
+        "Mouse"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Mason Reeves – Josephine",
+       "films": [
+        "Josephine"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Alexa Swinton – Behemoth!",
+       "films": [
+        "Behemoth!"
+       ],
+       "winner": false,
+       "film_id": "behemoth"
+      },
+      {
+       "text": "Juliano Valdi – Michael",
+       "films": [
+        "Michael"
+       ],
+       "winner": false,
+       "film_id": "michael"
+      }
+     ]
+    },
+    {
+     "label": "Best Casting and Ensemble",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Being Heumann – Bernard Telsey and Adam Caldwell",
+       "films": [
+        "Being Heumann"
+       ],
+       "winner": false,
+       "film_id": "being-heumann"
+      },
+      {
+       "text": "Club Kid – Carmen Cuba",
+       "films": [
+        "Club Kid"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "I Play Rocky – Rick Montgomery",
+       "films": [
+        "I Play Rocky"
+       ],
+       "winner": false,
+       "film_id": "i-play-rocky"
+      },
+      {
+       "text": "La bola negra – Eva Leira and Yolanda Serrano",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
+      },
+      {
+       "text": "The Odyssey – John Papsidera",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Wild Horse Nine – Sarah Halley Finn",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": false,
+       "film_id": "wild-horse-nine"
+      }
+     ]
+    },
+    {
+     "label": "Best Original Screenplay",
+     "oscar": "Original Screenplay",
+     "entries": [
+      {
+       "text": "Curry Barker – Obsession",
+       "films": [
+        "Obsession"
+       ],
+       "winner": false,
+       "film_id": "obsession"
+      },
+      {
+       "text": "Jesse Eisenberg – The Debut",
+       "films": [
+        "The Debut"
+       ],
+       "winner": false,
+       "film_id": "the-debut"
+      },
+      {
+       "text": "Jordan Firstman – Club Kid",
+       "films": [
+        "Club Kid"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Peter Gamble – I Play Rocky",
+       "films": [
+        "I Play Rocky"
+       ],
+       "winner": false,
+       "film_id": "i-play-rocky"
+      },
+      {
+       "text": "Martin McDonagh – Wild Horse Nine",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": false,
+       "film_id": "wild-horse-nine"
+      },
+      {
+       "text": "Simon Rich – Artificial",
+       "films": [
+        "Artificial"
+       ],
+       "winner": false,
+       "film_id": "artificial"
+      }
+     ]
+    },
+    {
+     "label": "Best Adapted Screenplay",
+     "oscar": "Adapted Screenplay",
+     "entries": [
+      {
+       "text": "Javier Calvo, Javier Ambrossi and Alberto Conejero – La bola negra",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
+      },
+      {
+       "text": "Drew Goddard – Project Hail Mary",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": false,
+       "film_id": "project-hail-mary"
+      },
+      {
+       "text": "Ryusuke Hamaguchi and Léa Le Dimna – All of a Sudden",
+       "films": [
+        "All of a Sudden"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Will McCormack and Rashida Jones – The Invite",
+       "films": [
+        "The Invite"
+       ],
+       "winner": false,
+       "film_id": "the-invite"
+      },
+      {
+       "text": "Christopher Nolan – The Odyssey",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Denis Villeneuve and Brian K. Vaughan – Dune: Part Three",
+       "films": [
+        "Dune: Part Three"
+       ],
+       "winner": false,
+       "film_id": "dune-part-three"
+      }
+     ]
+    },
+    {
+     "label": "Best Cinematography",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Digger – Emmanuel Lubezki",
+       "films": [
+        "Digger"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Dune: Part Three – Linus Sandgren",
+       "films": [
+        "Dune: Part Three"
+       ],
+       "winner": false,
+       "film_id": "dune-part-three"
+      },
+      {
+       "text": "La bola negra – Gris Jordana",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
+      },
+      {
+       "text": "The Odyssey – Hoyte van Hoytema",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Project Hail Mary – Greig Fraser",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": false,
+       "film_id": "project-hail-mary"
+      },
+      {
+       "text": "Wildwood – Caleb Deschanel",
+       "films": [
+        "Wildwood"
+       ],
+       "winner": false,
+       "film_id": "wildwood"
+      }
+     ]
+    },
+    {
+     "label": "Best Editing",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Dune: Part Three – Joe Walker",
+       "films": [
+        "Dune: Part Three"
+       ],
+       "winner": false,
+       "film_id": "dune-part-three"
+      },
+      {
+       "text": "La bola negra – Alberto Gutiérrez",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
+      },
+      {
+       "text": "Obsession – Curry Barker",
+       "films": [
+        "Obsession"
+       ],
+       "winner": false,
+       "film_id": "obsession"
+      },
+      {
+       "text": "The Odyssey – Jennifer Lame",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Project Hail Mary – Joel Negron",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": false,
+       "film_id": "project-hail-mary"
+      },
+      {
+       "text": "You Can See Everything – Adam Locke-Norton",
+       "films": [
+        "You Can See Everything"
+       ],
+       "winner": false,
+       "film_id": "you-can-see-everything"
+      }
+     ]
+    },
+    {
+     "label": "Best Costume Design",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Dune: Part Three – Jacqueline West",
+       "films": [
+        "Dune: Part Three"
+       ],
+       "winner": false,
+       "film_id": "dune-part-three"
+      },
+      {
+       "text": "I Love Boosters – Shirley Kurata",
+       "films": [
+        "I Love Boosters"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "La bola negra – Ana López Cobos",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
+      },
+      {
+       "text": "The Odyssey – Ellen Mirojnick",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Wicker – András Dániel Tóth and Attila Godena-Juhász",
+       "films": [
+        "Wicker"
+       ],
+       "winner": false,
+       "film_id": "wicker"
+      },
+      {
+       "text": "Wuthering Heights – Jacqueline Durran",
+       "films": [
+        "Wuthering Heights"
+       ],
+       "winner": false,
+       "film_id": "wuthering-heights"
+      }
+     ]
+    },
+    {
+     "label": "Best Production Design",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Backrooms – Danny Vermette and Trevor Johnston",
+       "films": [
+        "Backrooms"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Digger – Dennis Gassner, Richard L. Johnson and Anna Pinnock",
+       "films": [
+        "Digger"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Dune: Part Three – Patrice Vermette and Shane Vieau",
+       "films": [
+        "Dune: Part Three"
+       ],
+       "winner": false,
+       "film_id": "dune-part-three"
+      },
+      {
+       "text": "The Odyssey – Ruth De Jong and Larry Dias",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Project Hail Mary – Charles Wood and John Bush",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": false,
+       "film_id": "project-hail-mary"
+      },
+      {
+       "text": "Wildwood – Nelson Lowry, Nick Mariana and Nikki Woolsey",
+       "films": [
+        "Wildwood"
+       ],
+       "winner": false,
+       "film_id": "wildwood"
+      }
+     ]
+    },
+    {
+     "label": "Best Score",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Behemoth! – Michael Abels, Emily Bear, Lukas Frank, Michael Giacchino, James Newton Howard, Henry Jackman, Nami Melumad, Brandon Roberts and Alan Silvestri",
+       "films": [
+        "Behemoth!"
+       ],
+       "winner": false,
+       "film_id": "behemoth"
+      },
+      {
+       "text": "Godzilla Minus Zero – Naoki Satō",
+       "films": [
+        "Godzilla Minus Zero"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "La bola negra – Raül Refree",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
+      },
+      {
+       "text": "The Odyssey – Ludwig Göransson",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Project Hail Mary – Daniel Pemberton",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": false,
+       "film_id": "project-hail-mary"
+      },
+      {
+       "text": "You Can See Everything – Ari Balouzian",
+       "films": [
+        "You Can See Everything"
+       ],
+       "winner": false,
+       "film_id": "you-can-see-everything"
+      }
+     ]
+    },
+    {
+     "label": "Best Song",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "\"Your God Is Sleeping\" (Lukas Frank) – Behemoth!",
+       "films": [
+        "Behemoth!"
+       ],
+       "winner": false,
+       "film_id": "behemoth"
+      },
+      {
+       "text": "\"This City May Have Chewed Me Up (But It Hasn't Spit Me Out)\" (Jesse Eisenberg) – The Debut",
+       "films": [
+        "The Debut"
+       ],
+       "winner": false,
+       "film_id": "the-debut"
+      },
+      {
+       "text": "\"La Nieve\" (Guitarricadelafuente and Raül Refree) – La bola negra",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
+      },
+      {
+       "text": "\"When I'm Home\" (Christopher Nolan, James Blake, Ludwig Göransson and Travis Scott) – The Odyssey",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "\"How to Write a Song Without You\" (Gary Clark and John Carney) – Power Ballad",
+       "films": [
+        "Power Ballad"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "\"I Knew It, I Knew You\" (Taylor Swift and Jack Antonoff) – Toy Story 5",
+       "films": [
+        "Toy Story 5"
+       ],
+       "winner": false,
+       "film_id": "toy-story-5"
+      }
+     ]
+    },
+    {
+     "label": "Best Hair and Makeup",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "28 Years Later: The Bone Temple – Flora Moody and John Nolan",
+       "films": [
+        "28 Years Later: The Bone Temple"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Digger – Kazu Hiro and Alessandro Bertolazzi",
+       "films": [
+        "Digger"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Dune: Part Three – Heike Merker, Love Larson and Eva von Bahr",
+       "films": [
+        "Dune: Part Three"
+       ],
+       "winner": false,
+       "film_id": "dune-part-three"
+      },
+      {
+       "text": "Michael – Bill Corso, Carla Joi Farmer and Christien Tinsley",
+       "films": [
+        "Michael"
+       ],
+       "winner": false,
+       "film_id": "michael"
+      },
+      {
+       "text": "The Odyssey – Luisa Abel, Gloria Casny, Conor O’Sullivan and Rox Hodenfield",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Wicker – Joe Dunckley and Sarah Rubano",
+       "films": [
+        "Wicker"
+       ],
+       "winner": false,
+       "film_id": "wicker"
+      }
+     ]
+    },
+    {
+     "label": "Best Sound",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Behemoth! – David Acord, Margit Pfeiffer, Chris Scarabosio, Steven A. Morrow, John Finklea and Dennis Sands",
+       "films": [
+        "Behemoth!"
+       ],
+       "winner": false,
+       "film_id": "behemoth"
+      },
+      {
+       "text": "Dune: Part Three – Gareth John, Richard King, Ron Bartlett, Doug Hemphill and Clint Bennett",
+       "films": [
+        "Dune: Part Three"
+       ],
+       "winner": false,
+       "film_id": "dune-part-three"
+      },
+      {
+       "text": "Godzilla Minus Zero – Natsuko Inoue and Hisafumi Takeuchi",
+       "films": [
+        "Godzilla Minus Zero"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "The Odyssey – Willie Burton, Craig Henighan, Gary A. Rizzo and Kevin O’Connell",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Project Hail Mary – Erik Aadahl, Ethan Van der Ryn, Michael Semanick, Juan Peralta and Stuart Wilson",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": false,
+       "film_id": "project-hail-mary"
+      },
+      {
+       "text": "Tuner – Johnnie Burn",
+       "films": [
+        "Tuner"
+       ],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Best Visual Effects",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Coyote vs. Acme",
+       "films": [
+        "Coyote vs. Acme"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Dune: Part Three – Paul Lambert, Mag Sarnowska, Eric Barba and Gerd Nefzer",
+       "films": [
+        "Dune: Part Three"
+       ],
+       "winner": false,
+       "film_id": "dune-part-three"
+      },
+      {
+       "text": "Godzilla Minus Zero – Takayuki Ueki, Eisin Okubo, Takashi Yamazaki and Tatsuji Nojima",
+       "films": [
+        "Godzilla Minus Zero"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "The Odyssey – Andrew Jackson, Andrew Lockley, Giacomo Mineo and Scott R. Fisher",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Project Hail Mary – Paul Lambert, Mag Sarnowska, Neal Scanlan and Chris Corbould",
+       "films": [
+        "Project Hail Mary"
+       ],
+       "winner": false,
+       "film_id": "project-hail-mary"
+      },
+      {
+       "text": "Wildwood – Eric Wachtman and Joe Beckley",
+       "films": [
+        "Wildwood"
+       ],
+       "winner": false,
+       "film_id": "wildwood"
+      }
+     ]
+    },
+    {
+     "label": "Best Stunt Design",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Dune: Part Three – Lee Morrison and Roger Yuan",
+       "films": [
+        "Dune: Part Three"
+       ],
+       "winner": false,
+       "film_id": "dune-part-three"
+      },
+      {
+       "text": "The Furious – Kensuke Sonomura",
+       "films": [
+        "The Furious"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "The Further Mis-Adventures of Cliff Booth – Dave Macomber",
+       "films": [
+        "The Further Mis-Adventures of Cliff Booth"
+       ],
+       "winner": false,
+       "film_id": "the-further-mis-adventures-of-cliff-booth"
+      },
+      {
+       "text": "Godzilla Minus Zero",
+       "films": [
+        "Godzilla Minus Zero"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "The Odyssey – George Cottle, Colin Follenweider and Marlow Warrington-Mattei",
+       "films": [
+        "The Odyssey"
+       ],
+       "winner": false,
+       "film_id": "the-odyssey"
+      },
+      {
+       "text": "Spider-Man: Brand New Day – Christopher Clark Cowan, Marlow Warrington-Mattei, Leonard Woodcock and Peng Zhang",
+       "films": [
+        "Spider-Man: Brand New Day"
+       ],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Best Animated Feature",
+     "oscar": "Animated Feature",
+     "entries": [
+      {
+       "text": "Coyote vs. Acme – Dave Green",
+       "films": [
+        "Coyote vs. Acme"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Hoppers – Daniel Chong",
+       "films": [
+        "Hoppers"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Ray Gunn – Brad Bird",
+       "films": [
+        "Ray Gunn"
+       ],
+       "winner": false,
+       "film_id": "ray-gunn"
+      },
+      {
+       "text": "Tangles – Leah Nelson",
+       "films": [
+        "Tangles"
+       ],
+       "winner": false,
+       "film_id": "tangles"
+      },
+      {
+       "text": "Toy Story 5 – Andrew Stanton",
+       "films": [
+        "Toy Story 5"
+       ],
+       "winner": false,
+       "film_id": "toy-story-5"
+      },
+      {
+       "text": "Wildwood – Travis Knight",
+       "films": [
+        "Wildwood"
+       ],
+       "winner": false,
+       "film_id": "wildwood"
+      }
+     ]
+    },
+    {
+     "label": "Best Comedy",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Club Kid",
+       "films": [
+        "Club Kid"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Coyote vs. Acme",
+       "films": [
+        "Coyote vs. Acme"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "The Debut",
+       "films": [
+        "The Debut"
+       ],
+       "winner": false,
+       "film_id": "the-debut"
+      },
+      {
+       "text": "The Invite",
+       "films": [
+        "The Invite"
+       ],
+       "winner": false,
+       "film_id": "the-invite"
+      },
+      {
+       "text": "The Sheep Detectives",
+       "films": [
+        "The Sheep Detectives"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Wild Horse Nine",
+       "films": [
+        "Wild Horse Nine"
+       ],
+       "winner": false,
+       "film_id": "wild-horse-nine"
+      }
+     ]
+    },
+    {
+     "label": "Best Foreign Language Film",
+     "oscar": "International Feature",
+     "entries": [
+      {
+       "text": "All of a Sudden • Japan",
+       "films": [
+        "All of a Sudden"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Fatherland • Poland",
+       "films": [
+        "Fatherland"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Fjord • Romania",
+       "films": [
+        "Fjord"
+       ],
+       "winner": false,
+       "film_id": "fjord"
+      },
+      {
+       "text": "La bola negra • Spain",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
+      },
+      {
+       "text": "Minotaur • France",
+       "films": [
+        "Minotaur"
+       ],
+       "winner": false,
+       "film_id": "minotaur"
+      },
+      {
+       "text": "Possible Love • South Korea",
+       "films": [
+        "Possible Love"
+       ],
+       "winner": false,
+       "film_id": "possible-love"
+      }
+     ]
+    },
+    {
+     "label": "Best Comedy Special",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Janelle James: How Romantic (Netflix)",
+       "films": [
+        "Janelle James",
+        ": How Romantic"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Lisa Ann Walter: It Was an Accident (Hulu)",
+       "films": [
+        "Lisa Ann Walter",
+        ": It Was an Accident"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Marcello Hernández: American Boy (Netflix)",
+       "films": [
+        "Marcello Hernández",
+        ": American Boy"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Nikki Glaser: Good Girl (Hulu)",
+       "films": [
+        "Nikki Glaser",
+        ": Good Girl"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Trevor Noah: Joy in the Trenches (Netflix)",
+       "films": [
+        "Trevor Noah",
+        ": Joy in the Trenches"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Wanda Sykes: Legacy (Netflix)",
+       "films": [
+        "Wanda Sykes",
+        ": Legacy"
+       ],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Awards",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Actor",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Actress",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Adapted Screenplay",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Animated Feature",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Casting and Ensemble",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Cinematography",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Comedy",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Costume Design",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Director",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Editing",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Foreign Language Film",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Hair and Makeup",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Original Screenplay",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Picture",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Production Design",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Score",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Song",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Sound",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Stunt Design",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Supporting Actor",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Supporting Actress",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Visual Effects",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Young Performer",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Retired",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Acting Ensemble (2001-2024)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Action Movie (2008–2019)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Actor in an Action Movie (2012–2016)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Actress in an Action Movie (2012–2016)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Actor in a Comedy (2012–2018)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Actress in a Comedy (2012–2018)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Documentary Feature (1995–2015)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Family Film (1995–2007)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Sci-Fi/Horror Movie (2012–2019)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Awards",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Best Comedy Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Actor in a Comedy Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Actress in a Comedy Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Supporting Actor in a Comedy Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Supporting Actress in a Comedy Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Drama Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Actor in a Drama Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Actress in a Drama Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Supporting Actor in a Drama Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Supporting Actress in a Drama Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Movie/Miniseries",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Actor in a Movie/Miniseries",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Actress in a Movie/Miniseries",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Supporting Actor in a Movie/Miniseries",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Supporting Actress in a Movie/Miniseries",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Animated Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Foreign Language Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Talk Show",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Comedy Special",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Variety Series",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Retired",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Best Guest Performer in a Comedy Series (2012–2016)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Guest Performer in a Drama Series (2012–2016)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Most Exciting New Series (2011–2016)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Reality Series (2011–2015)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Reality Series – Competition (2011–2018)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Reality Show Host (2011–2018)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Structured Reality Show (2011–2018)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Best Unstructured Reality Show (2011–2018)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    }
+   ],
    "stale": false
   },
   {
@@ -1268,6 +4076,690 @@
   }
  ],
  "by_film": {
+  "the-further-mis-adventures-of-cliff-booth": [
+   {
+    "event": "nbr",
+    "category": "Project Hail Mary",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "critics",
+    "category": "Best Stunt Design",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "i-play-rocky": [
+   {
+    "event": "nbr",
+    "category": "Project Hail Mary",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "nbr",
+    "category": "Breakthrough Performance:",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "critics",
+    "category": "Best Picture",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Actor",
+    "oscar": "Actor",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Casting and Ensemble",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Original Screenplay",
+    "oscar": "Original Screenplay",
+    "winner": false
+   }
+  ],
+  "the-odyssey": [
+   {
+    "event": "nbr",
+    "category": "Project Hail Mary",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "nbr",
+    "category": "Outstanding Achievement in Cinematography:",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "critics",
+    "category": "Best Picture",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Director",
+    "oscar": "Directing",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Actor",
+    "oscar": "Actor",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Supporting Actor",
+    "oscar": "Supporting Actor",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Supporting Actor",
+    "oscar": "Supporting Actor",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Supporting Actress",
+    "oscar": "Supporting Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Supporting Actress",
+    "oscar": "Supporting Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Casting and Ensemble",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Adapted Screenplay",
+    "oscar": "Adapted Screenplay",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Cinematography",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Editing",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Costume Design",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Production Design",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Score",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Song",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Hair and Makeup",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Sound",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Visual Effects",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Stunt Design",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "tender-loving-care": [
+   {
+    "event": "nbr",
+    "category": "Project Hail Mary",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Best Director",
+    "oscar": "Directing",
+    "winner": false
+   },
+   {
+    "event": "gotham",
+    "category": "Best Original Screenplay",
+    "oscar": "Original Screenplay",
+    "winner": false
+   },
+   {
+    "event": "gotham",
+    "category": "Best International Feature",
+    "oscar": "International Feature",
+    "winner": false
+   },
+   {
+    "event": "gotham",
+    "category": "Outstanding Supporting Performance",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "wild-horse-nine": [
+   {
+    "event": "nbr",
+    "category": "Project Hail Mary",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "nbr",
+    "category": "Best Actor:",
+    "oscar": "Actor",
+    "winner": true
+   },
+   {
+    "event": "nbr",
+    "category": "Best Supporting Actor:",
+    "oscar": "Supporting Actor",
+    "winner": true
+   },
+   {
+    "event": "nbr",
+    "category": "Best Original Screenplay:",
+    "oscar": "Original Screenplay",
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Best Original Screenplay",
+    "oscar": "Original Screenplay",
+    "winner": false
+   },
+   {
+    "event": "gotham",
+    "category": "Outstanding Lead Performance",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "critics",
+    "category": "Best Picture",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Director",
+    "oscar": "Directing",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Actor",
+    "oscar": "Actor",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Supporting Actor",
+    "oscar": "Supporting Actor",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Casting and Ensemble",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Original Screenplay",
+    "oscar": "Original Screenplay",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Comedy",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "you-can-see-everything": [
+   {
+    "event": "nbr",
+    "category": "Project Hail Mary",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Best Documentary Feature",
+    "oscar": "Documentary Feature",
+    "winner": false
+   },
+   {
+    "event": "gotham",
+    "category": "Audience Award",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Picture",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Director",
+    "oscar": "Directing",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Supporting Actress",
+    "oscar": "Supporting Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Editing",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Score",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "project-hail-mary": [
+   {
+    "event": "nbr",
+    "category": "Best Film:",
+    "oscar": "Best Picture",
+    "winner": true
+   },
+   {
+    "event": "nbr",
+    "category": "Best Director:",
+    "oscar": "Directing",
+    "winner": true
+   },
+   {
+    "event": "nbr",
+    "category": "Best Adapted Screenplay:",
+    "oscar": "Adapted Screenplay",
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Audience Award",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Picture",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Actor",
+    "oscar": "Actor",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Adapted Screenplay",
+    "oscar": "Adapted Screenplay",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Cinematography",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Editing",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Production Design",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Score",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Sound",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Visual Effects",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "rose": [
+   {
+    "event": "nbr",
+    "category": "Best Actress:",
+    "oscar": "Actress",
+    "winner": true
+   },
+   {
+    "event": "nbr",
+    "category": "Minotaur",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "critics",
+    "category": "Best Actress",
+    "oscar": "Actress",
+    "winner": false
+   }
+  ],
+  "wildwood": [
+   {
+    "event": "nbr",
+    "category": "Best Animated Feature:",
+    "oscar": "Animated Feature",
+    "winner": true
+   },
+   {
+    "event": "critics",
+    "category": "Best Cinematography",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Production Design",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Visual Effects",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Animated Feature",
+    "oscar": "Animated Feature",
+    "winner": false
+   }
+  ],
+  "minotaur": [
+   {
+    "event": "nbr",
+    "category": "Best International Feature:",
+    "oscar": "International Feature",
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Best Director",
+    "oscar": "Directing",
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Best Adapted Screenplay",
+    "oscar": "Adapted Screenplay",
+    "winner": false
+   },
+   {
+    "event": "gotham",
+    "category": "Best International Feature",
+    "oscar": "International Feature",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Foreign Language Film",
+    "oscar": "International Feature",
+    "winner": false
+   }
+  ],
+  "once-upon-a-time-in-harlem": [
+   {
+    "event": "nbr",
+    "category": "Best Documentary:",
+    "oscar": "Documentary Feature",
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Best Documentary Feature",
+    "oscar": "Documentary Feature",
+    "winner": false
+   }
+  ],
+  "naza": [
+   {
+    "event": "nbr",
+    "category": "NBR Freedom of Expression Award:",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Best Documentary Feature",
+    "oscar": "Documentary Feature",
+    "winner": false
+   }
+  ],
+  "possible-love": [
+   {
+    "event": "nbr",
+    "category": "Minotaur",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Best Original Screenplay",
+    "oscar": "Original Screenplay",
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Best International Feature",
+    "oscar": "International Feature",
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Outstanding Lead Performance",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Picture",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Actress",
+    "oscar": "Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Foreign Language Film",
+    "oscar": "International Feature",
+    "winner": false
+   }
+  ],
+  "american-doctor": [
+   {
+    "event": "nbr",
+    "category": "Once Upon a Time in Harlem",
+    "oscar": null,
+    "winner": true
+   }
+  ],
+  "one-in-a-million": [
+   {
+    "event": "nbr",
+    "category": "Once Upon a Time in Harlem",
+    "oscar": null,
+    "winner": true
+   }
+  ],
+  "rehearsals-for-a-revolution": [
+   {
+    "event": "nbr",
+    "category": "Once Upon a Time in Harlem",
+    "oscar": null,
+    "winner": true
+   }
+  ],
+  "the-only-living-pickpocket-in-new-york": [
+   {
+    "event": "nbr",
+    "category": "Top 10 Independent Films",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Outstanding Lead Performance",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Actor",
+    "oscar": "Actor",
+    "winner": false
+   }
+  ],
+  "the-invite": [
+   {
+    "event": "gotham",
+    "category": "Best Feature",
+    "oscar": "Best Picture",
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Best Adapted Screenplay",
+    "oscar": "Adapted Screenplay",
+    "winner": false
+   },
+   {
+    "event": "gotham",
+    "category": "Outstanding Supporting Performance",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Audience Award",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Picture",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Director",
+    "oscar": "Directing",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Actress",
+    "oscar": "Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Supporting Actress",
+    "oscar": "Supporting Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Adapted Screenplay",
+    "oscar": "Adapted Screenplay",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Comedy",
+    "oscar": null,
+    "winner": false
+   }
+  ],
   "the-debut": [
    {
     "event": "gotham",
@@ -1279,141 +4771,35 @@
     "event": "gotham",
     "category": "Outstanding Lead Performance",
     "oscar": null,
-    "winner": false
-   }
-  ],
-  "the-invite": [
+    "winner": true
+   },
    {
-    "event": "gotham",
-    "category": "Best Feature",
-    "oscar": "Best Picture",
+    "event": "critics",
+    "category": "Best Actress",
+    "oscar": "Actress",
     "winner": false
    },
    {
-    "event": "gotham",
-    "category": "Best Adapted Screenplay",
-    "oscar": "Adapted Screenplay",
+    "event": "critics",
+    "category": "Best Supporting Actor",
+    "oscar": "Supporting Actor",
     "winner": false
    },
    {
-    "event": "gotham",
-    "category": "Outstanding Supporting Performance",
-    "oscar": null,
-    "winner": false
-   },
-   {
-    "event": "gotham",
-    "category": "Audience Award",
-    "oscar": null,
-    "winner": false
-   }
-  ],
-  "minotaur": [
-   {
-    "event": "gotham",
-    "category": "Best Director",
-    "oscar": "Directing",
-    "winner": false
-   },
-   {
-    "event": "gotham",
-    "category": "Best Adapted Screenplay",
-    "oscar": "Adapted Screenplay",
-    "winner": false
-   },
-   {
-    "event": "gotham",
-    "category": "Best International Feature",
-    "oscar": "International Feature",
-    "winner": false
-   }
-  ],
-  "tender-loving-care": [
-   {
-    "event": "gotham",
-    "category": "Best Director",
-    "oscar": "Directing",
-    "winner": false
-   },
-   {
-    "event": "gotham",
+    "event": "critics",
     "category": "Best Original Screenplay",
     "oscar": "Original Screenplay",
     "winner": false
    },
    {
-    "event": "gotham",
-    "category": "Best International Feature",
-    "oscar": "International Feature",
-    "winner": false
-   },
-   {
-    "event": "gotham",
-    "category": "Outstanding Supporting Performance",
+    "event": "critics",
+    "category": "Best Song",
     "oscar": null,
     "winner": false
-   }
-  ],
-  "possible-love": [
-   {
-    "event": "gotham",
-    "category": "Best Original Screenplay",
-    "oscar": "Original Screenplay",
-    "winner": false
    },
    {
-    "event": "gotham",
-    "category": "Best International Feature",
-    "oscar": "International Feature",
-    "winner": false
-   },
-   {
-    "event": "gotham",
-    "category": "Outstanding Lead Performance",
-    "oscar": null,
-    "winner": false
-   }
-  ],
-  "wild-horse-nine": [
-   {
-    "event": "gotham",
-    "category": "Best Original Screenplay",
-    "oscar": "Original Screenplay",
-    "winner": false
-   },
-   {
-    "event": "gotham",
-    "category": "Outstanding Lead Performance",
-    "oscar": null,
-    "winner": false
-   }
-  ],
-  "naza": [
-   {
-    "event": "gotham",
-    "category": "Best Documentary Feature",
-    "oscar": "Documentary Feature",
-    "winner": false
-   }
-  ],
-  "once-upon-a-time-in-harlem": [
-   {
-    "event": "gotham",
-    "category": "Best Documentary Feature",
-    "oscar": "Documentary Feature",
-    "winner": false
-   }
-  ],
-  "you-can-see-everything": [
-   {
-    "event": "gotham",
-    "category": "Best Documentary Feature",
-    "oscar": "Documentary Feature",
-    "winner": false
-   },
-   {
-    "event": "gotham",
-    "category": "Audience Award",
+    "event": "critics",
+    "category": "Best Comedy",
     "oscar": null,
     "winner": false
    }
@@ -1430,13 +4816,17 @@
     "category": "Legacy Tribute",
     "oscar": null,
     "winner": false
-   }
-  ],
-  "the-only-living-pickpocket-in-new-york": [
+   },
    {
-    "event": "gotham",
-    "category": "Outstanding Lead Performance",
-    "oscar": null,
+    "event": "critics",
+    "category": "Best Picture",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Actor",
+    "oscar": "Actor",
     "winner": false
    }
   ],
@@ -1454,6 +4844,18 @@
     "category": "Outstanding Supporting Performance",
     "oscar": null,
     "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Supporting Actor",
+    "oscar": "Supporting Actor",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Original Screenplay",
+    "oscar": "Original Screenplay",
+    "winner": false
    }
   ],
   "la-bola-negra": [
@@ -1467,12 +4869,78 @@
     "event": "gotham",
     "category": "Audience Award",
     "oscar": null,
-    "winner": false
+    "winner": true
    },
    {
     "event": "gotham",
     "category": "Vanguard Tribute",
     "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Picture",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Director",
+    "oscar": "Directing",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Supporting Actor",
+    "oscar": "Supporting Actor",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Casting and Ensemble",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Adapted Screenplay",
+    "oscar": "Adapted Screenplay",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Cinematography",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Editing",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Costume Design",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Score",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Song",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Foreign Language Film",
+    "oscar": "International Feature",
     "winner": false
    }
   ],
@@ -1496,6 +4964,18 @@
     "category": "Musical Tribute",
     "oscar": null,
     "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Young Actor/Actress",
+    "oscar": "Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Hair and Makeup",
+    "oscar": null,
+    "winner": false
    }
   ],
   "obsession": [
@@ -1510,12 +4990,22 @@
     "category": "Spotlight Tribute",
     "oscar": null,
     "winner": false
-   }
-  ],
-  "project-hail-mary": [
+   },
    {
-    "event": "gotham",
-    "category": "Audience Award",
+    "event": "critics",
+    "category": "Best Actress",
+    "oscar": "Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Original Screenplay",
+    "oscar": "Original Screenplay",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Editing",
     "oscar": null,
     "winner": false
    }
@@ -1525,6 +5015,180 @@
     "event": "gotham",
     "category": "Ensemble Tribute",
     "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Casting and Ensemble",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "dune-part-three": [
+   {
+    "event": "critics",
+    "category": "Best Picture",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Director",
+    "oscar": "Directing",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Adapted Screenplay",
+    "oscar": "Adapted Screenplay",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Cinematography",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Editing",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Costume Design",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Production Design",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Hair and Makeup",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Sound",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Visual Effects",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Stunt Design",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "disclosure-day": [
+   {
+    "event": "critics",
+    "category": "Best Actress",
+    "oscar": "Actress",
+    "winner": false
+   }
+  ],
+  "fjord": [
+   {
+    "event": "critics",
+    "category": "Best Young Actor/Actress",
+    "oscar": "Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Foreign Language Film",
+    "oscar": "International Feature",
+    "winner": false
+   }
+  ],
+  "behemoth": [
+   {
+    "event": "critics",
+    "category": "Best Young Actor/Actress",
+    "oscar": "Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Score",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Song",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Sound",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "wicker": [
+   {
+    "event": "critics",
+    "category": "Best Costume Design",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Hair and Makeup",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "wuthering-heights": [
+   {
+    "event": "critics",
+    "category": "Best Costume Design",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "toy-story-5": [
+   {
+    "event": "critics",
+    "category": "Best Song",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Animated Feature",
+    "oscar": "Animated Feature",
+    "winner": false
+   }
+  ],
+  "ray-gunn": [
+   {
+    "event": "critics",
+    "category": "Best Animated Feature",
+    "oscar": "Animated Feature",
+    "winner": false
+   }
+  ],
+  "tangles": [
+   {
+    "event": "critics",
+    "category": "Best Animated Feature",
+    "oscar": "Animated Feature",
     "winner": false
    }
   ]

@@ -259,6 +259,10 @@ def build_event(ev, registry, fetch=fetch_wikipedia):
             continue
         html, canon = got
         cats = match_films(parse_wikipedia(html), registry)
+        if ev.get("winners_only"):
+            for c in cats:
+                for e in c["entries"]:
+                    e["winner"] = True
         if not cats or not season_guard(cats):
             continue
         return {"id": ev["id"], "name": ev["name"], "short": ev["short"], "order": ev["order"], "status": status_of(cats),

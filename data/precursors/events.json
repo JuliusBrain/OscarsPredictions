@@ -1,5 +1,5 @@
 {
-  "_note": "Season 2026-27. 'titles' are Wikipedia page titles tried in order; the first that exists and parses wins. 'official' optionally names a parser in scripts/precursors.py OFFICIAL_PARSERS used when Wikipedia has nothing usable.",
+  "_note": "Season 2026-27. 'titles' are Wikipedia page titles tried in order; the first that exists and parses wins. 'official' optionally names a parser in scripts/precursors.py OFFICIAL_PARSERS used when Wikipedia has nothing usable. 'winners_only' marks events whose page lists just the winner of each category (National Board of Review).",
   "events": [
     {
       "id": "nbr",
@@ -9,7 +9,8 @@
       "titles": [
         "National Board of Review Awards 2026"
       ],
-      "official": null
+      "official": null,
+      "winners_only": true
     },
     {
       "id": "gotham",
