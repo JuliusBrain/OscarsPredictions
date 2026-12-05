@@ -74,6 +74,13 @@ class Logic(unittest.TestCase):
         self.assertFalse(P.season_guard(old))
         self.assertTrue(P.season_guard([{"entries": [{"film_id": "x"}] + [{"film_id": None}] * 5}]))
 
+    def test_winners_only_events_mark_every_entry_a_winner(self):
+        html = "<h3>Best Film</h3><ul><li><i>Hamnet</i></li></ul>"
+        ev = {"id": "n", "name": "N", "short": "N", "order": 1, "titles": ["T"], "winners_only": True}
+        rec = P.build_event(ev, REG, lambda t: (html, "T"))
+        self.assertEqual(rec["status"], "winners")
+        self.assertEqual(rec["categories"][0]["entries"][0]["film_id"], "hamnet")
+
     def test_run_keeps_stale_data_and_handles_missing_pages(self):
         ev = {"events": [
             {"id": "a", "name": "A", "short": "A", "order": 1, "titles": ["T1"]},
