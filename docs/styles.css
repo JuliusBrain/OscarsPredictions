@@ -316,7 +316,14 @@ h1{font-size:40px;overflow-wrap:anywhere}
 .nowwhere{padding:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
 #nowchips{margin-bottom:12px}
 
-.precs{padding-top:4px}.nom.prec{font-size:.8em;opacity:.9}
+/* Precursor summary inside the film's chips area: one wrapping line, grouped by event */
+.precline{flex:0 0 100%;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;font-size:12px;line-height:1.5;color:var(--muted)}
+.precline .plab{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted2)}
+.pgrp{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px}
+.pgrp b{font-weight:600;color:var(--text)}
+.pit.win{background:var(--accent);color:var(--onaccent);font-weight:600;padding:0 8px;border-radius:var(--r-chip)}
+.pit:not(.win):not(:last-child)::after{content:','}
+.pit.win:not(:last-child){margin-right:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* Precursors: overview matrix */

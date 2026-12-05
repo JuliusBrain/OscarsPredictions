@@ -340,17 +340,28 @@
   /* ---------- precursor awards (Golden Globes, Critics' Choice, ...), scraped from Wikipedia ---------- */
   var precursors = { events: [], by_film: {} };
   function precEvent(id) { return (precursors.events || []).filter(function (e) { return e.id === id; })[0]; }
+  /* One compact line per film: "Precursors  Gotham [Best Picture] Actor · Critics' Choice Best Picture, Actor". Winners are pills. */
   function precBadges(f) {
-    var box = el('div', 'noms precs'), list = (precursors.by_film || {})[f.id] || [];
-    list.slice().sort(function (a, b) { return (b.winner ? 1 : 0) - (a.winner ? 1 : 0); }).forEach(function (r) {
+    var list = (precursors.by_film || {})[f.id] || [], by = {};
+    list.forEach(function (r) {
       var ev = precEvent(r.event);
-      if (!ev) return;
-      var cat = r.oscar ? cl(r.oscar) : r.category;
-      var chip = el('span', 'nom prec' + (r.winner ? ' win' : ''), t(r.winner ? 'awards.badge.won' : 'awards.badge.nom', { event: ev.short, cat: cat }));
-      chip.title = r.category + ' · ' + ev.name;
-      box.appendChild(chip);
+      if (!ev || !r.oscar) return;                       // only categories that map to an Oscar category
+      var g = by[r.event] = by[r.event] || { ev: ev, items: {} };
+      g.items[r.oscar] = g.items[r.oscar] || r.winner;
     });
-    if (!box.firstChild) box.hidden = true;
+    var box = el('div', 'precline'), ids = Object.keys(by);
+    if (!ids.length) { box.hidden = true; return box; }
+    box.appendChild(el('span', 'plab', t('tab.awards')));
+    ids.sort(function (a, b) { return by[a].ev.order - by[b].ev.order; }).forEach(function (id) {
+      var g = by[id], grp = el('span', 'pgrp');
+      grp.appendChild(el('b', '', g.ev.short));
+      Object.keys(g.items).sort(function (a, b) { return (g.items[b] ? 1 : 0) - (g.items[a] ? 1 : 0) || cl(a).localeCompare(cl(b), locale()); }).forEach(function (o) {
+        var win = g.items[o], it = el('span', 'pit' + (win ? ' win' : ''), cl(o));
+        it.title = t(win ? 'awards.badge.won' : 'awards.badge.nom', { event: g.ev.name, cat: cl(o) });
+        grp.appendChild(it);
+      });
+      box.appendChild(grp);
+    });
     return box;
   }
 
@@ -511,7 +522,9 @@
     var line = f.studio + ' · ' + (f.active ? tn('film.nom', noms) + (wins ? ' · ' + tn('film.win', wins) : '') : t('film.dropped', { date: f.last_seen }));
     name.appendChild(el('span', 'detail', line));
     name.appendChild(watchLabel(f));
-    row.appendChild(name); row.appendChild(filmChips(f)); row.appendChild(precBadges(f)); row.appendChild(availBlock(f));
+    var chips = filmChips(f);
+    chips.appendChild(precBadges(f));
+    row.appendChild(name); row.appendChild(chips); row.appendChild(availBlock(f));
     return row;
   }
 
