@@ -1,18 +1,39 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-12-07",
  "films": {
+  "all-of-a-sudden": {
+   "id": "all-of-a-sudden",
+   "name": "All of a Sudden",
+   "studio": "Neon",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "active": true,
+   "nominated": [],
+   "categories": {
+    "International Feature": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
+     "entries": 1
+    }
+   }
+  },
   "american-doctor": {
    "id": "american-doctor",
    "name": "American Doctor",
    "studio": "Watermelon Pictures",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Documentary Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -27,13 +48,13 @@
    "name": "Artificial",
    "studio": "Neon",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Best Picture": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -49,7 +70,7 @@
     },
     "Supporting Actor": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -61,7 +82,7 @@
     },
     "Original Screenplay": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -69,6 +90,16 @@
      "people": [
       "Simon Rich"
      ],
+     "entries": 1
+    },
+    "Original Score": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
      "entries": 1
     }
    }
@@ -78,13 +109,13 @@
    "name": "Avengers: Doomsday",
    "studio": "Marvel Studios",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Visual Effects": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -99,13 +130,13 @@
    "name": "Behemoth!",
    "studio": "Searchlight Pictures",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Sound": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -124,6 +155,16 @@
       "Pedro Pascal"
      ],
      "entries": 1
+    },
+    "Original Song": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
+     "entries": 1
     }
    }
   },
@@ -132,13 +173,13 @@
    "name": "Being Heumann",
    "studio": "Apple Original Films",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Casting": {
      "first_seen": "2026-11-20",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -151,12 +192,54 @@
     }
    }
   },
+  "coyote-vs-acme": {
+   "id": "coyote-vs-acme",
+   "name": "Coyote vs. Acme",
+   "studio": "Ketchup Entertainment",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "active": true,
+   "nominated": [],
+   "categories": {
+    "Animated Feature": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
+     "entries": 1
+    }
+   }
+  },
+  "digger": {
+   "id": "digger",
+   "name": "Digger",
+   "studio": "Warner Bros.",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "active": true,
+   "nominated": [],
+   "categories": {
+    "Makeup and Hairstyling": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
+     "entries": 1
+    }
+   }
+  },
   "disclosure-day": {
    "id": "disclosure-day",
    "name": "Disclosure Day",
    "studio": "Universal Pictures",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
@@ -174,7 +257,7 @@
     },
     "Original Score": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -191,13 +274,13 @@
    "name": "Dune: Part Three",
    "studio": "Warner Bros.",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Best Picture": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -212,9 +295,9 @@
     },
     "Directing": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
-     "winner": true,
+     "winner": false,
      "ever_winner": true,
      "official": false,
      "people": [
@@ -225,7 +308,7 @@
     "Adapted Screenplay": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -249,7 +332,7 @@
     },
     "Production Design": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": true,
@@ -262,7 +345,7 @@
     },
     "Cinematography": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -274,7 +357,7 @@
     },
     "Costume Design": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": true,
@@ -286,7 +369,7 @@
     },
     "Film Editing": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -298,7 +381,7 @@
     },
     "Makeup and Hairstyling": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -308,7 +391,7 @@
     },
     "Sound": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -318,7 +401,7 @@
     },
     "Visual Effects": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -329,7 +412,7 @@
     "Original Score": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -341,7 +424,7 @@
     "Actress": {
      "first_seen": "2026-11-20",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -358,13 +441,13 @@
    "studio": "Paramount Pictures",
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-20",
-   "active": true,
+   "active": false,
    "nominated": [],
    "categories": {
     "Makeup and Hairstyling": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -378,7 +461,7 @@
    "name": "Elsinore",
    "studio": "Focus Features",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
@@ -399,7 +482,7 @@
     },
     "Actor": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": true,
@@ -447,18 +530,39 @@
     }
    }
   },
+  "fatherland": {
+   "id": "fatherland",
+   "name": "Fatherland",
+   "studio": "Mubi",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "active": true,
+   "nominated": [],
+   "categories": {
+    "Cinematography": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
+     "entries": 1
+    }
+   }
+  },
   "fjord": {
    "id": "fjord",
    "name": "Fjord",
    "studio": "Neon",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "International Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -471,7 +575,7 @@
     "Original Screenplay": {
      "first_seen": "2026-11-20",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -482,18 +586,39 @@
     }
    }
   },
+  "i-love-boosters": {
+   "id": "i-love-boosters",
+   "name": "I Love Boosters",
+   "studio": "Neon",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "active": true,
+   "nominated": [],
+   "categories": {
+    "Costume Design": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
+     "entries": 1
+    }
+   }
+  },
   "i-play-rocky": {
    "id": "i-play-rocky",
    "name": "I Play Rocky",
    "studio": "Amazon MGM Studios",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Best Picture": {
      "first_seen": "2026-11-20",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -506,7 +631,7 @@
     },
     "Actor": {
      "first_seen": "2026-11-20",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -518,7 +643,7 @@
     },
     "Casting": {
      "first_seen": "2026-11-20",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -526,6 +651,16 @@
      "people": [
       "Rick Montgomery"
      ],
+     "entries": 1
+    },
+    "Adapted Screenplay": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
      "entries": 1
     }
    }
@@ -535,13 +670,13 @@
    "name": "Iron Boy",
    "studio": "Sony Pictures Classics",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Animated Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -560,13 +695,13 @@
    "name": "La Bola Negra",
    "studio": "Netflix",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Best Picture": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -580,7 +715,7 @@
     },
     "Directing": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -593,8 +728,8 @@
     },
     "Supporting Actor": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-14",
-     "active": false,
+     "last_seen": "2026-12-07",
+     "active": true,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -605,7 +740,7 @@
     },
     "Adapted Screenplay": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -619,7 +754,7 @@
     },
     "Casting": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -632,7 +767,7 @@
     },
     "Production Design": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -645,7 +780,7 @@
     },
     "Cinematography": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -657,7 +792,7 @@
     },
     "Costume Design": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -669,7 +804,7 @@
     },
     "Original Score": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -681,17 +816,17 @@
     },
     "Original Song": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
-     "winner": false,
-     "ever_winner": false,
+     "winner": true,
+     "ever_winner": true,
      "official": false,
      "people": [],
      "entries": 1
     },
     "International Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -701,6 +836,16 @@
       "Javier Calvo"
      ],
      "entries": 1
+    },
+    "Film Editing": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
+     "entries": 1
     }
    }
   },
@@ -709,13 +854,13 @@
    "name": "Maserati: The Brothers",
    "studio": "Magenta",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Original Song": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -731,13 +876,13 @@
    "studio": "Lionsgate",
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-20",
-   "active": true,
+   "active": false,
    "nominated": [],
    "categories": {
     "Makeup and Hairstyling": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -747,7 +892,7 @@
     "Costume Design": {
      "first_seen": "2026-11-20",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -763,13 +908,13 @@
    "name": "Minotaur",
    "studio": "Mubi",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "International Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -781,19 +926,42 @@
     }
    }
   },
+  "mouse": {
+   "id": "mouse",
+   "name": "Mouse",
+   "studio": "Independent Film Company",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "active": true,
+   "nominated": [],
+   "categories": {
+    "Supporting Actress": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [
+      "Sophie Okonedo"
+     ],
+     "entries": 1
+    }
+   }
+  },
   "musk": {
    "id": "musk",
    "name": "Musk",
    "studio": "Bleecker Street",
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-20",
-   "active": true,
+   "active": false,
    "nominated": [],
    "categories": {
     "Original Song": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -807,13 +975,13 @@
    "name": "Naza",
    "studio": "The Guardian, MK2 and Neon",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Documentary Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -828,13 +996,13 @@
    "name": "Obsession",
    "studio": "Focus Features",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Actress": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -851,15 +1019,15 @@
    "name": "Once Upon a Time in Harlem",
    "studio": "Neon",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Documentary Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
-     "winner": true,
+     "winner": false,
      "ever_winner": true,
      "official": false,
      "people": [],
@@ -873,13 +1041,13 @@
    "studio": "Frontline",
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-20",
-   "active": true,
+   "active": false,
    "nominated": [],
    "categories": {
     "Documentary Feature": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -893,13 +1061,13 @@
    "name": "Possible Love",
    "studio": "Netflix",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "International Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -907,6 +1075,50 @@
      "people": [
       "Lee Chang-dong"
      ],
+     "entries": 1
+    },
+    "Best Picture": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
+     "entries": 1
+    },
+    "Directing": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [
+      "Lee Chang Dong"
+     ],
+     "entries": 1
+    },
+    "Actress": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [
+      "Jeon Do-yeon"
+     ],
+     "entries": 1
+    },
+    "Original Screenplay": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
      "entries": 1
     }
    }
@@ -916,13 +1128,13 @@
    "name": "Project Hail Mary",
    "studio": "Amazon MGM Studios",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Best Picture": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -964,7 +1176,7 @@
     },
     "Adapted Screenplay": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -976,7 +1188,7 @@
     },
     "Production Design": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -989,7 +1201,7 @@
     },
     "Cinematography": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1001,7 +1213,7 @@
     },
     "Sound": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1011,7 +1223,7 @@
     },
     "Visual Effects": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1021,7 +1233,7 @@
     },
     "Original Score": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -1039,13 +1251,13 @@
    "studio": "Netflix",
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-20",
-   "active": true,
+   "active": false,
    "nominated": [],
    "categories": {
     "Animated Feature": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1062,13 +1274,13 @@
    "name": "Rehearsals for a Revolution",
    "studio": "Sony Pictures Classics",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Documentary Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1083,13 +1295,13 @@
    "name": "Rose",
    "studio": "Mubi",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Actress": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1102,7 +1314,7 @@
     "International Feature": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1119,13 +1331,13 @@
    "studio": "Focus Features",
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-20",
-   "active": true,
+   "active": false,
    "nominated": [],
    "categories": {
     "Costume Design": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1136,18 +1348,39 @@
     }
    }
   },
+  "star-wars-the-mandalorian-and-grogu": {
+   "id": "star-wars-the-mandalorian-and-grogu",
+   "name": "Star Wars: The Mandalorian and Grogu",
+   "studio": "Walt Disney Pictures",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "active": true,
+   "nominated": [],
+   "categories": {
+    "Visual Effects": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
+     "entries": 1
+    }
+   }
+  },
   "tangles": {
    "id": "tangles",
    "name": "Tangles",
    "studio": "Independent Film Company",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Animated Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1168,13 +1401,13 @@
    "name": "Tender Loving Care",
    "studio": "Bleecker Street",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Original Screenplay": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1187,7 +1420,7 @@
     "Supporting Actress": {
      "first_seen": "2026-11-14",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1203,14 +1436,14 @@
    "name": "The Debut",
    "studio": "A24",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Best Picture": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1224,7 +1457,7 @@
     },
     "Actress": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -1237,7 +1470,7 @@
     "Supporting Actor": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1248,7 +1481,7 @@
     },
     "Original Screenplay": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1260,9 +1493,9 @@
     },
     "Original Song": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
-     "winner": true,
+     "winner": false,
      "ever_winner": true,
      "official": false,
      "people": [],
@@ -1299,13 +1532,13 @@
    "studio": "Netflix",
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-20",
-   "active": true,
+   "active": false,
    "nominated": [],
    "categories": {
     "Production Design": {
      "first_seen": "2026-11-20",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1321,13 +1554,13 @@
    "name": "The Invite",
    "studio": "A24",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Best Picture": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1341,7 +1574,7 @@
     },
     "Actress": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1353,7 +1586,7 @@
     },
     "Supporting Actress": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1365,7 +1598,7 @@
     },
     "Adapted Screenplay": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -1379,7 +1612,7 @@
     "Film Editing": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1391,18 +1624,39 @@
     }
    }
   },
+  "the-mosquito-bowl": {
+   "id": "the-mosquito-bowl",
+   "name": "The Mosquito Bowl",
+   "studio": "Netflix",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "active": true,
+   "nominated": [],
+   "categories": {
+    "Sound": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
+     "entries": 1
+    }
+   }
+  },
   "the-odyssey": {
    "id": "the-odyssey",
    "name": "The Odyssey",
    "studio": "Universal Pictures",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Best Picture": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -1415,10 +1669,10 @@
     },
     "Directing": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
-     "winner": false,
-     "ever_winner": false,
+     "winner": true,
+     "ever_winner": true,
      "official": false,
      "people": [
       "Christopher Nolan"
@@ -1427,9 +1681,9 @@
     },
     "Actor": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
-     "winner": true,
+     "winner": false,
      "ever_winner": true,
      "official": false,
      "people": [
@@ -1439,7 +1693,7 @@
     },
     "Supporting Actor": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1452,7 +1706,7 @@
     },
     "Supporting Actress": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": true,
@@ -1465,7 +1719,7 @@
     },
     "Adapted Screenplay": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1477,7 +1731,7 @@
     },
     "Casting": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -1489,7 +1743,7 @@
     },
     "Production Design": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -1502,7 +1756,7 @@
     },
     "Cinematography": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": true,
@@ -1514,7 +1768,7 @@
     },
     "Costume Design": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1526,7 +1780,7 @@
     },
     "Film Editing": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -1538,7 +1792,7 @@
     },
     "Sound": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -1548,7 +1802,7 @@
     },
     "Original Score": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1556,6 +1810,16 @@
      "people": [
       "Ludwig Göransson"
      ],
+     "entries": 1
+    },
+    "Makeup and Hairstyling": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
      "entries": 1
     }
    }
@@ -1565,13 +1829,13 @@
    "name": "The Only Living Pickpocket in New York",
    "studio": "Sony Pictures Classics",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Actor": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1588,13 +1852,13 @@
    "name": "Toy Story 5",
    "studio": "Pixar",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Animated Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1608,7 +1872,7 @@
     },
     "Original Song": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1623,7 +1887,7 @@
    "name": "Werwulf",
    "studio": "Focus Features",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
@@ -1643,7 +1907,7 @@
     "Cinematography": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1654,7 +1918,7 @@
     },
     "Makeup and Hairstyling": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1665,7 +1929,7 @@
     "Sound": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1680,13 +1944,13 @@
    "studio": "20th Century Studios",
    "first_seen": "2026-11-08",
    "last_seen": "2026-11-20",
-   "active": true,
+   "active": false,
    "nominated": [],
    "categories": {
     "Visual Effects": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1700,13 +1964,13 @@
    "name": "Wicker",
    "studio": "Black Bear Pictures",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Makeup and Hairstyling": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1721,13 +1985,13 @@
    "name": "Wild Horse Nine",
    "studio": "Searchlight Pictures",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Best Picture": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1742,10 +2006,10 @@
     },
     "Actor": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
-     "winner": false,
-     "ever_winner": false,
+     "winner": true,
+     "ever_winner": true,
      "official": false,
      "people": [
       "John Malkovich"
@@ -1754,7 +2018,7 @@
     },
     "Supporting Actor": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1766,7 +2030,7 @@
     },
     "Original Screenplay": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -1778,7 +2042,7 @@
     },
     "Casting": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1790,7 +2054,7 @@
     },
     "Film Editing": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1802,7 +2066,7 @@
     },
     "Directing": {
      "first_seen": "2026-11-14",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1819,13 +2083,13 @@
    "name": "Wildwood",
    "studio": "Laika",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Animated Feature": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -1838,7 +2102,17 @@
     },
     "Visual Effects": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": false,
+     "ever_winner": false,
+     "official": false,
+     "people": [],
+     "entries": 1
+    },
+    "Production Design": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1853,14 +2127,14 @@
    "name": "Wuthering Heights",
    "studio": "Warner Bros.",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-14",
-   "active": false,
+   "last_seen": "2026-12-07",
+   "active": true,
    "nominated": [],
    "categories": {
     "Costume Design": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-14",
-     "active": false,
+     "last_seen": "2026-12-07",
+     "active": true,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1874,13 +2148,13 @@
    "name": "You Can See Everything",
    "studio": "A24",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-07",
    "active": true,
    "nominated": [],
    "categories": {
     "Best Picture": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1897,7 +2171,7 @@
     "Directing": {
      "first_seen": "2026-11-08",
      "last_seen": "2026-11-20",
-     "active": true,
+     "active": false,
      "winner": false,
      "ever_winner": false,
      "official": false,
@@ -1909,7 +2183,7 @@
     },
     "Supporting Actress": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": true,
      "ever_winner": true,
@@ -1921,7 +2195,7 @@
     },
     "Film Editing": {
      "first_seen": "2026-11-08",
-     "last_seen": "2026-11-20",
+     "last_seen": "2026-12-07",
      "active": true,
      "winner": false,
      "ever_winner": false,
@@ -1929,6 +2203,16 @@
      "people": [
       "Adam Locke-Norton"
      ],
+     "entries": 1
+    },
+    "Documentary Feature": {
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07",
+     "active": true,
+     "winner": true,
+     "ever_winner": true,
+     "official": false,
+     "people": [],
      "entries": 1
     }
    }

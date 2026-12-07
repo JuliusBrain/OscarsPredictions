@@ -1,115 +1,67 @@
 {
- "date": "2026-11-20",
+ "date": "2026-12-07",
  "source": "variety",
- "source_updated": "2026-11-20T00:30:00+00:00",
+ "source_updated": "2026-12-07T01:33:40+00:00",
  "categories": {
   "Best Picture": [
    {
     "film": "Artificial",
     "studio": "Neon",
-    "people": [
-     "Jeffrey Clifford",
-     "Jennifer Fox",
-     "Luca Guadagnino",
-     "David Heyman",
-     "Simon Rich"
-    ],
-    "winner": false
-   },
-   {
-    "film": "The Debut",
-    "studio": "A24",
-    "people": [
-     "Jesse Eisenberg",
-     "Ali Herting",
-     "Dave McCary",
-     "Emma Stone"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
-    "people": [
-     "Cale Boyter",
-     "Tanya Lapointe",
-     "Mary Parent",
-     "Denis Villeneuve"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "I Play Rocky",
     "studio": "Amazon MGM Studios",
-    "people": [
-     "Christian Baha",
-     "Toby Emmerich"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "The Invite",
     "studio": "A24",
-    "people": [
-     "Ben Browning",
-     "Megan Ellison",
-     "David Permut"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [
-     "Javier Ambrossi",
-     "Javier Calvo",
-     "Jorge Pezzi"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [
-     "Christopher Nolan",
-     "Emma Thomas"
-    ],
+    "people": [],
     "winner": true
+   },
+   {
+    "film": "Possible Love",
+    "studio": "Netflix",
+    "people": [],
+    "winner": false
    },
    {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
-    "people": [
-     "Ryan Gosling",
-     "Phil Lord",
-     "Christopher Miller",
-     "Rachel O’Connor",
-     "Amy Pascal",
-     "Aditya Sood"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "Wild Horse Nine",
     "studio": "Searchlight Pictures",
-    "people": [
-     "Graham Broadbent",
-     "Pete Czernin",
-     "Martin McDonagh",
-     "Anie Overland"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "You Can See Everything",
     "studio": "A24",
-    "people": [
-     "Maggie Ambrose",
-     "Tatiana Bears",
-     "Jack Davis",
-     "Nathan Fielder",
-     "Lance Oppenheim"
-    ],
+    "people": [],
     "winner": false
    }
   ],
@@ -124,11 +76,10 @@
     "winner": false
    },
    {
-    "film": "You Can See Everything",
-    "studio": "A24",
+    "film": "Possible Love",
+    "studio": "Netflix",
     "people": [
-     "Nathan Fielder",
-     "Lance Oppenheim"
+     "Lee Chang Dong"
     ],
     "winner": false
    },
@@ -146,7 +97,7 @@
     "people": [
      "Christopher Nolan"
     ],
-    "winner": false
+    "winner": true
    },
    {
     "film": "Dune: Part Three",
@@ -154,7 +105,7 @@
     "people": [
      "Denis Villeneuve"
     ],
-    "winner": true
+    "winner": false
    }
   ],
   "Actor": [
@@ -164,7 +115,7 @@
     "people": [
      "Matt Damon"
     ],
-    "winner": true
+    "winner": false
    },
    {
     "film": "I Play Rocky",
@@ -180,7 +131,7 @@
     "people": [
      "John Malkovich"
     ],
-    "winner": false
+    "winner": true
    },
    {
     "film": "Elsinore",
@@ -200,6 +151,14 @@
    }
   ],
   "Actress": [
+   {
+    "film": "Possible Love",
+    "studio": "Netflix",
+    "people": [
+     "Jeon Do-yeon"
+    ],
+    "winner": false
+   },
    {
     "film": "Rose",
     "studio": "Mubi",
@@ -231,14 +190,6 @@
      "Olivia Wilde"
     ],
     "winner": false
-   },
-   {
-    "film": "Dune: Part Three",
-    "studio": "Warner Bros.",
-    "people": [
-     "Zendaya"
-    ],
-    "winner": false
    }
   ],
   "Supporting Actor": [
@@ -251,10 +202,10 @@
     "winner": true
    },
    {
-    "film": "The Debut",
-    "studio": "A24",
+    "film": "La Bola Negra",
+    "studio": "Netflix",
     "people": [
-     "Paul Giamatti"
+     "Guitarricadelafuente"
     ],
     "winner": false
    },
@@ -309,10 +260,10 @@
     "winner": false
    },
    {
-    "film": "Tender Loving Care",
-    "studio": "Bleecker Street",
+    "film": "Mouse",
+    "studio": "Independent Film Company",
     "people": [
-     "Kate O’Flynn"
+     "Sophie Okonedo"
     ],
     "winner": false
    },
@@ -329,87 +280,63 @@
    {
     "film": "Artificial",
     "studio": "Neon",
-    "people": [
-     "Simon Rich"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "The Debut",
     "studio": "A24",
-    "people": [
-     "Jesse Eisenberg"
-    ],
+    "people": [],
     "winner": false
    },
    {
-    "film": "Fjord",
-    "studio": "Neon",
-    "people": [
-     "Cristian Mungiu"
-    ],
+    "film": "Possible Love",
+    "studio": "Netflix",
+    "people": [],
     "winner": false
    },
    {
     "film": "Tender Loving Care",
     "studio": "Bleecker Street",
-    "people": [
-     "Mike Leigh"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "Wild Horse Nine",
     "studio": "Searchlight Pictures",
-    "people": [
-     "Martin McDonagh"
-    ],
+    "people": [],
     "winner": true
    }
   ],
   "Adapted Screenplay": [
    {
-    "film": "Dune: Part Three",
-    "studio": "Warner Bros.",
-    "people": [
-     "Brian K. Vaughan",
-     "Denis Villeneuve"
-    ],
+    "film": "I Play Rocky",
+    "studio": "Amazon MGM Studios",
+    "people": [],
     "winner": false
    },
    {
     "film": "The Invite",
     "studio": "A24",
-    "people": [
-     "Rashida Jones",
-     "Will McCormack"
-    ],
+    "people": [],
     "winner": true
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [
-     "Javier Ambrossi",
-     "Javier Calvo",
-     "Alberto Conejero"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [
-     "Christopher Nolan"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
-    "people": [
-     "Drew Goddard"
-    ],
+    "people": [],
     "winner": false
    }
   ],
@@ -417,95 +344,63 @@
    {
     "film": "Being Heumann",
     "studio": "Apple Original Films",
-    "people": [
-     "Adam Caldwell",
-     "Bernard Telsey"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "I Play Rocky",
     "studio": "Amazon MGM Studios",
-    "people": [
-     "Rick Montgomery"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [
-     "Eva Leira",
-     "Yolanda Serrano"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [
-     "John Papsidera"
-    ],
+    "people": [],
     "winner": true
    },
    {
     "film": "Wild Horse Nine",
     "studio": "Searchlight Pictures",
-    "people": [
-     "Sarah Finn"
-    ],
+    "people": [],
     "winner": false
    }
   ],
   "Animated Feature": [
    {
-    "film": "Iron Boy",
-    "studio": "Sony Pictures Classics",
-    "people": [
-     "Louis Clichy",
-     "Nicolas de Rosanbo",
-     "Fabrice Delville"
-    ],
+    "film": "Coyote vs. Acme",
+    "studio": "Ketchup Entertainment",
+    "people": [],
     "winner": false
    },
    {
-    "film": "Ray Gunn",
-    "studio": "Netflix",
-    "people": [
-     "Brad Bird",
-     "Lisa Beroud"
-    ],
+    "film": "Iron Boy",
+    "studio": "Sony Pictures Classics",
+    "people": [],
     "winner": false
    },
    {
     "film": "Tangles",
     "studio": "Independent Film Company",
-    "people": [
-     "Leah Nelson",
-     "Jay Grandin",
-     "Jennifer W. Ray",
-     "Lauren Miller Rogen",
-     "Seth Rogen"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "Toy Story 5",
     "studio": "Pixar",
-    "people": [
-     "Andrew Stanton",
-     "Lindsey Collins",
-     "Jessica Choi"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "Wildwood",
     "studio": "Laika",
-    "people": [
-     "Travis Knight",
-     "Sam Wilson"
-    ],
+    "people": [],
     "winner": true
    }
   ],
@@ -513,45 +408,31 @@
    {
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
-    "people": [
-     "Patrice Vermette (production designer)",
-     "Shane Vieau (set decorator)"
-    ],
-    "winner": false
-   },
-   {
-    "film": "The Further Mis-Adventures of Cliff Booth",
-    "studio": "Netflix",
-    "people": [
-     "Donald Graham Burt"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [
-     "Roger Bellés (production designer)",
-     "Judit Ferrer (set decorator)"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [
-     "Ruth De Jong (production designer)",
-     "Larry Dias (set decorator)"
-    ],
+    "people": [],
     "winner": true
    },
    {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
-    "people": [
-     "Charles Wood (production designer)",
-     "John Bush (set decorator)"
-    ],
+    "people": [],
+    "winner": false
+   },
+   {
+    "film": "Wildwood",
+    "studio": "Laika",
+    "people": [],
     "winner": false
    }
   ],
@@ -559,41 +440,31 @@
    {
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
-    "people": [
-     "Linus Sandgren"
-    ],
+    "people": [],
     "winner": true
+   },
+   {
+    "film": "Fatherland",
+    "studio": "Mubi",
+    "people": [],
+    "winner": false
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [
-     "Gris Jordana"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [
-     "Hoyte van Hoytema"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
-    "people": [
-     "Greig Fraser"
-    ],
-    "winner": false
-   },
-   {
-    "film": "Werwulf",
-    "studio": "Focus Features",
-    "people": [
-     "Jarin Blaschke"
-    ],
+    "people": [],
     "winner": false
    }
   ],
@@ -601,41 +472,31 @@
    {
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
-    "people": [
-     "Jacqueline West"
-    ],
+    "people": [],
+    "winner": false
+   },
+   {
+    "film": "I Love Boosters",
+    "studio": "Neon",
+    "people": [],
     "winner": false
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [
-     "Ana López Cobos"
-    ],
+    "people": [],
     "winner": true
-   },
-   {
-    "film": "Michael",
-    "studio": "Lionsgate",
-    "people": [
-     "Marci Rodgers"
-    ],
-    "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [
-     "Ellen Mirojnick"
-    ],
+    "people": [],
     "winner": false
    },
    {
-    "film": "Sense and Sensibility",
-    "studio": "Focus Features",
-    "people": [
-     "Grace Snell"
-    ],
+    "film": "Wuthering Heights",
+    "studio": "Warner Bros.",
+    "people": [],
     "winner": false
    }
   ],
@@ -643,46 +504,41 @@
    {
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
-    "people": [
-     "Joe Walker"
-    ],
+    "people": [],
     "winner": false
    },
    {
-    "film": "The Invite",
-    "studio": "A24",
-    "people": [
-     "Anthony Boys",
-     "Yorgos Mavropsaridis"
-    ],
+    "film": "La Bola Negra",
+    "studio": "Netflix",
+    "people": [],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [
-     "Jennifer Lame"
-    ],
+    "people": [],
     "winner": true
    },
    {
     "film": "Wild Horse Nine",
     "studio": "Searchlight Pictures",
-    "people": [
-     "Mikkel E.G. Nielsen"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "You Can See Everything",
     "studio": "A24",
-    "people": [
-     "Adam Locke-Norton"
-    ],
+    "people": [],
     "winner": false
    }
   ],
   "Makeup and Hairstyling": [
+   {
+    "film": "Digger",
+    "studio": "Warner Bros.",
+    "people": [],
+    "winner": false
+   },
    {
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
@@ -690,14 +546,8 @@
     "winner": true
    },
    {
-    "film": "Ebenezer: A Christmas Carol",
-    "studio": "Paramount Pictures",
-    "people": [],
-    "winner": false
-   },
-   {
-    "film": "Michael",
-    "studio": "Lionsgate",
+    "film": "The Odyssey",
+    "studio": "Universal Pictures",
     "people": [],
     "winner": false
    },
@@ -728,6 +578,12 @@
     "winner": false
    },
    {
+    "film": "The Mosquito Bowl",
+    "studio": "Netflix",
+    "people": [],
+    "winner": false
+   },
+   {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
     "people": [],
@@ -736,12 +592,6 @@
    {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
-    "people": [],
-    "winner": false
-   },
-   {
-    "film": "Werwulf",
-    "studio": "Focus Features",
     "people": [],
     "winner": false
    }
@@ -766,8 +616,8 @@
     "winner": false
    },
    {
-    "film": "Whalefall",
-    "studio": "20th Century Studios",
+    "film": "Star Wars: The Mandalorian and Grogu",
+    "studio": "Walt Disney Pictures",
     "people": [],
     "winner": false
    },
@@ -780,59 +630,56 @@
   ],
   "Original Score": [
    {
-    "film": "Disclosure Day",
-    "studio": "Universal Pictures",
-    "people": [
-     "John Williams"
-    ],
+    "film": "Artificial",
+    "studio": "Neon",
+    "people": [],
     "winner": false
    },
    {
-    "film": "Dune: Part Three",
-    "studio": "Warner Bros.",
-    "people": [
-     "Hans Zimmer"
-    ],
+    "film": "Disclosure Day",
+    "studio": "Universal Pictures",
+    "people": [],
     "winner": false
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [
-     "Raül Refree"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [
-     "Ludwig Göransson"
-    ],
+    "people": [],
     "winner": false
    },
    {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
-    "people": [
-     "Daniel Pemberton"
-    ],
+    "people": [],
     "winner": true
    }
   ],
   "Original Song": [
    {
+    "film": "Behemoth!",
+    "studio": "Searchlight Pictures",
+    "people": [],
+    "winner": false,
+    "song": "Your God is Sleeping"
+   },
+   {
     "film": "The Debut",
     "studio": "A24",
     "people": [],
-    "winner": true,
+    "winner": false,
     "song": "This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)"
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
     "people": [],
-    "winner": false,
+    "winner": true,
     "song": "La Nieve"
    },
    {
@@ -841,13 +688,6 @@
     "people": [],
     "winner": false,
     "song": "One Right Here"
-   },
-   {
-    "film": "Musk",
-    "studio": "Bleecker Street",
-    "people": [],
-    "winner": false,
-    "song": "Let Me Sell You a Dream"
    },
    {
     "film": "Toy Story 5",
@@ -874,12 +714,6 @@
     "film": "Once Upon a Time in Harlem",
     "studio": "Neon",
     "people": [],
-    "winner": true
-   },
-   {
-    "film": "One in a Million",
-    "studio": "Frontline",
-    "people": [],
     "winner": false
    },
    {
@@ -887,54 +721,49 @@
     "studio": "Sony Pictures Classics",
     "people": [],
     "winner": false
+   },
+   {
+    "film": "You Can See Everything",
+    "studio": "A24",
+    "people": [],
+    "winner": true
    }
   ],
   "International Feature": [
    {
+    "film": "All of a Sudden",
+    "studio": "Neon",
+    "people": [],
+    "winner": false,
+    "country": "Japan"
+   },
+   {
     "film": "Fjord",
     "studio": "Neon",
-    "people": [
-     "Cristian Mingui"
-    ],
+    "people": [],
     "winner": false,
     "country": "Romania"
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [
-     "Javier Ambrossi",
-     "Javier Calvo"
-    ],
+    "people": [],
     "winner": true,
     "country": "Spain"
    },
    {
     "film": "Minotaur",
     "studio": "Mubi",
-    "people": [
-     "Andrey Zvyagintsev"
-    ],
+    "people": [],
     "winner": false,
     "country": "France"
    },
    {
     "film": "Possible Love",
     "studio": "Netflix",
-    "people": [
-     "Lee Chang-dong"
-    ],
+    "people": [],
     "winner": false,
     "country": "South Korea"
-   },
-   {
-    "film": "Rose",
-    "studio": "Mubi",
-    "people": [
-     "Markus Schleinzer"
-    ],
-    "winner": false,
-    "country": "Austria"
    }
   ]
  }

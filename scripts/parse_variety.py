@@ -51,7 +51,26 @@ def _entry(m, winner, people):
     return e
 
 
+SAME_LINE = re.compile(r'^(?P<who>[^“"]+?)\s*,\s*(?P<film>[“"].+)$')
+
+
+def _split_same_line(lines):
+    """Variety sometimes prints 'Person, “Film” (Studio)' on one line; split it
+    into the person-first form (person line, then film line)."""
+    out = []
+    for raw in lines:
+        plain = STAR.sub("", raw).strip()
+        m = SAME_LINE.match(plain)
+        if m and FILM.match(m.group("film")):
+            out.append(m.group("who"))
+            out.append(m.group("film") + (" ***" if "***" in raw else ""))
+        else:
+            out.append(raw)
+    return out
+
+
 def parse_category(lines, title):
+    lines = _split_same_line(lines)
     first = FILM.match(STAR.sub("", lines[0]))
     film_first = first is not None
     entries, pending, pending_win = [], [], False

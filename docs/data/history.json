@@ -1,6 +1,378 @@
 {
  "updates": [
   {
+   "from": "2026-11-20",
+   "to": "2026-12-07",
+   "source_updated": "2026-12-07T01:33:40+00:00",
+   "new": [
+    {
+     "category": "Best Picture",
+     "film": "Possible Love",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Directing",
+     "film": "Possible Love",
+     "people": [
+      "Lee Chang Dong"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Actress",
+     "film": "Possible Love",
+     "people": [
+      "Jeon Do-yeon"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Supporting Actor",
+     "film": "La Bola Negra",
+     "people": [
+      "Guitarricadelafuente"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Supporting Actress",
+     "film": "Mouse",
+     "people": [
+      "Sophie Okonedo"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Screenplay",
+     "film": "Possible Love",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Adapted Screenplay",
+     "film": "I Play Rocky",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Animated Feature",
+     "film": "Coyote vs. Acme",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Production Design",
+     "film": "Wildwood",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Cinematography",
+     "film": "Fatherland",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Costume Design",
+     "film": "I Love Boosters",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Costume Design",
+     "film": "Wuthering Heights",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Film Editing",
+     "film": "La Bola Negra",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Makeup and Hairstyling",
+     "film": "Digger",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Makeup and Hairstyling",
+     "film": "The Odyssey",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Sound",
+     "film": "The Mosquito Bowl",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Visual Effects",
+     "film": "Star Wars: The Mandalorian and Grogu",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Original Score",
+     "film": "Artificial",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Original Song",
+     "film": "Behemoth!",
+     "people": [],
+     "winner": false,
+     "song": "Your God is Sleeping"
+    },
+    {
+     "category": "Documentary Feature",
+     "film": "You Can See Everything",
+     "people": [],
+     "winner": true
+    },
+    {
+     "category": "International Feature",
+     "film": "All of a Sudden",
+     "people": [],
+     "winner": false
+    }
+   ],
+   "dropped": [
+    {
+     "category": "Best Picture",
+     "film": "The Debut",
+     "people": [
+      "Jesse Eisenberg",
+      "Ali Herting",
+      "Dave McCary",
+      "Emma Stone"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Directing",
+     "film": "You Can See Everything",
+     "people": [
+      "Nathan Fielder",
+      "Lance Oppenheim"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Actress",
+     "film": "Dune: Part Three",
+     "people": [
+      "Zendaya"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Supporting Actor",
+     "film": "The Debut",
+     "people": [
+      "Paul Giamatti"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Supporting Actress",
+     "film": "Tender Loving Care",
+     "people": [
+      "Kate O’Flynn"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Screenplay",
+     "film": "Fjord",
+     "people": [
+      "Cristian Mungiu"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Adapted Screenplay",
+     "film": "Dune: Part Three",
+     "people": [
+      "Brian K. Vaughan",
+      "Denis Villeneuve"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Animated Feature",
+     "film": "Ray Gunn",
+     "people": [
+      "Brad Bird",
+      "Lisa Beroud"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Production Design",
+     "film": "The Further Mis-Adventures of Cliff Booth",
+     "people": [
+      "Donald Graham Burt"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Cinematography",
+     "film": "Werwulf",
+     "people": [
+      "Jarin Blaschke"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Costume Design",
+     "film": "Michael",
+     "people": [
+      "Marci Rodgers"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Costume Design",
+     "film": "Sense and Sensibility",
+     "people": [
+      "Grace Snell"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Film Editing",
+     "film": "The Invite",
+     "people": [
+      "Anthony Boys",
+      "Yorgos Mavropsaridis"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Makeup and Hairstyling",
+     "film": "Ebenezer: A Christmas Carol",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Makeup and Hairstyling",
+     "film": "Michael",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Sound",
+     "film": "Werwulf",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Visual Effects",
+     "film": "Whalefall",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Original Score",
+     "film": "Dune: Part Three",
+     "people": [
+      "Hans Zimmer"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Song",
+     "film": "Musk",
+     "people": [],
+     "winner": false,
+     "song": "Let Me Sell You a Dream"
+    },
+    {
+     "category": "Documentary Feature",
+     "film": "One in a Million",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "International Feature",
+     "film": "Rose",
+     "people": [
+      "Markus Schleinzer"
+     ],
+     "winner": false
+    }
+   ],
+   "winners": [
+    {
+     "category": "Directing",
+     "from": {
+      "film": "Dune: Part Three",
+      "people": [
+       "Denis Villeneuve"
+      ],
+      "winner": true
+     },
+     "to": {
+      "film": "The Odyssey",
+      "people": [
+       "Christopher Nolan"
+      ],
+      "winner": true
+     }
+    },
+    {
+     "category": "Actor",
+     "from": {
+      "film": "The Odyssey",
+      "people": [
+       "Matt Damon"
+      ],
+      "winner": true
+     },
+     "to": {
+      "film": "Wild Horse Nine",
+      "people": [
+       "John Malkovich"
+      ],
+      "winner": true
+     }
+    },
+    {
+     "category": "Original Song",
+     "from": {
+      "film": "The Debut",
+      "people": [],
+      "winner": true,
+      "song": "This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)"
+     },
+     "to": {
+      "film": "La Bola Negra",
+      "people": [],
+      "winner": true,
+      "song": "La Nieve"
+     }
+    },
+    {
+     "category": "Documentary Feature",
+     "from": {
+      "film": "Once Upon a Time in Harlem",
+      "people": [],
+      "winner": true
+     },
+     "to": {
+      "film": "You Can See Everything",
+      "people": [],
+      "winner": true
+     }
+    }
+   ]
+  },
+  {
    "from": "2026-11-14",
    "to": "2026-11-20",
    "source_updated": "2026-11-20T00:30:00+00:00",

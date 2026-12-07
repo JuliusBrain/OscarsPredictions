@@ -1,206 +1,278 @@
 {
- "from": "2026-11-08",
- "to": "2026-11-20",
+ "from": "2026-11-20",
+ "to": "2026-12-07",
  "entries": {
   "Best Picture|Artificial": "same",
-  "Best Picture|The Debut": "same",
   "Best Picture|Dune: Part Three": "same",
-  "Best Picture|I Play Rocky": "new",
+  "Best Picture|I Play Rocky": "same",
   "Best Picture|The Invite": "same",
   "Best Picture|La Bola Negra": "same",
   "Best Picture|The Odyssey": "same",
+  "Best Picture|Possible Love": "new",
   "Best Picture|Project Hail Mary": "same",
   "Best Picture|Wild Horse Nine": "same",
   "Best Picture|You Can See Everything": "same",
   "Directing|La Bola Negra": "same",
-  "Directing|You Can See Everything": "same",
-  "Directing|Wild Horse Nine": "new",
-  "Directing|The Odyssey": "same",
-  "Directing|Dune: Part Three": "same",
-  "Actor|The Odyssey": "winner_gained",
-  "Actor|I Play Rocky": "new",
-  "Actor|Wild Horse Nine": "same",
-  "Actor|Elsinore": "winner_lost",
+  "Directing|Possible Love": "new",
+  "Directing|Wild Horse Nine": "same",
+  "Directing|The Odyssey": "winner_gained",
+  "Directing|Dune: Part Three": "winner_lost",
+  "Actor|The Odyssey": "winner_lost",
+  "Actor|I Play Rocky": "same",
+  "Actor|Wild Horse Nine": "winner_gained",
+  "Actor|Elsinore": "same",
   "Actor|The Only Living Pickpocket in New York": "same",
+  "Actress|Possible Love": "new",
   "Actress|Rose": "same",
   "Actress|The Debut": "same",
   "Actress|Obsession": "same",
   "Actress|The Invite": "same",
-  "Actress|Dune: Part Three": "new",
   "Supporting Actor|Artificial": "same",
-  "Supporting Actor|The Debut": "same",
+  "Supporting Actor|La Bola Negra": "new",
   "Supporting Actor|The Odyssey": "same",
   "Supporting Actor|Wild Horse Nine": "same",
   "Supporting Actress|The Invite": "same",
   "Supporting Actress|The Odyssey": "same",
-  "Supporting Actress|Tender Loving Care": "new",
-  "Supporting Actress|You Can See Everything": "winner_gained",
+  "Supporting Actress|Mouse": "new",
+  "Supporting Actress|You Can See Everything": "same",
   "Original Screenplay|Artificial": "same",
   "Original Screenplay|The Debut": "same",
-  "Original Screenplay|Fjord": "new",
+  "Original Screenplay|Possible Love": "new",
   "Original Screenplay|Tender Loving Care": "same",
   "Original Screenplay|Wild Horse Nine": "same",
-  "Adapted Screenplay|Dune: Part Three": "same",
+  "Adapted Screenplay|I Play Rocky": "new",
   "Adapted Screenplay|The Invite": "same",
   "Adapted Screenplay|La Bola Negra": "same",
   "Adapted Screenplay|The Odyssey": "same",
   "Adapted Screenplay|Project Hail Mary": "same",
-  "Casting|Being Heumann": "new",
-  "Casting|I Play Rocky": "new",
+  "Casting|Being Heumann": "same",
+  "Casting|I Play Rocky": "same",
   "Casting|La Bola Negra": "same",
   "Casting|The Odyssey": "same",
   "Casting|Wild Horse Nine": "same",
+  "Animated Feature|Coyote vs. Acme": "new",
   "Animated Feature|Iron Boy": "same",
-  "Animated Feature|Ray Gunn": "same",
   "Animated Feature|Tangles": "same",
   "Animated Feature|Toy Story 5": "same",
   "Animated Feature|Wildwood": "same",
-  "Production Design|Dune: Part Three": "winner_lost",
-  "Production Design|The Further Mis-Adventures of Cliff Booth": "new",
+  "Production Design|Dune: Part Three": "same",
   "Production Design|La Bola Negra": "same",
-  "Production Design|The Odyssey": "winner_gained",
+  "Production Design|The Odyssey": "same",
   "Production Design|Project Hail Mary": "same",
-  "Cinematography|Dune: Part Three": "winner_gained",
+  "Production Design|Wildwood": "new",
+  "Cinematography|Dune: Part Three": "same",
+  "Cinematography|Fatherland": "new",
   "Cinematography|La Bola Negra": "same",
-  "Cinematography|The Odyssey": "winner_lost",
+  "Cinematography|The Odyssey": "same",
   "Cinematography|Project Hail Mary": "same",
-  "Cinematography|Werwulf": "same",
-  "Costume Design|Dune: Part Three": "winner_lost",
-  "Costume Design|La Bola Negra": "winner_gained",
-  "Costume Design|Michael": "new",
+  "Costume Design|Dune: Part Three": "same",
+  "Costume Design|I Love Boosters": "new",
+  "Costume Design|La Bola Negra": "same",
   "Costume Design|The Odyssey": "same",
-  "Costume Design|Sense and Sensibility": "same",
+  "Costume Design|Wuthering Heights": "new",
   "Film Editing|Dune: Part Three": "same",
-  "Film Editing|The Invite": "same",
+  "Film Editing|La Bola Negra": "new",
   "Film Editing|The Odyssey": "same",
   "Film Editing|Wild Horse Nine": "same",
   "Film Editing|You Can See Everything": "same",
+  "Makeup and Hairstyling|Digger": "new",
   "Makeup and Hairstyling|Dune: Part Three": "same",
-  "Makeup and Hairstyling|Ebenezer: A Christmas Carol": "same",
-  "Makeup and Hairstyling|Michael": "same",
+  "Makeup and Hairstyling|The Odyssey": "new",
   "Makeup and Hairstyling|Werwulf": "same",
   "Makeup and Hairstyling|Wicker": "same",
   "Sound|Behemoth!": "same",
   "Sound|Dune: Part Three": "same",
+  "Sound|The Mosquito Bowl": "new",
   "Sound|The Odyssey": "same",
   "Sound|Project Hail Mary": "same",
-  "Sound|Werwulf": "same",
   "Visual Effects|Avengers: Doomsday": "same",
   "Visual Effects|Dune: Part Three": "same",
   "Visual Effects|Project Hail Mary": "same",
-  "Visual Effects|Whalefall": "same",
+  "Visual Effects|Star Wars: The Mandalorian and Grogu": "new",
   "Visual Effects|Wildwood": "same",
+  "Original Score|Artificial": "new",
   "Original Score|Disclosure Day": "same",
-  "Original Score|Dune: Part Three": "same",
   "Original Score|La Bola Negra": "same",
   "Original Score|The Odyssey": "same",
   "Original Score|Project Hail Mary": "same",
-  "Original Song|The Debut": "same",
-  "Original Song|La Bola Negra": "same",
+  "Original Song|Behemoth!": "new",
+  "Original Song|The Debut": "winner_lost",
+  "Original Song|La Bola Negra": "winner_gained",
   "Original Song|Maserati: The Brothers": "same",
-  "Original Song|Musk": "same",
   "Original Song|Toy Story 5": "same",
   "Documentary Feature|American Doctor": "same",
   "Documentary Feature|Naza": "same",
-  "Documentary Feature|Once Upon a Time in Harlem": "same",
-  "Documentary Feature|One in a Million": "same",
+  "Documentary Feature|Once Upon a Time in Harlem": "winner_lost",
   "Documentary Feature|Rehearsals for a Revolution": "same",
+  "Documentary Feature|You Can See Everything": "new",
+  "International Feature|All of a Sudden": "new",
   "International Feature|Fjord": "same",
   "International Feature|La Bola Negra": "same",
   "International Feature|Minotaur": "same",
-  "International Feature|Possible Love": "same",
-  "International Feature|Rose": "same"
+  "International Feature|Possible Love": "same"
  },
  "dropped": [
   {
    "category": "Best Picture",
-   "film": "Elsinore",
+   "film": "The Debut",
    "people": [
-    "Mickey Liddell",
-    "Pete Shilaimon",
-    "Andrew Scott",
-    "Gaby Tana"
+    "Jesse Eisenberg",
+    "Ali Herting",
+    "Dave McCary",
+    "Emma Stone"
    ],
    "winner": false
   },
   {
    "category": "Directing",
-   "film": "Project Hail Mary",
+   "film": "You Can See Everything",
    "people": [
-    "Phil Lord",
-    "Christopher Miller"
-   ],
-   "winner": false
-  },
-  {
-   "category": "Actor",
-   "film": "Project Hail Mary",
-   "people": [
-    "Ryan Gosling"
+    "Nathan Fielder",
+    "Lance Oppenheim"
    ],
    "winner": false
   },
   {
    "category": "Actress",
-   "film": "Disclosure Day",
+   "film": "Dune: Part Three",
    "people": [
-    "Emily Blunt"
+    "Zendaya"
    ],
    "winner": false
   },
   {
    "category": "Supporting Actor",
-   "film": "La Bola Negra",
+   "film": "The Debut",
    "people": [
-    "Guitarricadelafuente"
+    "Paul Giamatti"
    ],
    "winner": false
   },
   {
    "category": "Supporting Actress",
-   "film": "Elsinore",
+   "film": "Tender Loving Care",
    "people": [
-    "Olivia Colman"
+    "Kate O’Flynn"
    ],
    "winner": false
   },
   {
    "category": "Original Screenplay",
-   "film": "Elsinore",
+   "film": "Fjord",
    "people": [
-    "Stephen Beresford"
+    "Cristian Mungiu"
    ],
    "winner": false
   },
   {
-   "category": "Casting",
+   "category": "Adapted Screenplay",
    "film": "Dune: Part Three",
    "people": [
-    "Francine Maisler"
+    "Brian K. Vaughan",
+    "Denis Villeneuve"
    ],
    "winner": false
   },
   {
-   "category": "Casting",
-   "film": "Elsinore",
+   "category": "Animated Feature",
+   "film": "Ray Gunn",
    "people": [
-    "Jessica Ronane"
+    "Brad Bird",
+    "Lisa Beroud"
    ],
    "winner": false
   },
   {
    "category": "Production Design",
+   "film": "The Further Mis-Adventures of Cliff Booth",
+   "people": [
+    "Donald Graham Burt"
+   ],
+   "winner": false
+  },
+  {
+   "category": "Cinematography",
    "film": "Werwulf",
    "people": [
-    "Craig Lathrop (production designer)",
-    "Anna Pinnock (set decorator)"
+    "Jarin Blaschke"
    ],
    "winner": false
   },
   {
    "category": "Costume Design",
-   "film": "Wuthering Heights",
+   "film": "Michael",
+   "people": [
+    "Marci Rodgers"
+   ],
+   "winner": false
+  },
+  {
+   "category": "Costume Design",
+   "film": "Sense and Sensibility",
+   "people": [
+    "Grace Snell"
+   ],
+   "winner": false
+  },
+  {
+   "category": "Film Editing",
+   "film": "The Invite",
+   "people": [
+    "Anthony Boys",
+    "Yorgos Mavropsaridis"
+   ],
+   "winner": false
+  },
+  {
+   "category": "Makeup and Hairstyling",
+   "film": "Ebenezer: A Christmas Carol",
    "people": [],
+   "winner": false
+  },
+  {
+   "category": "Makeup and Hairstyling",
+   "film": "Michael",
+   "people": [],
+   "winner": false
+  },
+  {
+   "category": "Sound",
+   "film": "Werwulf",
+   "people": [],
+   "winner": false
+  },
+  {
+   "category": "Visual Effects",
+   "film": "Whalefall",
+   "people": [],
+   "winner": false
+  },
+  {
+   "category": "Original Score",
+   "film": "Dune: Part Three",
+   "people": [
+    "Hans Zimmer"
+   ],
+   "winner": false
+  },
+  {
+   "category": "Original Song",
+   "film": "Musk",
+   "people": [],
+   "winner": false
+  },
+  {
+   "category": "Documentary Feature",
+   "film": "One in a Million",
+   "people": [],
+   "winner": false
+  },
+  {
+   "category": "International Feature",
+   "film": "Rose",
+   "people": [
+    "Markus Schleinzer"
+   ],
    "winner": false
   }
  ]
