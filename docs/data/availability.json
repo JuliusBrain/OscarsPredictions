@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-07",
  "tmdb_enabled": true,
  "films": {
   "american-doctor": {
@@ -29,7 +29,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "artificial": {
    "estimate": {
@@ -58,7 +58,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "avengers-doomsday": {
    "estimate": {
@@ -87,7 +87,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "behemoth": {
    "estimate": {
@@ -116,7 +116,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "being-heumann": {
    "tmdb_id": 1050981,
@@ -154,7 +154,7 @@
     "country": "AR"
    },
    "pl_digital": "2026-11-13",
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "disclosure-day": {
    "estimate": {
@@ -203,7 +203,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "dune-part-three": {
    "estimate": {
@@ -232,24 +232,21 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "ebenezer-a-christmas-carol": {
    "estimate": {
     "rent_buy": [
-     "2026-12-29",
-     "2027-01-28"
+     "2026-12-28",
+     "2027-02-11"
     ],
     "streaming": [
      "2027-02-11",
      "2027-05-12"
     ],
-    "basis": "A digital release is already dated 2026-12-29 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
-    "basis_kind": "digital",
-    "hint": {
-     "date": "2026-12-29",
-     "country": "US"
-    }
+    "basis": "Typical gap after the Polish cinema release: rent/buy about 6 to 13 weeks, subscription streaming about 3 to 6 months.",
+    "basis_kind": "typical",
+    "hint": null
    },
    "tmdb_id": 1567605,
    "tmdb_title": "Ebenezer",
@@ -262,12 +259,9 @@
     "free": []
    },
    "link": null,
-   "digital_hint": {
-    "date": "2026-12-29",
-    "country": "US"
-   },
+   "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "elsinore": {
    "estimate": {
@@ -296,7 +290,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "fjord": {
    "estimate": {
@@ -331,7 +325,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "i-play-rocky": {
    "tmdb_id": 1286656,
@@ -366,7 +360,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "iron-boy": {
    "estimate": {
@@ -395,7 +389,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "la-bola-negra": {
    "estimate": {
@@ -430,7 +424,7 @@
     "country": "CA"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "maserati-the-brothers": {
    "estimate": null,
@@ -447,7 +441,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "michael": {
    "estimate": {
@@ -499,7 +493,7 @@
     "country": "DE"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "minotaur": {
    "estimate": {
@@ -528,7 +522,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "musk": {
    "estimate": {
@@ -563,7 +557,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "naza": {
    "estimate": {
@@ -598,7 +592,7 @@
     "country": "GB"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "obsession": {
    "estimate": {
@@ -627,7 +621,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "once-upon-a-time-in-harlem": {
    "estimate": null,
@@ -644,7 +638,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "one-in-a-million": {
    "estimate": {
@@ -679,7 +673,7 @@
     "country": "DE"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "possible-love": {
    "estimate": {
@@ -716,7 +710,7 @@
     "country": "AS"
    },
    "pl_digital": "2026-11-06",
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "project-hail-mary": {
    "estimate": {
@@ -767,7 +761,7 @@
     "country": "DE"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "ray-gunn": {
    "estimate": {
@@ -802,7 +796,7 @@
     "country": "AE"
    },
    "pl_digital": "2026-12-18",
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "rehearsals-for-a-revolution": {
    "estimate": {
@@ -831,7 +825,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "rose": {
    "estimate": {
@@ -860,7 +854,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "sense-and-sensibility": {
    "estimate": {
@@ -895,7 +889,7 @@
     "country": "GB"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "tangles": {
    "estimate": null,
@@ -912,7 +906,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "tender-loving-care": {
    "estimate": null,
@@ -929,7 +923,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "the-debut": {
    "estimate": {
@@ -958,7 +952,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "the-drama": {
    "tmdb_id": 1325734,
@@ -1041,7 +1035,7 @@
     "country": "AR"
    },
    "pl_digital": "2026-12-23",
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "the-invite": {
    "estimate": {
@@ -1089,7 +1083,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "the-odyssey": {
    "estimate": {
@@ -1130,7 +1124,7 @@
     "country": "BR"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "the-only-living-pickpocket-in-new-york": {
    "estimate": null,
@@ -1147,7 +1141,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "toy-story-5": {
    "estimate": {
@@ -1196,7 +1190,7 @@
     "country": "RO"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "werwulf": {
    "estimate": {
@@ -1214,7 +1208,7 @@
    },
    "tmdb_id": 1421903,
    "tmdb_title": "Werwulf",
-   "tmdb_release_date": "2026-12-24",
+   "tmdb_release_date": "2026-12-25",
    "providers": {
     "flatrate": [],
     "rent": [],
@@ -1225,7 +1219,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "whalefall": {
    "estimate": {
@@ -1270,7 +1264,7 @@
     "country": "RO"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "wicker": {
    "estimate": {
@@ -1305,7 +1299,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "wild-horse-nine": {
    "estimate": {
@@ -1334,7 +1328,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "wildwood": {
    "estimate": {
@@ -1369,7 +1363,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   },
   "wuthering-heights": {
    "estimate": {
@@ -1455,7 +1449,7 @@
     "country": "CA"
    },
    "pl_digital": null,
-   "checked": "2026-12-05"
+   "checked": "2026-12-07"
   }
  }
 }
