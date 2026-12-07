@@ -4,6 +4,19 @@
  "films": {
   "all-of-a-sudden": {
    "tmdb_id": 1476614,
+   "estimate": {
+    "rent_buy": [
+     "2026-11-29",
+     "2027-01-13"
+    ],
+    "streaming": [
+     "2027-01-13",
+     "2027-04-13"
+    ],
+    "basis": "Typical gap after the Polish cinema release: rent/buy about 6 to 13 weeks, subscription streaming about 3 to 6 months.",
+    "basis_kind": "typical",
+    "hint": null
+   },
    "tmdb_title": "All of a Sudden",
    "tmdb_release_date": "2026-06-19",
    "providers": {
@@ -16,8 +29,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-07",
-   "estimate": null
+   "checked": "2026-12-07"
   },
   "american-doctor": {
    "estimate": {
@@ -175,6 +187,22 @@
   },
   "coyote-vs-acme": {
    "tmdb_id": 1204680,
+   "estimate": {
+    "rent_buy": [
+     "2026-09-29",
+     "2026-10-29"
+    ],
+    "streaming": [
+     "2027-02-18",
+     "2027-05-19"
+    ],
+    "basis": "A digital release is already dated 2026-09-29 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-09-29",
+     "country": "US"
+    }
+   },
    "tmdb_title": "Coyote vs. Acme",
    "tmdb_release_date": "2026-08-20",
    "providers": {
@@ -190,42 +218,10 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-07",
-   "estimate": {
-    "rent_buy": [
-     "2026-09-29",
-     "2026-10-29"
-    ],
-    "streaming": [
-     "2026-10-29",
-     "2027-01-27"
-    ],
-    "basis": "A digital release is already dated 2026-09-29 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
-    "basis_kind": "digital",
-    "hint": {
-     "date": "2026-09-29",
-     "country": "US"
-    }
-   }
+   "checked": "2026-12-07"
   },
   "digger": {
    "tmdb_id": 1248832,
-   "tmdb_title": "Digger",
-   "tmdb_release_date": "2026-09-28",
-   "providers": {
-    "flatrate": [],
-    "rent": [],
-    "buy": [],
-    "ads": [],
-    "free": []
-   },
-   "link": null,
-   "digital_hint": {
-    "date": "2026-12-29",
-    "country": "US"
-   },
-   "pl_digital": null,
-   "checked": "2026-12-07",
    "estimate": {
     "rent_buy": [
      "2026-12-29",
@@ -241,7 +237,23 @@
      "date": "2026-12-29",
      "country": "US"
     }
-   }
+   },
+   "tmdb_title": "Digger",
+   "tmdb_release_date": "2026-09-28",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": {
+    "date": "2026-12-29",
+    "country": "US"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-07"
   },
   "disclosure-day": {
    "estimate": {
@@ -381,6 +393,19 @@
   },
   "fatherland": {
    "tmdb_id": 1437696,
+   "estimate": {
+    "rent_buy": [
+     "2026-08-03",
+     "2026-09-17"
+    ],
+    "streaming": [
+     "2026-09-17",
+     "2026-12-16"
+    ],
+    "basis": "Typical gap after the Polish cinema release: rent/buy about 6 to 13 weeks, subscription streaming about 3 to 6 months.",
+    "basis_kind": "typical",
+    "hint": null
+   },
    "tmdb_title": "Fatherland",
    "tmdb_release_date": "2026-06-19",
    "providers": {
@@ -404,8 +429,7 @@
    "link": "https://www.themoviedb.org/movie/1437696-fatherland/watch?locale=PL",
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-07",
-   "estimate": null
+   "checked": "2026-12-07"
   },
   "fjord": {
    "estimate": {
@@ -444,6 +468,22 @@
   },
   "i-love-boosters": {
    "tmdb_id": 1227877,
+   "estimate": {
+    "rent_buy": [
+     "2026-06-23",
+     "2026-07-23"
+    ],
+    "streaming": [
+     "2026-07-23",
+     "2026-10-21"
+    ],
+    "basis": "A digital release is already dated 2026-06-23 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-06-23",
+     "country": "US"
+    }
+   },
    "tmdb_title": "I Love Boosters",
    "tmdb_release_date": "2026-05-21",
    "providers": {
@@ -463,23 +503,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-07",
-   "estimate": {
-    "rent_buy": [
-     "2026-06-23",
-     "2026-07-23"
-    ],
-    "streaming": [
-     "2026-07-23",
-     "2026-10-21"
-    ],
-    "basis": "A digital release is already dated 2026-06-23 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
-    "basis_kind": "digital",
-    "hint": {
-     "date": "2026-06-23",
-     "country": "US"
-    }
-   }
+   "checked": "2026-12-07"
   },
   "i-play-rocky": {
    "tmdb_id": 1286656,
@@ -679,9 +703,22 @@
    "checked": "2026-12-07"
   },
   "mouse": {
-   "tmdb_id": 1241052,
+   "tmdb_id": 1481690,
+   "estimate": {
+    "rent_buy": [
+     "2026-06-11",
+     "2026-07-26"
+    ],
+    "streaming": [
+     "2026-07-26",
+     "2026-10-24"
+    ],
+    "basis": "Typical gap after the Polish cinema release: rent/buy about 6 to 13 weeks, subscription streaming about 3 to 6 months.",
+    "basis_kind": "typical",
+    "hint": null
+   },
    "tmdb_title": "Mouse",
-   "tmdb_release_date": "2026-11-06",
+   "tmdb_release_date": "2026-08-21",
    "providers": {
     "flatrate": [],
     "rent": [],
@@ -692,8 +729,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-07",
-   "estimate": null
+   "checked": "2026-12-07"
   },
   "musk": {
    "estimate": {
@@ -1064,15 +1100,32 @@
   },
   "star-wars-the-mandalorian-and-grogu": {
    "tmdb_id": null,
+   "estimate": {
+    "rent_buy": [
+     "2026-07-06",
+     "2026-08-20"
+    ],
+    "streaming": [
+     "2026-08-20",
+     "2026-11-18"
+    ],
+    "basis": "Typical gap after the Polish cinema release: rent/buy about 6 to 13 weeks, subscription streaming about 3 to 6 months.",
+    "basis_kind": "typical",
+    "hint": null
+   },
    "unmatched": true,
    "candidates": [
     {
      "id": 1228710,
      "title": "The Mandalorian and Grogu",
      "release_date": "2026-05-20"
+    },
+    {
+     "id": 1228710,
+     "title": "The Mandalorian and Grogu",
+     "release_date": "2026-05-20"
     }
-   ],
-   "estimate": null
+   ]
   },
   "tangles": {
    "estimate": null,
@@ -1270,6 +1323,22 @@
   },
   "the-mosquito-bowl": {
    "tmdb_id": 1458300,
+   "estimate": {
+    "rent_buy": [
+     "2026-11-25",
+     "2026-12-25"
+    ],
+    "streaming": [
+     "2027-02-23",
+     "2027-05-24"
+    ],
+    "basis": "A digital release is already dated 2026-11-25 in AU; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-11-25",
+     "country": "AU"
+    }
+   },
    "tmdb_title": "The Mosquito Bowl",
    "tmdb_release_date": "2026-10-29",
    "providers": {
@@ -1287,23 +1356,7 @@
     "country": "AU"
    },
    "pl_digital": "2026-11-25",
-   "checked": "2026-12-07",
-   "estimate": {
-    "rent_buy": [
-     "2026-11-25",
-     "2026-12-25"
-    ],
-    "streaming": [
-     "2026-12-25",
-     "2027-03-25"
-    ],
-    "basis": "A digital release is already dated 2026-11-25 in AU; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
-    "basis_kind": "digital",
-    "hint": {
-     "date": "2026-11-25",
-     "country": "AU"
-    }
-   }
+   "checked": "2026-12-07"
   },
   "the-odyssey": {
    "estimate": {

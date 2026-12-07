@@ -1,4 +1,16 @@
 {
+ "all-of-a-sudden": {
+  "world_premiere": "2026-05-15",
+  "pl_cinema_main": null,
+  "title_pl": "Niespodziewane",
+  "title_original": "Soudain",
+  "year": 2026,
+  "pl_cinema": "2026-10-15",
+  "dates_conflict": false,
+  "url": "https://www.filmweb.pl/film/Niespodziewane-2026-10111206",
+  "fetched": "2026-12-07",
+  "stale": false
+ },
  "american-doctor": {
   "world_premiere": "2026-01-23",
   "pl_cinema_main": null,
@@ -59,6 +71,30 @@
   "fetched": "2026-12-07",
   "stale": false
  },
+ "coyote-vs-acme": {
+  "world_premiere": "2026-08-20",
+  "pl_cinema_main": "2026-11-20",
+  "title_pl": "Struś Pędziwiatr i zemsta Kojota",
+  "title_original": "Coyote vs. Acme",
+  "year": 2026,
+  "pl_cinema": "2026-11-20",
+  "dates_conflict": false,
+  "url": "https://www.filmweb.pl/film/Stru%C5%9B+P%C4%99dziwiatr+i+zemsta+Kojota-2026-867775",
+  "fetched": "2026-12-07",
+  "stale": false
+ },
+ "digger": {
+  "world_premiere": "2026-09-22",
+  "pl_cinema_main": "2026-10-09",
+  "title_pl": "Digger",
+  "title_original": "Digger",
+  "year": 2026,
+  "pl_cinema": "2026-10-09",
+  "dates_conflict": false,
+  "url": "https://www.filmweb.pl/film/Digger-2026-10104607",
+  "fetched": "2026-12-07",
+  "stale": false
+ },
  "disclosure-day": {
   "world_premiere": "2026-06-10",
   "pl_cinema_main": "2026-06-10",
@@ -107,6 +143,18 @@
   "fetched": "2026-12-07",
   "stale": false
  },
+ "fatherland": {
+  "world_premiere": "2026-05-14",
+  "pl_cinema_main": "2026-06-19",
+  "title_pl": "Ojczyzna",
+  "title_original": "Ojczyzna",
+  "year": 2026,
+  "pl_cinema": "2026-06-19",
+  "dates_conflict": false,
+  "url": "https://www.filmweb.pl/film/Ojczyzna-2026-10074985",
+  "fetched": "2026-12-07",
+  "stale": false
+ },
  "fjord": {
   "world_premiere": "2026-05-18",
   "pl_cinema_main": "2027-01-29",
@@ -116,6 +164,18 @@
   "pl_cinema": "2027-01-29",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Fiord-2026-10100686",
+  "fetched": "2026-12-07",
+  "stale": false
+ },
+ "i-love-boosters": {
+  "world_premiere": "2026-03-12",
+  "pl_cinema_main": null,
+  "title_pl": "I Love Boosters",
+  "title_original": "I Love Boosters",
+  "year": 2026,
+  "pl_cinema": null,
+  "dates_conflict": false,
+  "url": "https://www.filmweb.pl/film/I+Love+Boosters-2026-10062721",
   "fetched": "2026-12-07",
   "stale": false
  },
@@ -189,6 +249,18 @@
   "pl_cinema": "2027-02-05",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Minotaur-2026-10076774",
+  "fetched": "2026-12-07",
+  "stale": false
+ },
+ "mouse": {
+  "world_premiere": "2026-02-13",
+  "pl_cinema_main": null,
+  "title_pl": "Mysz",
+  "title_original": "Mouse",
+  "year": 2026,
+  "pl_cinema": "2026-04-27",
+  "dates_conflict": false,
+  "url": "https://www.filmweb.pl/film/Mouse-2026-10076537",
   "fetched": "2026-12-07",
   "stale": false
  },
@@ -324,6 +396,18 @@
   "fetched": "2026-12-05",
   "stale": false
  },
+ "star-wars-the-mandalorian-and-grogu": {
+  "world_premiere": "2026-05-20",
+  "pl_cinema_main": "2026-05-22",
+  "title_pl": "Gwiezdne wojny: Mandalorian i Grogu",
+  "title_original": "Star Wars: The Mandalorian and Grogu",
+  "year": 2026,
+  "pl_cinema": "2026-05-22",
+  "dates_conflict": false,
+  "url": "https://www.filmweb.pl/film/Gwiezdne+wojny:+Mandalorian+i+Grogu-2026-10046150",
+  "fetched": "2026-12-07",
+  "stale": false
+ },
  "tangles": {
   "world_premiere": "2026-05-14",
   "pl_cinema_main": null,
@@ -394,6 +478,18 @@
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Zaproszenie-2026-10109168",
   "fetched": "2026-12-05",
+  "stale": false
+ },
+ "the-mosquito-bowl": {
+  "world_premiere": "2026-10-22",
+  "pl_cinema_main": "2026-11-25",
+  "title_pl": "The Mosquito Bowl",
+  "title_original": "The Mosquito Bowl",
+  "year": 2026,
+  "pl_cinema": "2026-11-25",
+  "dates_conflict": false,
+  "url": "https://www.filmweb.pl/film/The+Mosquito+Bowl-2026-10092959",
+  "fetched": "2026-12-07",
   "stale": false
  },
  "the-odyssey": {
