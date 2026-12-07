@@ -6,7 +6,7 @@
   var PLAN_CATS = ['Best Picture', 'Directing', 'Actor', 'Actress', 'Supporting Actor', 'Supporting Actress', 'Original Screenplay', 'Adapted Screenplay'];
   var SUPPORTING = ['Supporting Actor', 'Supporting Actress'];
   var PEOPLE_CATS = ['Directing', 'Actor', 'Actress', 'Supporting Actor', 'Supporting Actress'];
-  var state = { lang: 'en', theme: 'modern', mode: 'predicted', tab: 'films', cat: 'All', filter: 'all', changed: false, open: {}, supp: true, share: null, nowKind: 'all', awardsTracked: false, cal: null };
+  var state = { lang: 'en', theme: 'modern', mode: 'predicted', tab: 'films', cat: 'All', filter: 'all', changed: false, open: {}, supp: true, share: null, nowKind: 'all', nowSeen: false, awardsTracked: false, cal: null };
   var filmweb = {}, availability = { films: {}, tmdb_enabled: false };
   var data = null, registry = null, official = null, changes = { entries: {}, dropped: [] }, history = { updates: [] };
   var watched = {}, ops = [], remoteSha = null, saveTimer = null, saving = false;
@@ -923,7 +923,7 @@
     var box = document.getElementById('nowlist');
     if (!box) return;
     var items = Object.keys(registry.films).map(function (k) { return registry.films[k]; })
-      .filter(function (f) { return f.active && !watched[f.id]; })
+      .filter(function (f) { return f.active && (state.nowSeen || !watched[f.id]); })
       .map(function (f) { return { f: f, ws: watchStatus(f) }; })
       .filter(function (x) { return x.ws.any; });
     items.forEach(function (x) { x.stream = x.ws.groups[0][1].length > 0; });
@@ -942,6 +942,10 @@
       b.onclick = function () { state.nowKind = k; renderNow(); };
       chips.appendChild(b);
     });
+    var sb = el('button', 'chip', t('now.seen'));
+    sb.setAttribute('aria-pressed', String(state.nowSeen));
+    sb.onclick = function () { state.nowSeen = !state.nowSeen; renderNow(); };
+    chips.appendChild(sb);
 
     var head = document.getElementById('nowhead');
     head.textContent = '';
