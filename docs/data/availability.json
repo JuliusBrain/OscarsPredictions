@@ -2,6 +2,23 @@
  "generated": "2026-12-07",
  "tmdb_enabled": true,
  "films": {
+  "all-of-a-sudden": {
+   "tmdb_id": 1476614,
+   "tmdb_title": "All of a Sudden",
+   "tmdb_release_date": "2026-06-19",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-07",
+   "estimate": null
+  },
   "american-doctor": {
    "estimate": {
     "rent_buy": [
@@ -156,6 +173,76 @@
    "pl_digital": "2026-11-13",
    "checked": "2026-12-07"
   },
+  "coyote-vs-acme": {
+   "tmdb_id": 1204680,
+   "tmdb_title": "Coyote vs. Acme",
+   "tmdb_release_date": "2026-08-20",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": {
+    "date": "2026-09-29",
+    "country": "US"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-07",
+   "estimate": {
+    "rent_buy": [
+     "2026-09-29",
+     "2026-10-29"
+    ],
+    "streaming": [
+     "2026-10-29",
+     "2027-01-27"
+    ],
+    "basis": "A digital release is already dated 2026-09-29 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-09-29",
+     "country": "US"
+    }
+   }
+  },
+  "digger": {
+   "tmdb_id": 1248832,
+   "tmdb_title": "Digger",
+   "tmdb_release_date": "2026-09-28",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": {
+    "date": "2026-12-29",
+    "country": "US"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-07",
+   "estimate": {
+    "rent_buy": [
+     "2026-12-29",
+     "2027-01-28"
+    ],
+    "streaming": [
+     "2027-01-28",
+     "2027-04-28"
+    ],
+    "basis": "A digital release is already dated 2026-12-29 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-12-29",
+     "country": "US"
+    }
+   }
+  },
   "disclosure-day": {
    "estimate": {
     "rent_buy": [
@@ -292,6 +379,34 @@
    "pl_digital": null,
    "checked": "2026-12-07"
   },
+  "fatherland": {
+   "tmdb_id": 1437696,
+   "tmdb_title": "Fatherland",
+   "tmdb_release_date": "2026-06-19",
+   "providers": {
+    "flatrate": [
+     "Polsat Box Go"
+    ],
+    "rent": [
+     "Amazon Video",
+     "Pilot WP",
+     "Player",
+     "Premiery Canal+",
+     "Rakuten TV"
+    ],
+    "buy": [
+     "Pilot WP",
+     "Rakuten TV"
+    ],
+    "ads": [],
+    "free": []
+   },
+   "link": "https://www.themoviedb.org/movie/1437696-fatherland/watch?locale=PL",
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-07",
+   "estimate": null
+  },
   "fjord": {
    "estimate": {
     "rent_buy": [
@@ -326,6 +441,45 @@
    },
    "pl_digital": null,
    "checked": "2026-12-07"
+  },
+  "i-love-boosters": {
+   "tmdb_id": 1227877,
+   "tmdb_title": "I Love Boosters",
+   "tmdb_release_date": "2026-05-21",
+   "providers": {
+    "flatrate": [],
+    "rent": [
+     "Amazon Video"
+    ],
+    "buy": [
+     "Amazon Video"
+    ],
+    "ads": [],
+    "free": []
+   },
+   "link": "https://www.themoviedb.org/movie/1227877-i-love-boosters/watch?locale=PL",
+   "digital_hint": {
+    "date": "2026-06-23",
+    "country": "US"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-07",
+   "estimate": {
+    "rent_buy": [
+     "2026-06-23",
+     "2026-07-23"
+    ],
+    "streaming": [
+     "2026-07-23",
+     "2026-10-21"
+    ],
+    "basis": "A digital release is already dated 2026-06-23 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-06-23",
+     "country": "US"
+    }
+   }
   },
   "i-play-rocky": {
    "tmdb_id": 1286656,
@@ -523,6 +677,23 @@
    "digital_hint": null,
    "pl_digital": null,
    "checked": "2026-12-07"
+  },
+  "mouse": {
+   "tmdb_id": 1241052,
+   "tmdb_title": "Mouse",
+   "tmdb_release_date": "2026-11-06",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-07",
+   "estimate": null
   },
   "musk": {
    "estimate": {
@@ -891,6 +1062,18 @@
    "pl_digital": null,
    "checked": "2026-12-07"
   },
+  "star-wars-the-mandalorian-and-grogu": {
+   "tmdb_id": null,
+   "unmatched": true,
+   "candidates": [
+    {
+     "id": 1228710,
+     "title": "The Mandalorian and Grogu",
+     "release_date": "2026-05-20"
+    }
+   ],
+   "estimate": null
+  },
   "tangles": {
    "estimate": null,
    "tmdb_id": 1316999,
@@ -1084,6 +1267,43 @@
    },
    "pl_digital": null,
    "checked": "2026-12-07"
+  },
+  "the-mosquito-bowl": {
+   "tmdb_id": 1458300,
+   "tmdb_title": "The Mosquito Bowl",
+   "tmdb_release_date": "2026-10-29",
+   "providers": {
+    "flatrate": [
+     "Netflix"
+    ],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": "https://www.themoviedb.org/movie/1458300-the-mosquito-bowl/watch?locale=PL",
+   "digital_hint": {
+    "date": "2026-11-25",
+    "country": "AU"
+   },
+   "pl_digital": "2026-11-25",
+   "checked": "2026-12-07",
+   "estimate": {
+    "rent_buy": [
+     "2026-11-25",
+     "2026-12-25"
+    ],
+    "streaming": [
+     "2026-12-25",
+     "2027-03-25"
+    ],
+    "basis": "A digital release is already dated 2026-11-25 in AU; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-11-25",
+     "country": "AU"
+    }
+   }
   },
   "the-odyssey": {
    "estimate": {
@@ -1414,7 +1634,7 @@
     "country": "DE"
    },
    "pl_digital": "2026-05-01",
-   "checked": "2026-11-19"
+   "checked": "2026-12-07"
   },
   "you-can-see-everything": {
    "estimate": {

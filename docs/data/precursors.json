@@ -461,7 +461,7 @@
         "Mouse"
        ],
        "winner": true,
-       "film_id": null
+       "film_id": "mouse"
       },
       {
        "text": "The Only Living Pickpocket in New York",
@@ -1170,7 +1170,7 @@
         "Mouse"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "mouse"
       },
       {
        "text": "Paper Tiger – James Gray, director; Andrea Bucko, Leonardo Maria del Vecchio, Gary Farkas, James Gray, Anthony Katagas, Andrea Leone, Raffaella Leone, Marco Perego, Carlo Salem, Rodrigo Teixeira, producers",
@@ -1232,7 +1232,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       },
       {
        "text": "Sandra Wollner – Everytime",
@@ -1370,7 +1370,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       },
       {
        "text": "The Invite – Will McCormack and Rashida Jones",
@@ -1470,7 +1470,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       },
       {
        "text": "Blue Heron – Sophy Romvari, director; Ryan Bobkin, Sara Wylie, Sophy Romvari, Gábor Osváth, producers",
@@ -1494,7 +1494,7 @@
         "Fatherland"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "fatherland"
       },
       {
        "text": "Filipiñana – Rafael Manuel, director; Bianca Balbuena, Jeremy Chua, Omar El Kadi, Bradley Liew, Rafael Manuel, Alex Polunin, Nadia Turincev, producers",
@@ -1674,7 +1674,7 @@
         "Fatherland"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "fatherland"
       },
       {
        "text": "Kate O'Flynn – Tender Loving Care as Amy",
@@ -1690,7 +1690,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       },
       {
        "text": "Channing Tatum – Josephine as Damien",
@@ -2327,7 +2327,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       },
       {
        "text": "Club Kid",
@@ -2435,7 +2435,7 @@
         "Coyote vs. Acme"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "coyote-vs-acme"
       },
       {
        "text": "Iron Boy",
@@ -2489,7 +2489,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       },
       {
        "text": "Fatherland",
@@ -2497,7 +2497,7 @@
         "Fatherland"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "fatherland"
       },
       {
        "text": "Fjord",
@@ -2605,7 +2605,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       },
       {
        "text": "Sandra Hüller – Rose as Rose",
@@ -2659,7 +2659,7 @@
         "Digger"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "digger"
       },
       {
        "text": "Ryan Gosling – Project Hail Mary as Dr. Ryland Grace",
@@ -2829,7 +2829,7 @@
         "Fatherland"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "fatherland"
       },
       {
        "text": "Samantha Morton – The Odyssey as Circe",
@@ -2853,7 +2853,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       }
      ]
     },
@@ -2883,7 +2883,7 @@
         "Digger"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "digger"
       },
       {
        "text": "Martin McDonagh – Wild Horse Nine",
@@ -2937,7 +2937,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       },
       {
        "text": "Lee Chang-dong and Oh Jung-mi – Possible Love",
@@ -3492,7 +3492,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       },
       {
        "text": "Sophie Okonedo – Mouse as Helen Bell",
@@ -3500,7 +3500,7 @@
         "Mouse"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "mouse"
       },
       {
        "text": "Amanda Seyfried – You Can See Everything as Elizabeth Holmes",
@@ -3538,7 +3538,7 @@
         "Mouse"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "mouse"
       },
       {
        "text": "Mason Reeves – Josephine as Josephine",
@@ -3700,7 +3700,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       },
       {
        "text": "The Invite – Will McCormack and Rashida Jones",
@@ -3738,7 +3738,7 @@
         "Digger"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "digger"
       },
       {
        "text": "Dune: Part Three – Linus Sandgren",
@@ -3854,7 +3854,7 @@
         "I Love Boosters"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "i-love-boosters"
       },
       {
        "text": "La bola negra – Ana López Cobos",
@@ -3908,7 +3908,7 @@
         "Digger"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "digger"
       },
       {
        "text": "Dune: Part Three – Patrice Vermette and Shane Vieau",
@@ -4070,7 +4070,7 @@
         "Digger"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "digger"
       },
       {
        "text": "Dune: Part Three – Heike Merker, Love Larson and Eva von Bahr",
@@ -4170,7 +4170,7 @@
         "Coyote vs. Acme"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "coyote-vs-acme"
       },
       {
        "text": "Dune: Part Three – Paul Lambert, Mag Sarnowska, Eric Barba and Gerd Nefzer",
@@ -4278,7 +4278,7 @@
         "Coyote vs. Acme"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "coyote-vs-acme"
       },
       {
        "text": "Hoppers – Daniel Chong",
@@ -4340,7 +4340,7 @@
         "Coyote vs. Acme"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "coyote-vs-acme"
       },
       {
        "text": "The Debut",
@@ -4386,7 +4386,7 @@
         "All of a Sudden"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "all-of-a-sudden"
       },
       {
        "text": "Fatherland • Poland",
@@ -4394,7 +4394,7 @@
         "Fatherland"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "fatherland"
       },
       {
        "text": "Fjord • Romania",
@@ -5703,6 +5703,32 @@
     "winner": true
    }
   ],
+  "mouse": [
+   {
+    "event": "nbr",
+    "category": "Top 10 Independent Films",
+    "oscar": null,
+    "winner": true
+   },
+   {
+    "event": "gotham",
+    "category": "Best Feature",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Supporting Actress",
+    "oscar": "Supporting Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Young Actor/Actress",
+    "oscar": "Actress",
+    "winner": false
+   }
+  ],
   "the-only-living-pickpocket-in-new-york": [
    {
     "event": "nbr",
@@ -5910,6 +5936,112 @@
     "event": "critics",
     "category": "Best Comedy",
     "oscar": null,
+    "winner": false
+   }
+  ],
+  "all-of-a-sudden": [
+   {
+    "event": "gotham",
+    "category": "Best Director",
+    "oscar": "Directing",
+    "winner": false
+   },
+   {
+    "event": "gotham",
+    "category": "Best Adapted Screenplay",
+    "oscar": "Adapted Screenplay",
+    "winner": false
+   },
+   {
+    "event": "gotham",
+    "category": "Best International Feature",
+    "oscar": "International Feature",
+    "winner": false
+   },
+   {
+    "event": "gotham",
+    "category": "Outstanding Supporting Performance",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "globes",
+    "category": "Best Motion Picture – Drama",
+    "oscar": "Best Picture",
+    "winner": false
+   },
+   {
+    "event": "globes",
+    "category": "Best Motion Picture – Non-English Language",
+    "oscar": "International Feature",
+    "winner": false
+   },
+   {
+    "event": "globes",
+    "category": "Best Female Actor in a Motion Picture – Drama",
+    "oscar": "Actress",
+    "winner": false
+   },
+   {
+    "event": "globes",
+    "category": "Best Supporting Female Actor in a Motion Picture",
+    "oscar": "Supporting Actress",
+    "winner": false
+   },
+   {
+    "event": "globes",
+    "category": "Best Screenplay",
+    "oscar": "Screenplay",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Supporting Actress",
+    "oscar": "Supporting Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Adapted Screenplay",
+    "oscar": "Adapted Screenplay",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Foreign Language Film",
+    "oscar": "International Feature",
+    "winner": false
+   }
+  ],
+  "fatherland": [
+   {
+    "event": "gotham",
+    "category": "Best International Feature",
+    "oscar": "International Feature",
+    "winner": false
+   },
+   {
+    "event": "gotham",
+    "category": "Outstanding Supporting Performance",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "globes",
+    "category": "Best Motion Picture – Non-English Language",
+    "oscar": "International Feature",
+    "winner": false
+   },
+   {
+    "event": "globes",
+    "category": "Best Supporting Female Actor in a Motion Picture",
+    "oscar": "Supporting Actress",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Foreign Language Film",
+    "oscar": "International Feature",
     "winner": false
    }
   ],
@@ -6267,6 +6399,32 @@
     "winner": false
    }
   ],
+  "coyote-vs-acme": [
+   {
+    "event": "globes",
+    "category": "Best Motion Picture – Animated",
+    "oscar": "Animated Feature",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Visual Effects",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Animated Feature",
+    "oscar": "Animated Feature",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Comedy",
+    "oscar": null,
+    "winner": false
+   }
+  ],
   "iron-boy": [
    {
     "event": "globes",
@@ -6393,6 +6551,38 @@
     "winner": false
    }
   ],
+  "digger": [
+   {
+    "event": "globes",
+    "category": "Best Male Actor in a Motion Picture – Musical or Comedy",
+    "oscar": "Actor",
+    "winner": false
+   },
+   {
+    "event": "globes",
+    "category": "Best Director",
+    "oscar": "Directing",
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Cinematography",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Production Design",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Hair and Makeup",
+    "oscar": null,
+    "winner": false
+   }
+  ],
   "wicker": [
    {
     "event": "globes",
@@ -6483,6 +6673,14 @@
    {
     "event": "critics",
     "category": "Best Stunt Design",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "i-love-boosters": [
+   {
+    "event": "critics",
+    "category": "Best Costume Design",
     "oscar": null,
     "winner": false
    }
