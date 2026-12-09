@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "events": [
   {
    "id": "nbr",
@@ -2308,12 +2308,6 @@
        "films": [],
        "winner": false,
        "film_id": null
-      },
-      {
-       "text": "85th →",
-       "films": [],
-       "winner": false,
-       "film_id": null
       }
      ]
     },
@@ -2484,7 +2478,7 @@
      "oscar": "International Feature",
      "entries": [
       {
-       "text": "All of a Sudden",
+       "text": "All of a Sudden (France)",
        "films": [
         "All of a Sudden"
        ],
@@ -2492,7 +2486,7 @@
        "film_id": "all-of-a-sudden"
       },
       {
-       "text": "Fatherland",
+       "text": "Fatherland (Poland)",
        "films": [
         "Fatherland"
        ],
@@ -2500,7 +2494,7 @@
        "film_id": "fatherland"
       },
       {
-       "text": "Fjord",
+       "text": "Fjord (Romania/France/Norway)",
        "films": [
         "Fjord"
        ],
@@ -2508,7 +2502,7 @@
        "film_id": "fjord"
       },
       {
-       "text": "La bola negra",
+       "text": "La bola negra (Spain)",
        "films": [
         "La bola negra"
        ],
@@ -2516,7 +2510,7 @@
        "film_id": "la-bola-negra"
       },
       {
-       "text": "Minotaur",
+       "text": "Minotaur (France)",
        "films": [
         "Minotaur"
        ],
@@ -2524,7 +2518,7 @@
        "film_id": "minotaur"
       },
       {
-       "text": "Possible Love",
+       "text": "Possible Love (South Korea)",
        "films": [
         "Possible Love"
        ],
@@ -2762,20 +2756,20 @@
        "film_id": "artificial"
       },
       {
-       "text": "Guitarricadelafuente – La bola negra as Sebastián",
-       "films": [
-        "La bola negra"
-       ],
-       "winner": false,
-       "film_id": "la-bola-negra"
-      },
-      {
        "text": "Paul Giamatti – The Debut as Jerry Blankenbuehler",
        "films": [
         "The Debut"
        ],
        "winner": false,
        "film_id": "the-debut"
+      },
+      {
+       "text": "Guitarricadelafuente – La bola negra as Sebastián Azcuna",
+       "films": [
+        "La bola negra"
+       ],
+       "winner": false,
+       "film_id": "la-bola-negra"
       },
       {
        "text": "John Leguizamo – The Odyssey as Eumaeus",
@@ -3102,7 +3096,7 @@
        "film_id": "toy-story-5"
       },
       {
-       "text": "\"La Nieve\" (Guitarricadelafuente, Raül Refree and Lucas Durán) – La bola negra",
+       "text": "\"La Nieve\" (Guitarricadelafuente and Raül Refree) – La bola negra",
        "films": [
         "La bola negra"
        ],
@@ -3118,7 +3112,7 @@
        "film_id": "wildwood"
       },
       {
-       "text": "\"This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)\" (Jesse Eisenberg) – The Debut",
+       "text": "\"This City May Have Chewed Me Up (But It Hasn't Spit Me Out)\" (Jesse Eisenberg) – The Debut",
        "films": [
         "The Debut"
        ],
@@ -3126,7 +3120,7 @@
        "film_id": "the-debut"
       },
       {
-       "text": "\"When I'm Home\" (James Blake, Ludwig Göransson, Travis Scott and Christopher Nolan) – The Odyssey",
+       "text": "\"When I'm Home\" (James Blake, Ludwig Göransson, Travis Scott, Christopher Nolan) – The Odyssey",
        "films": [
         "The Odyssey"
        ],
@@ -3140,6 +3134,102 @@
        ],
        "winner": false,
        "film_id": "behemoth"
+      }
+     ]
+    },
+    {
+     "label": "Film",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Film: Drama",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Film: Musical or Comedy",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Actor: Drama",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Actor: Musical or Comedy",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Actress: Drama",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Actress: Musical or Comedy",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Supporting Actor",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Supporting Actress",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Animated Feature",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Director",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Film: Non-English Language",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Original Score",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Original Song",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Screenplay",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Cinematic and Box Office Achievement",
+       "films": [],
+       "winner": false,
+       "film_id": null
       }
      ]
     }

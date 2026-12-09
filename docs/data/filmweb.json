@@ -32,7 +32,7 @@
   "pl_cinema": "2027-02-05",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Artificial-2026-10089195",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "avengers-doomsday": {
@@ -44,7 +44,7 @@
   "pl_cinema": "2026-12-16",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Avengers:+Doomsday-2026-10016660",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "behemoth": {
@@ -68,7 +68,7 @@
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/By%C4%87+cz%C5%82owiekiem:+historia+Judy+Heumann-2026-10130490",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "coyote-vs-acme": {
@@ -116,7 +116,7 @@
   "pl_cinema": "2026-12-16",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Diuna%3A+Cz%C4%99%C5%9B%C4%87+trzecia-2026-10068059",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "ebenezer-a-christmas-carol": {
@@ -140,7 +140,7 @@
   "pl_cinema": "2027-01-29",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Elsinore-2026-10112663",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "fatherland": {
@@ -164,7 +164,7 @@
   "pl_cinema": "2027-01-29",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Fiord-2026-10100686",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "i-love-boosters": {
@@ -176,7 +176,7 @@
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/I+Love+Boosters-2026-10062721",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "i-play-rocky": {
@@ -212,7 +212,7 @@
   "pl_cinema": "2027-02-19",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Czarna+kula-2026-10099866",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "maserati-the-brothers": {
@@ -224,7 +224,7 @@
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Maserati:+The+Brothers-2026-10063250",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false,
   "world_premiere_year": 2026
  },
@@ -249,7 +249,7 @@
   "pl_cinema": "2027-02-05",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Minotaur-2026-10076774",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "mouse": {
@@ -273,7 +273,7 @@
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Musk-2026-10131544",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "naza": {
@@ -309,7 +309,7 @@
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Pewnego+razu+w+Harlemie-2026-10108005",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "one-in-a-million": {
@@ -417,7 +417,7 @@
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Tangles-2026-10122092",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "tender-loving-care": {
@@ -429,7 +429,7 @@
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Tender+Loving+Care-2026-10123835",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "the-debut": {
@@ -441,7 +441,7 @@
   "pl_cinema": "2026-12-25",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Debiut-2026-10127603",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "the-drama": {
@@ -513,7 +513,7 @@
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/The+Only+Living+Pickpocket+in+New+York-2026-10111054",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "toy-story-5": {
@@ -537,7 +537,7 @@
   "pl_cinema": "2027-01-08",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Werwulf-2026-10074424",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "whalefall": {
@@ -561,7 +561,7 @@
   "pl_cinema": "2026-12-11",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Wicker-2026-10108008",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "wild-horse-nine": {
@@ -585,7 +585,7 @@
   "pl_cinema": "2027-01-01",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Kroniki+lasu.+Wildwood-2026-10062007",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-09",
   "stale": false
  },
  "wuthering-heights": {
