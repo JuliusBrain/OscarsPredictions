@@ -1,6 +1,158 @@
 {
  "updates": [
   {
+   "from": "2026-12-07",
+   "to": "2026-12-09",
+   "source_updated": "2026-12-09T00:28:33+00:00",
+   "new": [
+    {
+     "category": "Best Picture",
+     "film": "The Debut",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Directing",
+     "film": "The Invite",
+     "people": [
+      "Olivia Wilde"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Supporting Actor",
+     "film": "The Debut",
+     "people": [
+      "Paul Giamatti"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Screenplay",
+     "film": "Fjord",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Adapted Screenplay",
+     "film": "All of a Sudden",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Film Editing",
+     "film": "The Invite",
+     "people": [],
+     "winner": false
+    }
+   ],
+   "dropped": [
+    {
+     "category": "Best Picture",
+     "film": "Artificial",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Directing",
+     "film": "Dune: Part Three",
+     "people": [
+      "Denis Villeneuve"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Screenplay",
+     "film": "Tender Loving Care",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Adapted Screenplay",
+     "film": "Project Hail Mary",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Film Editing",
+     "film": "La Bola Negra",
+     "people": [],
+     "winner": false
+    }
+   ],
+   "winners": [
+    {
+     "category": "Supporting Actor",
+     "from": {
+      "film": "Artificial",
+      "people": [
+       "Andrew Garfield"
+      ],
+      "winner": true
+     },
+     "to": {
+      "film": "The Odyssey",
+      "people": [
+       "John Leguizamo"
+      ],
+      "winner": true
+     }
+    },
+    {
+     "category": "Cinematography",
+     "from": {
+      "film": "Dune: Part Three",
+      "people": [],
+      "winner": true
+     },
+     "to": {
+      "film": "The Odyssey",
+      "people": [],
+      "winner": true
+     }
+    },
+    {
+     "category": "Costume Design",
+     "from": {
+      "film": "La Bola Negra",
+      "people": [],
+      "winner": true
+     },
+     "to": {
+      "film": "I Love Boosters",
+      "people": [],
+      "winner": true
+     }
+    },
+    {
+     "category": "Makeup and Hairstyling",
+     "from": {
+      "film": "Dune: Part Three",
+      "people": [],
+      "winner": true
+     },
+     "to": {
+      "film": "Wicker",
+      "people": [],
+      "winner": true
+     }
+    },
+    {
+     "category": "Sound",
+     "from": {
+      "film": "The Odyssey",
+      "people": [],
+      "winner": true
+     },
+     "to": {
+      "film": "Dune: Part Three",
+      "people": [],
+      "winner": true
+     }
+    }
+   ]
+  },
+  {
    "from": "2026-11-20",
    "to": "2026-12-07",
    "source_updated": "2026-12-07T01:33:40+00:00",

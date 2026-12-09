@@ -21,6 +21,7 @@ FILM = re.compile(
     r'^[“"](?P<title>.+?)[”"]'
     r'(?:\s+from\s+(?P<from>.+?))?'
     r'\s*\((?P<studio>[^()]+)\)\s*$')
+PROMO = re.compile(r"category page with rankings|>>>\s*$", re.I)  # trailing "Oscar category page with rankings>>>" link
 STAR = re.compile(r'\s*\*{3}\s*')
 
 
@@ -105,7 +106,7 @@ def parse_html(text, date):
             continue
         para = re.search(r'<p class="paragraph[^>]*text-align-left[^>]*>(.*?)</p>',
                          body.group(1), re.S)
-        lines = _lines(para.group(1) if para else body.group(1))
+        lines = [l for l in _lines(para.group(1) if para else body.group(1)) if not PROMO.search(l)]
         if lines:
             cats[title] = parse_category(lines, title)
     if not cats:

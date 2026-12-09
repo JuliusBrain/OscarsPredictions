@@ -1,12 +1,12 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-09",
  "source": "variety",
- "source_updated": "2026-12-07T01:33:40+00:00",
+ "source_updated": "2026-12-09T00:28:33+00:00",
  "categories": {
   "Best Picture": [
    {
-    "film": "Artificial",
-    "studio": "Neon",
+    "film": "The Debut",
+    "studio": "A24",
     "people": [],
     "winner": false
    },
@@ -79,7 +79,7 @@
     "film": "Possible Love",
     "studio": "Netflix",
     "people": [
-     "Lee Chang Dong"
+     "Lee Chang-dong"
     ],
     "winner": false
    },
@@ -100,10 +100,10 @@
     "winner": true
    },
    {
-    "film": "Dune: Part Three",
-    "studio": "Warner Bros.",
+    "film": "The Invite",
+    "studio": "A24",
     "people": [
-     "Denis Villeneuve"
+     "Olivia Wilde"
     ],
     "winner": false
    }
@@ -199,7 +199,15 @@
     "people": [
      "Andrew Garfield"
     ],
-    "winner": true
+    "winner": false
+   },
+   {
+    "film": "The Debut",
+    "studio": "A24",
+    "people": [
+     "Paul Giamatti"
+    ],
+    "winner": false
    },
    {
     "film": "La Bola Negra",
@@ -215,15 +223,7 @@
     "people": [
      "John Leguizamo"
     ],
-    "winner": false
-   },
-   {
-    "film": "The Odyssey",
-    "studio": "Universal Pictures",
-    "people": [
-     "Robert Pattinson"
-    ],
-    "winner": false
+    "winner": true
    },
    {
     "film": "Wild Horse Nine",
@@ -290,14 +290,14 @@
     "winner": false
    },
    {
-    "film": "Possible Love",
-    "studio": "Netflix",
+    "film": "Fjord",
+    "studio": "Neon",
     "people": [],
     "winner": false
    },
    {
-    "film": "Tender Loving Care",
-    "studio": "Bleecker Street",
+    "film": "Possible Love",
+    "studio": "Netflix",
     "people": [],
     "winner": false
    },
@@ -309,6 +309,12 @@
    }
   ],
   "Adapted Screenplay": [
+   {
+    "film": "All of a Sudden",
+    "studio": "Neon",
+    "people": [],
+    "winner": false
+   },
    {
     "film": "I Play Rocky",
     "studio": "Amazon MGM Studios",
@@ -330,12 +336,6 @@
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [],
-    "winner": false
-   },
-   {
-    "film": "Project Hail Mary",
-    "studio": "Amazon MGM Studios",
     "people": [],
     "winner": false
    }
@@ -441,7 +441,7 @@
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
     "people": [],
-    "winner": true
+    "winner": false
    },
    {
     "film": "Fatherland",
@@ -459,7 +459,7 @@
     "film": "The Odyssey",
     "studio": "Universal Pictures",
     "people": [],
-    "winner": false
+    "winner": true
    },
    {
     "film": "Project Hail Mary",
@@ -479,13 +479,13 @@
     "film": "I Love Boosters",
     "studio": "Neon",
     "people": [],
-    "winner": false
+    "winner": true
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
     "people": [],
-    "winner": true
+    "winner": false
    },
    {
     "film": "The Odyssey",
@@ -508,8 +508,8 @@
     "winner": false
    },
    {
-    "film": "La Bola Negra",
-    "studio": "Netflix",
+    "film": "The Invite",
+    "studio": "A24",
     "people": [],
     "winner": false
    },
@@ -543,7 +543,7 @@
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
     "people": [],
-    "winner": true
+    "winner": false
    },
    {
     "film": "The Odyssey",
@@ -561,7 +561,7 @@
     "film": "Wicker",
     "studio": "Black Bear Pictures",
     "people": [],
-    "winner": false
+    "winner": true
    }
   ],
   "Sound": [
@@ -575,7 +575,7 @@
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
     "people": [],
-    "winner": false
+    "winner": true
    },
    {
     "film": "The Mosquito Bowl",
@@ -587,7 +587,7 @@
     "film": "The Odyssey",
     "studio": "Universal Pictures",
     "people": [],
-    "winner": true
+    "winner": false
    },
    {
     "film": "Project Hail Mary",

@@ -26,6 +26,12 @@ class ParseTests(unittest.TestCase):
         self.assertEqual((e[0]["people"], e[0]["film"], e[0]["winner"]), (["Matt Damon"], "The Odyssey", False))
         self.assertTrue(e[1]["winner"])
 
+    def test_trailing_category_page_link_is_ignored(self):
+        h = page(("Directing", ["<strong>Martin McDonagh</strong>", "&#8220;Wild Horse Nine&#8221; (Searchlight) ***",
+                                "<strong><em><a href='#'>Oscar category page with rankings&gt;&gt;&gt;</a></em></strong>"]))
+        e = parse_html(h, "d")["categories"]["Directing"]
+        self.assertEqual([(x["film"], x["people"]) for x in e], [("Wild Horse Nine", ["Martin McDonagh"])])
+
     def test_song_and_international(self):
         h = page(("Original Song", ["&#8220;Tune&#8221; from &#8220;Movie&#8221; (A24)"]),
                  ("International Feature", ["&#8220;Fjord&#8221; from Romania (Neon)", "Dir. Jo Bloggs"]))
