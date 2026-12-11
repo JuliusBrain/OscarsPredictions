@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "events": [
   {
    "id": "nbr",
@@ -2478,7 +2478,7 @@
      "oscar": "International Feature",
      "entries": [
       {
-       "text": "All of a Sudden (France)",
+       "text": "All of a Sudden (Japan)",
        "films": [
         "All of a Sudden"
        ],
@@ -2494,7 +2494,7 @@
        "film_id": "fatherland"
       },
       {
-       "text": "Fjord (Romania/France/Norway)",
+       "text": "Fjord (Romania)",
        "films": [
         "Fjord"
        ],
@@ -4972,11 +4972,202 @@
    "name": "Producers Guild of America Awards",
    "short": "PGA",
    "order": 6,
-   "status": "pending",
-   "source": null,
-   "page": null,
-   "url": null,
-   "categories": [],
+   "status": "nominees",
+   "source": "wikipedia",
+   "page": "38th Producers Guild of America Awards",
+   "url": "https://en.wikipedia.org/wiki/38th_Producers_Guild_of_America_Awards",
+   "categories": [
+    {
+     "label": "Outstanding Producer of Documentary Theatrical Motion Picture",
+     "oscar": "Documentary Feature",
+     "entries": [
+      {
+       "text": "The AI Doc: Or How I Became an Apocaloptimist",
+       "films": [
+        "The AI Doc: Or How I Became an Apocaloptimist"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "American Doctor",
+       "films": [
+        "American Doctor"
+       ],
+       "winner": false,
+       "film_id": "american-doctor"
+      },
+      {
+       "text": "Closure",
+       "films": [
+        "Closure"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Everest: The Other Side",
+       "films": [
+        "Everest: The Other Side"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Musk",
+       "films": [
+        "Musk"
+       ],
+       "winner": false,
+       "film_id": "musk"
+      },
+      {
+       "text": "Nuisance Bear",
+       "films": [
+        "Nuisance Bear"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "You Can See Everything",
+       "films": [
+        "You Can See Everything"
+       ],
+       "winner": false,
+       "film_id": "you-can-see-everything"
+      }
+     ]
+    },
+    {
+     "label": "PGA Innovation Award",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Dear Upstairs Neighbors (Google DeepMind)",
+       "films": [
+        "Dear Upstairs Neighbors"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Friday Night Baseball in Apple Immersive (Apple)",
+       "films": [
+        "Friday Night Baseball"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Less Than 5gr of Saffron (Ten2Ten Films / Atlas V / iNK Stories)",
+       "films": [
+        "Less Than 5gr of Saffron"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "The Old Stories: Moses (Innovative Dreams / Amazon MGM Studios / Wonder Project)",
+       "films": [
+        "The Old Stories: Moses"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Theodore Roosevelt Presidential Library: Immersive Visitor Experience (Future of StoryTelling / Local Projects)",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Milestone Award",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Casey Bloys",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Film awards",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Theatrical Motion Picture",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Animated Motion Picture",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Documentary Motion Picture",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Special awards",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Milestone Award",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Visionary Award",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "David O. Selznick Achievement Award in Theatrical Motion Pictures",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Norman Lear Achievement Award in Television",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Stanley Kramer Award",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Former awards",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Long-Form Television",
+       "films": [],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    }
+   ],
    "stale": false
   },
   {
@@ -5465,6 +5656,12 @@
     "category": "Best Score",
     "oscar": null,
     "winner": false
+   },
+   {
+    "event": "pga",
+    "category": "Outstanding Producer of Documentary Theatrical Motion Picture",
+    "oscar": "Documentary Feature",
+    "winner": false
    }
   ],
   "project-hail-mary": [
@@ -5775,6 +5972,12 @@
     "category": "Once Upon a Time in Harlem",
     "oscar": null,
     "winner": true
+   },
+   {
+    "event": "pga",
+    "category": "Outstanding Producer of Documentary Theatrical Motion Picture",
+    "oscar": "Documentary Feature",
+    "winner": false
    }
   ],
   "one-in-a-million": [
@@ -6780,6 +6983,14 @@
     "event": "critics",
     "category": "Best Costume Design",
     "oscar": null,
+    "winner": false
+   }
+  ],
+  "musk": [
+   {
+    "event": "pga",
+    "category": "Outstanding Producer of Documentary Theatrical Motion Picture",
+    "oscar": "Documentary Feature",
     "winner": false
    }
   ]

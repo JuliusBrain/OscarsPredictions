@@ -1,7 +1,7 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-11",
  "source": "variety",
- "source_updated": "2026-12-09T00:28:33+00:00",
+ "source_updated": "2026-12-10T21:43:28+00:00",
  "categories": {
   "Best Picture": [
    {
@@ -76,10 +76,11 @@
     "winner": false
    },
    {
-    "film": "Possible Love",
-    "studio": "Netflix",
+    "film": "You Can See Everything",
+    "studio": "A24",
     "people": [
-     "Lee Chang-dong"
+     "Nathan Fielder",
+     "Lance Oppenheim"
     ],
     "winner": false
    },
@@ -152,18 +153,18 @@
   ],
   "Actress": [
    {
-    "film": "Possible Love",
-    "studio": "Netflix",
+    "film": "Disclosure Day",
+    "studio": "Universal Pictures",
     "people": [
-     "Jeon Do-yeon"
+     "Emily Blunt"
     ],
     "winner": false
    },
    {
-    "film": "Rose",
-    "studio": "Mubi",
+    "film": "Possible Love",
+    "studio": "Netflix",
     "people": [
-     "Sandra Hüller"
+     "Jeon Do-yeon"
     ],
     "winner": false
    },
@@ -241,7 +242,7 @@
     "people": [
      "Penélope Cruz"
     ],
-    "winner": false
+    "winner": true
    },
    {
     "film": "The Odyssey",
@@ -273,38 +274,49 @@
     "people": [
      "Amanda Seyfried"
     ],
-    "winner": true
+    "winner": false
    }
   ],
   "Original Screenplay": [
    {
     "film": "Artificial",
     "studio": "Neon",
-    "people": [],
+    "people": [
+     "Simon Rich"
+    ],
     "winner": false
    },
    {
     "film": "The Debut",
     "studio": "A24",
-    "people": [],
-    "winner": false
-   },
-   {
-    "film": "Fjord",
-    "studio": "Neon",
-    "people": [],
+    "people": [
+     "Jesse Eisenberg"
+    ],
     "winner": false
    },
    {
     "film": "Possible Love",
     "studio": "Netflix",
-    "people": [],
+    "people": [
+     "Lee Chang-dong",
+     "Oh Jung-mi"
+    ],
+    "winner": false
+   },
+   {
+    "film": "Tender Loving Care",
+    "studio": "Bleecker Street",
+    "people": [
+     "Mike Leigh"
+    ],
     "winner": false
    },
    {
     "film": "Wild Horse Nine",
     "studio": "Searchlight Pictures",
-    "people": [],
+    "people": [
+     "Martin McDonagh"
+    ],
     "winner": true
    }
   ],
@@ -312,63 +324,88 @@
    {
     "film": "All of a Sudden",
     "studio": "Neon",
-    "people": [],
+    "people": [
+     "Ryusuke Hamaguchi",
+     "Léa Le Dimna"
+    ],
     "winner": false
    },
    {
     "film": "I Play Rocky",
     "studio": "Amazon MGM Studios",
-    "people": [],
+    "people": [
+     "Peter Gamble"
+    ],
     "winner": false
    },
    {
     "film": "The Invite",
     "studio": "A24",
-    "people": [],
+    "people": [
+     "Will McCormack",
+     "Rashida Jones"
+    ],
     "winner": true
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [],
+    "people": [
+     "Javier Ambrossi",
+     "Javier Calvo",
+     "Alberto Conejero"
+    ],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [],
+    "people": [
+     "Christopher Nolan"
+    ],
     "winner": false
    }
   ],
   "Casting": [
    {
-    "film": "Being Heumann",
-    "studio": "Apple Original Films",
-    "people": [],
+    "film": "Elsinore",
+    "studio": "Focus Features",
+    "people": [
+     "Jessica Ronane"
+    ],
     "winner": false
    },
    {
     "film": "I Play Rocky",
     "studio": "Amazon MGM Studios",
-    "people": [],
+    "people": [
+     "Rick Montgomery"
+    ],
     "winner": false
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [],
+    "people": [
+     "Eva Leira",
+     "Yolanda Serrano"
+    ],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [],
+    "people": [
+     "John Papsidera"
+    ],
     "winner": true
    },
    {
     "film": "Wild Horse Nine",
     "studio": "Searchlight Pictures",
-    "people": [],
+    "people": [
+     "Sarah Finn"
+    ],
     "winner": false
    }
   ],
@@ -408,31 +445,46 @@
    {
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
-    "people": [],
+    "people": [
+     "Patrice Vermette",
+     "Shane Vieau"
+    ],
     "winner": false
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [],
+    "people": [
+     "Roger Bellés",
+     "Judit Ferrer"
+    ],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [],
+    "people": [
+     "Ruth De Jong",
+     "Larry Dias"
+    ],
     "winner": true
    },
    {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
-    "people": [],
+    "people": [
+     "Charles Wood",
+     "John Bush"
+    ],
     "winner": false
    },
    {
-    "film": "Wildwood",
-    "studio": "Laika",
-    "people": [],
+    "film": "Werwulf",
+    "studio": "Focus Features",
+    "people": [
+     "Craig Lathrop",
+     "Anna Pinnock"
+    ],
     "winner": false
    }
   ],
@@ -440,31 +492,41 @@
    {
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
-    "people": [],
+    "people": [
+     "Linus Sandgren"
+    ],
     "winner": false
    },
    {
     "film": "Fatherland",
     "studio": "Mubi",
-    "people": [],
+    "people": [
+     "Łukasz Żal"
+    ],
     "winner": false
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [],
+    "people": [
+     "Gris Jordana"
+    ],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [],
+    "people": [
+     "Hoyte van Hoytema"
+    ],
     "winner": true
    },
    {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
-    "people": [],
+    "people": [
+     "Greig Fraser"
+    ],
     "winner": false
    }
   ],
@@ -472,63 +534,84 @@
    {
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
-    "people": [],
+    "people": [
+     "Jacqueline West"
+    ],
     "winner": false
    },
    {
     "film": "I Love Boosters",
     "studio": "Neon",
-    "people": [],
+    "people": [
+     "Shirley Kurata"
+    ],
     "winner": true
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [],
+    "people": [
+     "Ana López Cobos"
+    ],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [],
+    "people": [
+     "Ellen Mirojnick"
+    ],
     "winner": false
    },
    {
     "film": "Wuthering Heights",
     "studio": "Warner Bros.",
-    "people": [],
+    "people": [
+     "Jacqueline Durran"
+    ],
     "winner": false
    }
   ],
   "Film Editing": [
    {
-    "film": "Dune: Part Three",
-    "studio": "Warner Bros.",
-    "people": [],
+    "film": "The Invite",
+    "studio": "A24",
+    "people": [
+     "Yorgos Mavropsaridis",
+     "Anthony Boys"
+    ],
     "winner": false
    },
    {
-    "film": "The Invite",
-    "studio": "A24",
-    "people": [],
+    "film": "La Bola Negra",
+    "studio": "Netflix",
+    "people": [
+     "Alberto Gutiérrez"
+    ],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [],
+    "people": [
+     "Jennifer Lame"
+    ],
     "winner": true
    },
    {
-    "film": "Wild Horse Nine",
-    "studio": "Searchlight Pictures",
-    "people": [],
+    "film": "Project Hail Mary",
+    "studio": "Amazon MGM Studios",
+    "people": [
+     "Joel Negron"
+    ],
     "winner": false
    },
    {
     "film": "You Can See Everything",
     "studio": "A24",
-    "people": [],
+    "people": [
+     "Adam Locke-Norton"
+    ],
     "winner": false
    }
   ],
@@ -632,31 +715,41 @@
    {
     "film": "Artificial",
     "studio": "Neon",
-    "people": [],
+    "people": [
+     "Damon Albarn"
+    ],
     "winner": false
    },
    {
     "film": "Disclosure Day",
     "studio": "Universal Pictures",
-    "people": [],
+    "people": [
+     "John Williams"
+    ],
     "winner": false
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [],
+    "people": [
+     "Raül Refree"
+    ],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [],
+    "people": [
+     "Ludwig Göransson"
+    ],
     "winner": false
    },
    {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
-    "people": [],
+    "people": [
+     "Daniel Pemberton"
+    ],
     "winner": true
    }
   ],
@@ -664,37 +757,46 @@
    {
     "film": "Behemoth!",
     "studio": "Searchlight Pictures",
-    "people": [],
-    "winner": false,
-    "song": "Your God is Sleeping"
+    "people": [
+     "Your God Is Sleeping (Lukas Frank)"
+    ],
+    "winner": false
    },
    {
     "film": "The Debut",
     "studio": "A24",
-    "people": [],
-    "winner": false,
-    "song": "This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)"
+    "people": [
+     "This City May Have Chewed Me Up (But It Hasn’t Spit Me Out) (Jesse Eisenberg)"
+    ],
+    "winner": false
    },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
-    "people": [],
-    "winner": true,
-    "song": "La Nieve"
+    "people": [
+     "La Nieve (Lucas Duran",
+     "Guitarricadelafuente",
+     "Raül Refree)"
+    ],
+    "winner": true
    },
    {
     "film": "Maserati: The Brothers",
     "studio": "Magenta",
-    "people": [],
-    "winner": false,
-    "song": "One Right Here"
+    "people": [
+     "One Right Here (Diane Warren)"
+    ],
+    "winner": false
    },
    {
     "film": "Toy Story 5",
     "studio": "Pixar",
-    "people": [],
-    "winner": false,
-    "song": "I Knew It, I Knew You"
+    "people": [
+     "I Knew It",
+     "I Knew You (Jack Antonoff",
+     "Taylor Swift)"
+    ],
+    "winner": false
    }
   ],
   "Documentary Feature": [

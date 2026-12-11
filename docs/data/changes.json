@@ -1,6 +1,6 @@
 {
  "from": "2026-11-20",
- "to": "2026-12-09",
+ "to": "2026-12-11",
  "entries": {
   "Best Picture|The Debut": "same",
   "Best Picture|Dune: Part Three": "same",
@@ -13,7 +13,7 @@
   "Best Picture|Wild Horse Nine": "same",
   "Best Picture|You Can See Everything": "same",
   "Directing|La Bola Negra": "same",
-  "Directing|Possible Love": "new",
+  "Directing|You Can See Everything": "same",
   "Directing|Wild Horse Nine": "same",
   "Directing|The Odyssey": "winner_gained",
   "Directing|The Invite": "new",
@@ -22,8 +22,8 @@
   "Actor|Wild Horse Nine": "winner_gained",
   "Actor|Elsinore": "same",
   "Actor|The Only Living Pickpocket in New York": "same",
+  "Actress|Disclosure Day": "new",
   "Actress|Possible Love": "new",
-  "Actress|Rose": "same",
   "Actress|The Debut": "same",
   "Actress|Obsession": "same",
   "Actress|The Invite": "same",
@@ -32,21 +32,21 @@
   "Supporting Actor|La Bola Negra": "new",
   "Supporting Actor|The Odyssey": "winner_gained",
   "Supporting Actor|Wild Horse Nine": "same",
-  "Supporting Actress|The Invite": "same",
+  "Supporting Actress|The Invite": "winner_gained",
   "Supporting Actress|The Odyssey": "same",
   "Supporting Actress|Mouse": "new",
-  "Supporting Actress|You Can See Everything": "same",
+  "Supporting Actress|You Can See Everything": "winner_lost",
   "Original Screenplay|Artificial": "same",
   "Original Screenplay|The Debut": "same",
-  "Original Screenplay|Fjord": "same",
   "Original Screenplay|Possible Love": "new",
+  "Original Screenplay|Tender Loving Care": "same",
   "Original Screenplay|Wild Horse Nine": "same",
   "Adapted Screenplay|All of a Sudden": "new",
   "Adapted Screenplay|I Play Rocky": "new",
   "Adapted Screenplay|The Invite": "same",
   "Adapted Screenplay|La Bola Negra": "same",
   "Adapted Screenplay|The Odyssey": "same",
-  "Casting|Being Heumann": "same",
+  "Casting|Elsinore": "new",
   "Casting|I Play Rocky": "same",
   "Casting|La Bola Negra": "same",
   "Casting|The Odyssey": "same",
@@ -60,7 +60,7 @@
   "Production Design|La Bola Negra": "same",
   "Production Design|The Odyssey": "same",
   "Production Design|Project Hail Mary": "same",
-  "Production Design|Wildwood": "new",
+  "Production Design|Werwulf": "new",
   "Cinematography|Dune: Part Three": "winner_lost",
   "Cinematography|Fatherland": "new",
   "Cinematography|La Bola Negra": "same",
@@ -71,10 +71,10 @@
   "Costume Design|La Bola Negra": "winner_lost",
   "Costume Design|The Odyssey": "same",
   "Costume Design|Wuthering Heights": "new",
-  "Film Editing|Dune: Part Three": "same",
   "Film Editing|The Invite": "same",
+  "Film Editing|La Bola Negra": "new",
   "Film Editing|The Odyssey": "same",
-  "Film Editing|Wild Horse Nine": "same",
+  "Film Editing|Project Hail Mary": "new",
   "Film Editing|You Can See Everything": "same",
   "Makeup and Hairstyling|Digger": "new",
   "Makeup and Hairstyling|Dune: Part Three": "winner_lost",
@@ -127,20 +127,19 @@
   },
   {
    "category": "Directing",
-   "film": "You Can See Everything",
-   "people": [
-    "Nathan Fielder",
-    "Lance Oppenheim"
-   ],
-   "winner": false
-  },
-  {
-   "category": "Directing",
    "film": "Dune: Part Three",
    "people": [
     "Denis Villeneuve"
    ],
    "winner": true
+  },
+  {
+   "category": "Actress",
+   "film": "Rose",
+   "people": [
+    "Sandra Hüller"
+   ],
+   "winner": false
   },
   {
    "category": "Actress",
@@ -160,9 +159,9 @@
   },
   {
    "category": "Original Screenplay",
-   "film": "Tender Loving Care",
+   "film": "Fjord",
    "people": [
-    "Mike Leigh"
+    "Cristian Mungiu"
    ],
    "winner": false
   },
@@ -180,6 +179,15 @@
    "film": "Project Hail Mary",
    "people": [
     "Drew Goddard"
+   ],
+   "winner": false
+  },
+  {
+   "category": "Casting",
+   "film": "Being Heumann",
+   "people": [
+    "Adam Caldwell",
+    "Bernard Telsey"
    ],
    "winner": false
   },
@@ -221,6 +229,22 @@
    "film": "Sense and Sensibility",
    "people": [
     "Grace Snell"
+   ],
+   "winner": false
+  },
+  {
+   "category": "Film Editing",
+   "film": "Dune: Part Three",
+   "people": [
+    "Joe Walker"
+   ],
+   "winner": false
+  },
+  {
+   "category": "Film Editing",
+   "film": "Wild Horse Nine",
+   "people": [
+    "Mikkel E.G. Nielsen"
    ],
    "winner": false
   },

@@ -1,6 +1,138 @@
 {
  "updates": [
   {
+   "from": "2026-12-09",
+   "to": "2026-12-11",
+   "source_updated": "2026-12-10T21:43:28+00:00",
+   "new": [
+    {
+     "category": "Directing",
+     "film": "You Can See Everything",
+     "people": [
+      "Nathan Fielder",
+      "Lance Oppenheim"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Actress",
+     "film": "Disclosure Day",
+     "people": [
+      "Emily Blunt"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Screenplay",
+     "film": "Tender Loving Care",
+     "people": [
+      "Mike Leigh"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Casting",
+     "film": "Elsinore",
+     "people": [
+      "Jessica Ronane"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Production Design",
+     "film": "Werwulf",
+     "people": [
+      "Craig Lathrop",
+      "Anna Pinnock"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Film Editing",
+     "film": "La Bola Negra",
+     "people": [
+      "Alberto Gutiérrez"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Film Editing",
+     "film": "Project Hail Mary",
+     "people": [
+      "Joel Negron"
+     ],
+     "winner": false
+    }
+   ],
+   "dropped": [
+    {
+     "category": "Directing",
+     "film": "Possible Love",
+     "people": [
+      "Lee Chang-dong"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Actress",
+     "film": "Rose",
+     "people": [
+      "Sandra Hüller"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Screenplay",
+     "film": "Fjord",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Casting",
+     "film": "Being Heumann",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Production Design",
+     "film": "Wildwood",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Film Editing",
+     "film": "Dune: Part Three",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Film Editing",
+     "film": "Wild Horse Nine",
+     "people": [],
+     "winner": false
+    }
+   ],
+   "winners": [
+    {
+     "category": "Supporting Actress",
+     "from": {
+      "film": "You Can See Everything",
+      "people": [
+       "Amanda Seyfried"
+      ],
+      "winner": true
+     },
+     "to": {
+      "film": "The Invite",
+      "people": [
+       "Penélope Cruz"
+      ],
+      "winner": true
+     }
+    }
+   ]
+  },
+  {
    "from": "2026-12-07",
    "to": "2026-12-09",
    "source_updated": "2026-12-09T00:28:33+00:00",
