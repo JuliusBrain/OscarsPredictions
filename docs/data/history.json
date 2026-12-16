@@ -1,6 +1,330 @@
 {
  "updates": [
   {
+   "from": "2026-12-11",
+   "to": "2026-12-16",
+   "source_updated": "2026-12-15T22:10:29+00:00",
+   "new": [
+    {
+     "category": "Directing",
+     "film": "Project Hail Mary",
+     "people": [
+      "Phil Lord",
+      "Christopher Miller"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Actress",
+     "film": "Fatherland",
+     "people": [
+      "Sandra Hüller"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Screenplay",
+     "film": "Fjord",
+     "people": [
+      "Cristian Mungiu"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Adapted Screenplay",
+     "film": "Project Hail Mary",
+     "people": [
+      "Drew Goddard"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Production Design",
+     "film": "Digger",
+     "people": [
+      "Dennis Gassner",
+      "Richard L. Johnson",
+      "Anna Pinnock"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Costume Design",
+     "film": "Wildwood",
+     "people": [
+      "Deborah Cook"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Sound",
+     "film": "Digger",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Visual Effects",
+     "film": "Godzilla Minus Zero",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Visual Effects",
+     "film": "The Odyssey",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Original Song",
+     "film": "Gregg Allman: The Music of My Soul",
+     "people": [
+      "My Cross to Bear (Julian Raymond)"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Documentary Feature",
+     "film": "Birds of War",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "International Feature",
+     "film": "Rehearsals for a Revolution",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Live Action Short",
+     "film": "Agnès",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Live Action Short",
+     "film": "Coyotes",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Live Action Short",
+     "film": "Flesh Impact",
+     "people": [],
+     "winner": true
+    },
+    {
+     "category": "Live Action Short",
+     "film": "I Will Be Alright",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Live Action Short",
+     "film": "We Were Here",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Documentary Short",
+     "film": "Allies in Exile",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Documentary Short",
+     "film": "The Baddest Speechwriter of All",
+     "people": [],
+     "winner": true
+    },
+    {
+     "category": "Documentary Short",
+     "film": "The Hotline",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Documentary Short",
+     "film": "One Last Order",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Documentary Short",
+     "film": "The Tuners",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Animated Short",
+     "film": "Because Today Is Saturday",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Animated Short",
+     "film": "Gauze",
+     "people": [],
+     "winner": true
+    },
+    {
+     "category": "Animated Short",
+     "film": "God Is Shy",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Animated Short",
+     "film": "Living with a Visionary",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Animated Short",
+     "film": "Please",
+     "people": [],
+     "winner": false
+    }
+   ],
+   "dropped": [
+    {
+     "category": "Directing",
+     "film": "You Can See Everything",
+     "people": [
+      "Nathan Fielder",
+      "Lance Oppenheim"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Actress",
+     "film": "Disclosure Day",
+     "people": [
+      "Emily Blunt"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Screenplay",
+     "film": "Possible Love",
+     "people": [
+      "Lee Chang-dong",
+      "Oh Jung-mi"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Adapted Screenplay",
+     "film": "All of a Sudden",
+     "people": [
+      "Ryusuke Hamaguchi",
+      "Léa Le Dimna"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Production Design",
+     "film": "Werwulf",
+     "people": [
+      "Craig Lathrop",
+      "Anna Pinnock"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Costume Design",
+     "film": "Wuthering Heights",
+     "people": [
+      "Jacqueline Durran"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Sound",
+     "film": "The Mosquito Bowl",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Visual Effects",
+     "film": "Avengers: Doomsday",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Visual Effects",
+     "film": "Star Wars: The Mandalorian and Grogu",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Original Song",
+     "film": "Maserati: The Brothers",
+     "people": [
+      "One Right Here (Diane Warren)"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Documentary Feature",
+     "film": "Once Upon a Time in Harlem",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "International Feature",
+     "film": "Minotaur",
+     "people": [],
+     "winner": false
+    }
+   ],
+   "winners": [
+    {
+     "category": "Film Editing",
+     "from": {
+      "film": "The Odyssey",
+      "people": [
+       "Jennifer Lame"
+      ],
+      "winner": true
+     },
+     "to": {
+      "film": "You Can See Everything",
+      "people": [
+       "Adam Locke-Norton"
+      ],
+      "winner": true
+     }
+    },
+    {
+     "category": "Live Action Short",
+     "from": null,
+     "to": {
+      "film": "Flesh Impact",
+      "people": [],
+      "winner": true
+     }
+    },
+    {
+     "category": "Documentary Short",
+     "from": null,
+     "to": {
+      "film": "The Baddest Speechwriter of All",
+      "people": [],
+      "winner": true
+     }
+    },
+    {
+     "category": "Animated Short",
+     "from": null,
+     "to": {
+      "film": "Gauze",
+      "people": [],
+      "winner": true
+     }
+    }
+   ]
+  },
+  {
    "from": "2026-12-09",
    "to": "2026-12-11",
    "source_updated": "2026-12-10T21:43:28+00:00",

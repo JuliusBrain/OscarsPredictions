@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-16",
  "events": [
   {
    "id": "nbr",
@@ -2664,7 +2664,7 @@
        "film_id": "project-hail-mary"
       },
       {
-       "text": "Anthony Ippolito – I Play Rocky as Sylvester Stallone / Rocky Balboa",
+       "text": "Anthony Ippolito – I Play Rocky as Sylvester Stallone",
        "films": [
         "I Play Rocky"
        ],
@@ -3031,7 +3031,7 @@
         "Godzilla Minus Zero"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "godzilla-minus-zero"
       },
       {
        "text": "Michael",
@@ -3283,9 +3283,9 @@
        "film_id": "the-invite"
       },
       {
-       "text": "La bola negra",
+       "text": "La Bola Negra",
        "films": [
-        "La bola negra"
+        "La Bola Negra"
        ],
        "winner": false,
        "film_id": "la-bola-negra"
@@ -3407,7 +3407,7 @@
        "film_id": "project-hail-mary"
       },
       {
-       "text": "Anthony Ippolito – I Play Rocky as Sylvester Stallone / Rocky Balboa",
+       "text": "Anthony Ippolito – I Play Rocky as Sylvester Stallone",
        "films": [
         "I Play Rocky"
        ],
@@ -4052,7 +4052,7 @@
         "Godzilla Minus Zero"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "godzilla-minus-zero"
       },
       {
        "text": "La bola negra – Raül Refree",
@@ -4222,7 +4222,7 @@
         "Godzilla Minus Zero"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "godzilla-minus-zero"
       },
       {
        "text": "The Odyssey – Willie Burton, Craig Henighan, Gary A. Rizzo and Kevin O'Connell",
@@ -4276,7 +4276,7 @@
         "Godzilla Minus Zero"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "godzilla-minus-zero"
       },
       {
        "text": "The Odyssey – Andrew Jackson, Andrew Lockley, Giacomo Mineo and Scott R. Fisher",
@@ -4338,7 +4338,7 @@
         "Godzilla Minus Zero"
        ],
        "winner": false,
-       "film_id": null
+       "film_id": "godzilla-minus-zero"
       },
       {
        "text": "The Odyssey – George Cottle, Colin Follenweider and Marlow Warrington-Mattei",
@@ -5036,6 +5036,147 @@
        ],
        "winner": false,
        "film_id": "you-can-see-everything"
+      }
+     ]
+    },
+    {
+     "label": "Outstanding Sports Program",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Formula 1: Drive to Survive",
+       "films": [
+        "Formula 1: Drive to Survive"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Hard Knocks: Training Camp with the Seattle Seahawks",
+       "films": [
+        "Hard Knocks",
+        ": Training Camp with the Seattle Seahawks"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Jerry West: The Logo",
+       "films": [
+        "Jerry West: The Logo"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Rafa",
+       "films": [
+        "Rafa"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Tyson",
+       "films": [
+        "Tyson"
+       ],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Outstanding Children's Program",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Camp Snoopy",
+       "films": [
+        "Camp Snoopy"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Fraggle Rock: A Holiday Gift",
+       "films": [
+        "Fraggle Rock: A Holiday Gift"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Lego Star Wars: The Mandalorian",
+       "films": [
+        "Lego Star Wars: The Mandalorian"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Percy Jackson & the Olympians",
+       "films": [
+        "Percy Jackson & the Olympians"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Sesame Street",
+       "films": [
+        "Sesame Street"
+       ],
+       "winner": false,
+       "film_id": null
+      }
+     ]
+    },
+    {
+     "label": "Outstanding Short-Form Program",
+     "oscar": null,
+     "entries": [
+      {
+       "text": "Cunk on Cinema",
+       "films": [
+        "Cunk on Cinema"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "The Daily Show: Desi Lydic Foxsplains",
+       "films": [
+        "The Daily Show",
+        ": Desi Lydic Foxsplains"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Hacks: Bit By Bit",
+       "films": [
+        "Hacks",
+        ": Bit By Bit"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Inside the Pitt",
+       "films": [
+        "Inside the Pitt"
+       ],
+       "winner": false,
+       "film_id": null
+      },
+      {
+       "text": "Sesame Street x Shrinking",
+       "films": [
+        "Sesame Street x Shrinking"
+       ],
+       "winner": false,
+       "film_id": null
       }
      ]
     },
@@ -6948,6 +7089,38 @@
    {
     "event": "critics",
     "category": "Best Hair and Makeup",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Sound",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Visual Effects",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Stunt Design",
+    "oscar": null,
+    "winner": false
+   }
+  ],
+  "godzilla-minus-zero": [
+   {
+    "event": "globes",
+    "category": "Cinematic and Box Office Achievement",
+    "oscar": null,
+    "winner": false
+   },
+   {
+    "event": "critics",
+    "category": "Best Score",
     "oscar": null,
     "winner": false
    },

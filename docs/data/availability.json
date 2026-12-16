@@ -1,7 +1,42 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-16",
  "tmdb_enabled": true,
  "films": {
+  "agnes": {
+   "tmdb_id": 804755,
+   "tmdb_title": "Agnes",
+   "tmdb_release_date": "2021-12-10",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": {
+    "date": "2021-12-10",
+    "country": "US"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": {
+    "rent_buy": [
+     "2021-12-10",
+     "2022-01-09"
+    ],
+    "streaming": [
+     "2022-01-09",
+     "2022-04-09"
+    ],
+    "basis": "A digital release is already dated 2021-12-10 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2021-12-10",
+     "country": "US"
+    }
+   }
+  },
   "all-of-a-sudden": {
    "tmdb_id": 1476614,
    "estimate": {
@@ -29,7 +64,24 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
+  },
+  "allies-in-exile": {
+   "tmdb_id": 1599915,
+   "tmdb_title": "Allies in Exile",
+   "tmdb_release_date": "2026-01-30",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": null
   },
   "american-doctor": {
    "estimate": {
@@ -58,7 +110,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "artificial": {
    "estimate": {
@@ -76,7 +128,7 @@
    },
    "tmdb_id": 1492198,
    "tmdb_title": "Artificial",
-   "tmdb_release_date": "2026-12-25",
+   "tmdb_release_date": "2026-12-15",
    "providers": {
     "flatrate": [],
     "rent": [],
@@ -87,7 +139,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "avengers-doomsday": {
    "estimate": {
@@ -118,6 +170,23 @@
    "pl_digital": null,
    "checked": "2026-12-11"
   },
+  "because-today-is-saturday": {
+   "tmdb_id": 1516110,
+   "tmdb_title": "Because Today Is Saturday",
+   "tmdb_release_date": "2025-07-13",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": null
+  },
   "behemoth": {
    "estimate": {
     "rent_buy": [
@@ -145,7 +214,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "being-heumann": {
    "tmdb_id": 1050981,
@@ -185,6 +254,23 @@
    "pl_digital": "2026-11-13",
    "checked": "2026-12-09"
   },
+  "birds-of-war": {
+   "tmdb_id": 1596322,
+   "tmdb_title": "Birds of War",
+   "tmdb_release_date": "2026-01-24",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": null
+  },
   "coyote-vs-acme": {
    "tmdb_id": 1204680,
    "estimate": {
@@ -218,24 +304,61 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
+  },
+  "coyotes": {
+   "tmdb_id": 1386827,
+   "tmdb_title": "Coyotes",
+   "tmdb_release_date": "2025-10-02",
+   "providers": {
+    "flatrate": [],
+    "rent": [
+     "Player"
+    ],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": "https://www.themoviedb.org/movie/1386827-coyotes/watch?locale=PL",
+   "digital_hint": {
+    "date": "2025-10-21",
+    "country": "US"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": {
+    "rent_buy": [
+     "2025-10-21",
+     "2025-11-20"
+    ],
+    "streaming": [
+     "2025-11-20",
+     "2026-02-18"
+    ],
+    "basis": "A digital release is already dated 2025-10-21 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2025-10-21",
+     "country": "US"
+    }
+   }
   },
   "digger": {
    "tmdb_id": 1248832,
    "estimate": {
     "rent_buy": [
-     "2026-12-09",
-     "2027-01-08"
+     "2026-12-29",
+     "2027-01-28"
     ],
     "streaming": [
-     "2027-01-08",
-     "2027-04-08"
+     "2027-01-28",
+     "2027-04-28"
     ],
-    "basis": "A digital release is already dated 2026-12-09 in KR; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis": "A digital release is already dated 2026-12-29 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
     "basis_kind": "digital",
     "hint": {
-     "date": "2026-12-09",
-     "country": "KR"
+     "date": "2026-12-29",
+     "country": "US"
     }
    },
    "tmdb_title": "Digger",
@@ -249,11 +372,11 @@
    },
    "link": null,
    "digital_hint": {
-    "date": "2026-12-09",
-    "country": "KR"
+    "date": "2026-12-29",
+    "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "disclosure-day": {
    "estimate": {
@@ -302,7 +425,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "dune-part-three": {
    "estimate": {
@@ -331,7 +454,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "ebenezer-a-christmas-carol": {
    "estimate": {
@@ -389,7 +512,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "fatherland": {
    "tmdb_id": 1437696,
@@ -414,6 +537,7 @@
      "Polsat Box Go"
     ],
     "rent": [
+     "Amazon Video",
      "CHILI",
      "Pilot WP",
      "Player",
@@ -422,6 +546,7 @@
      "TVP"
     ],
     "buy": [
+     "Amazon Video",
      "CHILI",
      "Pilot WP",
      "Rakuten TV"
@@ -432,7 +557,7 @@
    "link": "https://www.themoviedb.org/movie/1437696-fatherland/watch?locale=PL",
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "fjord": {
    "estimate": {
@@ -467,7 +592,113 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
+  },
+  "flesh-impact": {
+   "tmdb_id": 1731500,
+   "tmdb_title": "Flesh Impact",
+   "tmdb_release_date": "2026-09-07",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": null
+  },
+  "gauze": {
+   "tmdb_id": 1576988,
+   "tmdb_title": "Gauze",
+   "tmdb_release_date": "2025-09-21",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": {
+    "date": "2025-11-12",
+    "country": "US"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": {
+    "rent_buy": [
+     "2025-11-12",
+     "2025-12-12"
+    ],
+    "streaming": [
+     "2025-12-12",
+     "2026-03-12"
+    ],
+    "basis": "A digital release is already dated 2025-11-12 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2025-11-12",
+     "country": "US"
+    }
+   }
+  },
+  "god-is-shy": {
+   "tmdb_id": 1470480,
+   "tmdb_title": "God Is Shy",
+   "tmdb_release_date": "2026-08-27",
+   "providers": {
+    "flatrate": [
+     "MUBI",
+     "MUBI Amazon Channel"
+    ],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": "https://www.themoviedb.org/movie/1470480-dieu-est-timide/watch?locale=PL",
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": null
+  },
+  "godzilla-minus-zero": {
+   "tmdb_id": 1381071,
+   "tmdb_title": "Godzilla Minus Zero",
+   "tmdb_release_date": "2026-11-03",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": null
+  },
+  "gregg-allman-the-music-of-my-soul": {
+   "tmdb_id": 1679751,
+   "tmdb_title": "Gregg Allman: The Music of My Soul",
+   "tmdb_release_date": "2026-05-15",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": null
   },
   "i-love-boosters": {
    "tmdb_id": 1227877,
@@ -494,7 +725,9 @@
     "rent": [
      "Amazon Video",
      "Apple TV Store",
-     "CHILI"
+     "CHILI",
+     "Player",
+     "Premiery Canal+"
     ],
     "buy": [
      "Amazon Video",
@@ -510,7 +743,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "i-play-rocky": {
    "tmdb_id": 1286656,
@@ -545,7 +778,24 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
+  },
+  "i-will-be-alright": {
+   "tmdb_id": 1749615,
+   "tmdb_title": "I Will Be Alright",
+   "tmdb_release_date": "2026-08-04",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": null
   },
   "iron-boy": {
    "estimate": {
@@ -574,7 +824,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "la-bola-negra": {
    "estimate": {
@@ -609,7 +859,24 @@
     "country": "CA"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
+  },
+  "living-with-a-visionary": {
+   "tmdb_id": 1610538,
+   "tmdb_title": "Living with a Visionary",
+   "tmdb_release_date": "2026-01-22",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": null
   },
   "maserati-the-brothers": {
    "estimate": null,
@@ -736,7 +1003,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "musk": {
    "estimate": {
@@ -806,7 +1073,7 @@
     "country": "GB"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "obsession": {
    "estimate": {
@@ -835,7 +1102,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "once-upon-a-time-in-harlem": {
    "estimate": null,
@@ -889,6 +1156,60 @@
    "pl_digital": null,
    "checked": "2026-12-07"
   },
+  "one-last-order": {
+   "tmdb_id": 1655112,
+   "tmdb_title": "One Last Order",
+   "tmdb_release_date": "2026-03-06",
+   "providers": {
+    "flatrate": [
+     "Netflix"
+    ],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": "https://www.themoviedb.org/movie/1655112-one-last-order/watch?locale=PL",
+   "digital_hint": {
+    "date": "2026-11-24",
+    "country": "BR"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": {
+    "rent_buy": [
+     "2026-11-24",
+     "2026-12-24"
+    ],
+    "streaming": [
+     "2026-12-24",
+     "2027-03-24"
+    ],
+    "basis": "A digital release is already dated 2026-11-24 in BR; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-11-24",
+     "country": "BR"
+    }
+   }
+  },
+  "please": {
+   "tmdb_id": 1616347,
+   "tmdb_title": "Please",
+   "tmdb_release_date": "2027-11-18",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": null
+  },
   "possible-love": {
    "estimate": {
     "rent_buy": [
@@ -924,7 +1245,7 @@
     "country": "AS"
    },
    "pl_digital": "2026-11-06",
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "project-hail-mary": {
    "estimate": {
@@ -975,7 +1296,7 @@
     "country": "DE"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "ray-gunn": {
    "estimate": {
@@ -1039,7 +1360,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "rose": {
    "estimate": {
@@ -1169,7 +1490,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "tender-loving-care": {
    "estimate": null,
@@ -1186,7 +1507,44 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
+  },
+  "the-baddest-speechwriter-of-all": {
+   "tmdb_id": 1601652,
+   "tmdb_title": "The Baddest Speechwriter of All",
+   "tmdb_release_date": "2026-01-23",
+   "providers": {
+    "flatrate": [
+     "Netflix"
+    ],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": "https://www.themoviedb.org/movie/1601652-the-baddest-speechwriter-of-all/watch?locale=PL",
+   "digital_hint": {
+    "date": "2026-12-08",
+    "country": "IT"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": {
+    "rent_buy": [
+     "2026-12-08",
+     "2027-01-07"
+    ],
+    "streaming": [
+     "2027-01-07",
+     "2027-04-07"
+    ],
+    "basis": "A digital release is already dated 2026-12-08 in IT; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-12-08",
+     "country": "IT"
+    }
+   }
   },
   "the-debut": {
    "estimate": {
@@ -1215,7 +1573,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "the-drama": {
    "tmdb_id": 1325734,
@@ -1300,6 +1658,43 @@
    "pl_digital": "2026-12-23",
    "checked": "2026-12-07"
   },
+  "the-hotline": {
+   "tmdb_id": 1627922,
+   "tmdb_title": "The Hotline",
+   "tmdb_release_date": "2026-03-06",
+   "providers": {
+    "flatrate": [
+     "HBO Max"
+    ],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": "https://www.themoviedb.org/movie/1627922-the-hotline/watch?locale=PL",
+   "digital_hint": {
+    "date": "2026-11-18",
+    "country": "US"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": {
+    "rent_buy": [
+     "2026-11-18",
+     "2026-12-18"
+    ],
+    "streaming": [
+     "2026-12-18",
+     "2027-03-18"
+    ],
+    "basis": "A digital release is already dated 2026-11-18 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-11-18",
+     "country": "US"
+    }
+   }
+  },
   "the-invite": {
    "estimate": {
     "rent_buy": [
@@ -1346,7 +1741,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "the-mosquito-bowl": {
    "tmdb_id": 1458300,
@@ -1424,10 +1819,25 @@
     "country": "BR"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "the-only-living-pickpocket-in-new-york": {
-   "estimate": null,
+   "estimate": {
+    "rent_buy": [
+     "2026-12-15",
+     "2027-01-14"
+    ],
+    "streaming": [
+     "2027-01-14",
+     "2027-04-14"
+    ],
+    "basis": "A digital release is already dated 2026-12-15 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-12-15",
+     "country": "US"
+    }
+   },
    "tmdb_id": 1458099,
    "tmdb_title": "The Only Living Pickpocket in New York",
    "tmdb_release_date": "2026-10-16",
@@ -1439,9 +1849,29 @@
     "free": []
    },
    "link": null,
+   "digital_hint": {
+    "date": "2026-12-15",
+    "country": "US"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-16"
+  },
+  "the-tuners": {
+   "tmdb_id": 1651169,
+   "tmdb_title": "The Tuners",
+   "tmdb_release_date": "2026-01-24",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16",
+   "estimate": null
   },
   "toy-story-5": {
    "estimate": {
@@ -1490,7 +1920,24 @@
     "country": "RO"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
+  },
+  "we-were-here": {
+   "tmdb_id": 1529360,
+   "tmdb_title": "We Were Here",
+   "tmdb_release_date": "2026-01-22",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": null,
+   "pl_digital": null,
+   "checked": "2026-12-16",
+   "estimate": null
   },
   "werwulf": {
    "estimate": {
@@ -1519,7 +1966,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "whalefall": {
    "estimate": {
@@ -1599,7 +2046,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "wild-horse-nine": {
    "estimate": {
@@ -1628,7 +2075,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "wildwood": {
    "estimate": {
@@ -1663,7 +2110,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   },
   "wuthering-heights": {
    "estimate": {
@@ -1749,7 +2196,7 @@
     "country": "CA"
    },
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-16"
   }
  }
 }
