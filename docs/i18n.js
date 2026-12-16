@@ -267,7 +267,10 @@ window.I18N = {
     'cat.Original Score': 'Original Score',
     'cat.Original Song': 'Original Song',
     'cat.Documentary Feature': 'Documentary Feature',
-    'cat.International Feature': 'International Feature'
+    'cat.International Feature': 'International Feature',
+    'cat.Live Action Short': 'Live Action Short',
+    'cat.Documentary Short': 'Documentary Short',
+    'cat.Animated Short': 'Animated Short'
   },
 
   pl: {
@@ -537,6 +540,9 @@ window.I18N = {
     'cat.Original Score': 'Muzyka oryginalna',
     'cat.Original Song': 'Piosenka oryginalna',
     'cat.Documentary Feature': 'Film dokumentalny',
-    'cat.International Feature': 'Film międzynarodowy'
+    'cat.International Feature': 'Film międzynarodowy',
+    'cat.Live Action Short': 'Krótki film aktorski',
+    'cat.Documentary Short': 'Krótki film dokumentalny',
+    'cat.Animated Short': 'Krótki film animowany'
   }
 };
