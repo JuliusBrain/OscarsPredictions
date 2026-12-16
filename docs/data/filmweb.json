@@ -71,6 +71,18 @@
   "fetched": "2026-12-16",
   "stale": false
  },
+ "birds-of-war": {
+  "world_premiere": "2026-01-24",
+  "pl_cinema_main": null,
+  "title_pl": "Ptaki wojny",
+  "title_original": "Birds of War",
+  "year": 2026,
+  "pl_cinema": null,
+  "dates_conflict": false,
+  "url": "https://www.filmweb.pl/film/Ptaki+wojny-2026-10111980",
+  "fetched": "2026-12-16",
+  "stale": false
+ },
  "coyote-vs-acme": {
   "world_premiere": "2026-08-20",
   "pl_cinema_main": "2026-11-20",
@@ -164,6 +176,18 @@
   "pl_cinema": "2027-01-29",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Fiord-2026-10100686",
+  "fetched": "2026-12-16",
+  "stale": false
+ },
+ "godzilla-minus-zero": {
+  "world_premiere": "2026-09-26",
+  "pl_cinema_main": "2026-11-06",
+  "title_pl": "Godzilla Minus Zero",
+  "title_original": "Godzilla -0.0",
+  "year": 2026,
+  "pl_cinema": "2026-11-06",
+  "dates_conflict": false,
+  "url": "https://www.filmweb.pl/film/Godzilla+0.0-2026-10102012",
   "fetched": "2026-12-16",
   "stale": false
  },
