@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-18",
  "tmdb_enabled": true,
  "films": {
   "agnes": {
@@ -35,7 +35,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "all-of-a-sudden": {
    "tmdb_id": 1476614,
@@ -64,7 +64,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "allies-in-exile": {
    "tmdb_id": 1599915,
@@ -81,7 +81,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "american-doctor": {
    "estimate": {
@@ -110,7 +110,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "artificial": {
    "estimate": {
@@ -139,7 +139,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "avengers-doomsday": {
    "estimate": {
@@ -185,7 +185,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "behemoth": {
    "estimate": {
@@ -214,7 +214,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "being-heumann": {
    "tmdb_id": 1050981,
@@ -304,7 +304,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "coyotes": {
    "tmdb_id": 1386827,
@@ -341,7 +341,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "digger": {
    "tmdb_id": 1248832,
@@ -376,7 +376,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "disclosure-day": {
    "estimate": {
@@ -425,7 +425,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "dune-part-three": {
    "estimate": {
@@ -454,7 +454,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "ebenezer-a-christmas-carol": {
    "estimate": {
@@ -512,22 +512,25 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "fatherland": {
    "tmdb_id": 1437696,
    "estimate": {
     "rent_buy": [
-     "2026-08-03",
-     "2026-09-17"
+     "2026-12-25",
+     "2027-01-24"
     ],
     "streaming": [
-     "2026-09-17",
-     "2026-12-16"
+     "2027-01-24",
+     "2027-04-24"
     ],
-    "basis": "Typical gap after the Polish cinema release: rent/buy about 6 to 13 weeks, subscription streaming about 3 to 6 months.",
-    "basis_kind": "typical",
-    "hint": null
+    "basis": "A digital release is already dated 2026-12-25 in CA; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-12-25",
+     "country": "CA"
+    }
    },
    "tmdb_title": "Fatherland",
    "tmdb_release_date": "2026-06-19",
@@ -555,9 +558,12 @@
     "free": []
    },
    "link": "https://www.themoviedb.org/movie/1437696-fatherland/watch?locale=PL",
-   "digital_hint": null,
+   "digital_hint": {
+    "date": "2026-12-25",
+    "country": "CA"
+   },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "fjord": {
    "estimate": {
@@ -592,7 +598,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "flesh-impact": {
    "tmdb_id": 1731500,
@@ -609,7 +615,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "gauze": {
    "tmdb_id": 1576988,
@@ -644,7 +650,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "god-is-shy": {
    "tmdb_id": 1470480,
@@ -664,7 +670,7 @@
    "link": "https://www.themoviedb.org/movie/1470480-dieu-est-timide/watch?locale=PL",
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "godzilla-minus-zero": {
    "tmdb_id": 1381071,
@@ -693,7 +699,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "gregg-allman-the-music-of-my-soul": {
    "tmdb_id": 1679751,
@@ -710,7 +716,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "i-love-boosters": {
    "tmdb_id": 1227877,
@@ -755,7 +761,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "i-play-rocky": {
    "tmdb_id": 1286656,
@@ -790,7 +796,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "i-will-be-alright": {
    "tmdb_id": 1749615,
@@ -807,7 +813,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "iron-boy": {
    "estimate": {
@@ -836,7 +842,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "la-bola-negra": {
    "estimate": {
@@ -871,7 +877,7 @@
     "country": "CA"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "living-with-a-visionary": {
    "tmdb_id": 1610538,
@@ -888,7 +894,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "maserati-the-brothers": {
    "estimate": null,
@@ -957,7 +963,7 @@
     "country": "DE"
    },
    "pl_digital": null,
-   "checked": "2026-12-07"
+   "checked": "2026-12-18"
   },
   "minotaur": {
    "estimate": {
@@ -986,7 +992,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-18"
   },
   "mouse": {
    "tmdb_id": 1481690,
@@ -1015,7 +1021,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "musk": {
    "estimate": {
@@ -1085,7 +1091,7 @@
     "country": "GB"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "obsession": {
    "estimate": {
@@ -1114,7 +1120,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "once-upon-a-time-in-harlem": {
    "estimate": null,
@@ -1131,7 +1137,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-18"
   },
   "one-in-a-million": {
    "estimate": {
@@ -1203,7 +1209,7 @@
     "country": "BR"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "please": {
    "tmdb_id": 1616347,
@@ -1220,7 +1226,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "possible-love": {
    "estimate": {
@@ -1257,7 +1263,7 @@
     "country": "AS"
    },
    "pl_digital": "2026-11-06",
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "project-hail-mary": {
    "estimate": {
@@ -1308,7 +1314,7 @@
     "country": "DE"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "ray-gunn": {
    "estimate": {
@@ -1372,7 +1378,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "rose": {
    "estimate": {
@@ -1487,6 +1493,41 @@
    "pl_digital": null,
    "checked": "2026-12-11"
   },
+  "steal-this-story-please": {
+   "tmdb_id": 1492865,
+   "tmdb_title": "Steal This Story, Please!",
+   "tmdb_release_date": "2026-04-10",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": {
+    "date": "2026-10-20",
+    "country": "CA"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-18",
+   "estimate": {
+    "rent_buy": [
+     "2026-10-20",
+     "2026-11-19"
+    ],
+    "streaming": [
+     "2026-11-19",
+     "2027-02-17"
+    ],
+    "basis": "A digital release is already dated 2026-10-20 in CA; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-10-20",
+     "country": "CA"
+    }
+   }
+  },
   "tangles": {
    "estimate": null,
    "tmdb_id": 1316999,
@@ -1502,7 +1543,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "tender-loving-care": {
    "estimate": null,
@@ -1519,7 +1560,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "the-baddest-speechwriter-of-all": {
    "tmdb_id": 1601652,
@@ -1556,7 +1597,7 @@
     "country": "IT"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "the-debut": {
    "estimate": {
@@ -1585,7 +1626,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "the-drama": {
    "tmdb_id": 1325734,
@@ -1705,7 +1746,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "the-invite": {
    "estimate": {
@@ -1753,7 +1794,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "the-mosquito-bowl": {
    "tmdb_id": 1458300,
@@ -1814,7 +1855,13 @@
    "tmdb_release_date": "2026-07-15",
    "providers": {
     "flatrate": [],
-    "rent": [],
+    "rent": [
+     "Amazon Video",
+     "Apple TV Store",
+     "CHILI",
+     "Player",
+     "Premiery Canal+"
+    ],
     "buy": [
      "Amazon Video",
      "Apple TV Store",
@@ -1831,7 +1878,7 @@
     "country": "BR"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "the-only-living-pickpocket-in-new-york": {
    "estimate": {
@@ -1866,11 +1913,26 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "the-tuners": {
    "tmdb_id": 1651169,
-   "estimate": null,
+   "estimate": {
+    "rent_buy": [
+     "2026-12-04",
+     "2027-01-03"
+    ],
+    "streaming": [
+     "2027-01-03",
+     "2027-04-03"
+    ],
+    "basis": "A digital release is already dated 2026-12-04 in US; Poland usually gets rent/buy within about a month of that, and subscription streaming a few months later.",
+    "basis_kind": "digital",
+    "hint": {
+     "date": "2026-12-04",
+     "country": "US"
+    }
+   },
    "tmdb_title": "The Tuners",
    "tmdb_release_date": "2026-01-24",
    "providers": {
@@ -1881,9 +1943,12 @@
     "free": []
    },
    "link": null,
-   "digital_hint": null,
+   "digital_hint": {
+    "date": "2026-12-04",
+    "country": "US"
+   },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "toy-story-5": {
    "estimate": {
@@ -1932,7 +1997,7 @@
     "country": "RO"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "we-were-here": {
    "tmdb_id": 1529360,
@@ -1949,7 +2014,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "werwulf": {
    "estimate": {
@@ -1978,7 +2043,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "whalefall": {
    "estimate": {
@@ -2058,7 +2123,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "wild-horse-nine": {
    "estimate": {
@@ -2087,7 +2152,7 @@
    "link": null,
    "digital_hint": null,
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "wildwood": {
    "estimate": {
@@ -2122,7 +2187,7 @@
     "country": "US"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   },
   "wuthering-heights": {
    "estimate": {
@@ -2173,7 +2238,7 @@
     "country": "DE"
    },
    "pl_digital": "2026-05-01",
-   "checked": "2026-12-11"
+   "checked": "2026-12-18"
   },
   "you-can-see-everything": {
    "estimate": {
@@ -2208,7 +2273,7 @@
     "country": "CA"
    },
    "pl_digital": null,
-   "checked": "2026-12-16"
+   "checked": "2026-12-18"
   }
  }
 }

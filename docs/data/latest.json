@@ -1,12 +1,18 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-18",
  "source": "variety",
- "source_updated": "2026-12-15T22:10:29+00:00",
+ "source_updated": "2026-12-18T00:08:19+00:00",
  "categories": {
   "Best Picture": [
    {
     "film": "The Debut",
     "studio": "A24",
+    "people": [],
+    "winner": false
+   },
+   {
+    "film": "Digger",
+    "studio": "Warner Bros.",
     "people": [],
     "winner": false
    },
@@ -41,12 +47,6 @@
     "winner": true
    },
    {
-    "film": "Possible Love",
-    "studio": "Netflix",
-    "people": [],
-    "winner": false
-   },
-   {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
     "people": [],
@@ -76,11 +76,10 @@
     "winner": false
    },
    {
-    "film": "Project Hail Mary",
-    "studio": "Amazon MGM Studios",
+    "film": "Digger",
+    "studio": "Warner Bros.",
     "people": [
-     "Phil Lord",
-     "Christopher Miller"
+     "Alejandro G. Iñárritu"
     ],
     "winner": false
    },
@@ -153,18 +152,18 @@
   ],
   "Actress": [
    {
-    "film": "Possible Love",
-    "studio": "Netflix",
+    "film": "Disclosure Day",
+    "studio": "Universal Pictures",
     "people": [
-     "Jeon Do-yeon"
+     "Emily Blunt"
     ],
     "winner": false
    },
    {
-    "film": "Fatherland",
-    "studio": "Mubi",
+    "film": "Possible Love",
+    "studio": "Netflix",
     "people": [
-     "Sandra Hüller"
+     "Jeon Do-yeon"
     ],
     "winner": false
    },
@@ -279,14 +278,6 @@
   ],
   "Original Screenplay": [
    {
-    "film": "Artificial",
-    "studio": "Neon",
-    "people": [
-     "Simon Rich"
-    ],
-    "winner": false
-   },
-   {
     "film": "The Debut",
     "studio": "A24",
     "people": [
@@ -297,7 +288,15 @@
    {
     "film": "Fjord",
     "studio": "Neon",
+    "people": [],
+    "winner": false
+   },
+   {
+    "film": "Possible Love",
+    "studio": "Netflix",
     "people": [
+     "Lee Chang-dong",
+     "Oh Jung-mi",
      "Cristian Mungiu"
     ],
     "winner": false
@@ -366,10 +365,10 @@
   ],
   "Casting": [
    {
-    "film": "Elsinore",
-    "studio": "Focus Features",
+    "film": "Fjord",
+    "studio": "Neon",
     "people": [
-     "Jessica Ronane"
+     "Hannah Chocron Foldøy"
     ],
     "winner": false
    },
@@ -478,21 +477,20 @@
     "winner": true
    },
    {
-    "film": "Project Hail Mary",
-    "studio": "Amazon MGM Studios",
+    "film": "Wildwood",
+    "studio": "Laika",
     "people": [
-     "Charles Wood",
-     "John Bush"
+     "Nelson Lowry"
     ],
     "winner": false
    }
   ],
   "Cinematography": [
    {
-    "film": "Dune: Part Three",
+    "film": "Digger",
     "studio": "Warner Bros.",
     "people": [
-     "Linus Sandgren"
+     "Emmanuel Lubezki"
     ],
     "winner": false
    },
@@ -544,7 +542,7 @@
     "people": [
      "Shirley Kurata"
     ],
-    "winner": true
+    "winner": false
    },
    {
     "film": "La Bola Negra",
@@ -552,7 +550,7 @@
     "people": [
      "Ana López Cobos"
     ],
-    "winner": false
+    "winner": true
    },
    {
     "film": "The Odyssey",
@@ -563,24 +561,15 @@
     "winner": false
    },
    {
-    "film": "Wildwood",
-    "studio": "Laika",
+    "film": "Wuthering Heights",
+    "studio": "Warner Bros.",
     "people": [
-     "Deborah Cook"
+     "Jacqueline Durran"
     ],
     "winner": false
    }
   ],
   "Film Editing": [
-   {
-    "film": "The Invite",
-    "studio": "A24",
-    "people": [
-     "Yorgos Mavropsaridis",
-     "Anthony Boys"
-    ],
-    "winner": false
-   },
    {
     "film": "La Bola Negra",
     "studio": "Netflix",
@@ -606,6 +595,14 @@
     "winner": false
    },
    {
+    "film": "Wild Horse Nine",
+    "studio": "Searchlight Pictures",
+    "people": [
+     "Mikkel E.G. Nielsen"
+    ],
+    "winner": false
+   },
+   {
     "film": "You Can See Everything",
     "studio": "A24",
     "people": [
@@ -618,63 +615,112 @@
    {
     "film": "Digger",
     "studio": "Warner Bros.",
-    "people": [],
-    "winner": false
+    "people": [
+     "Kazu Hiro",
+     "Alessandro Bertolazzi"
+    ],
+    "winner": true
    },
    {
-    "film": "Dune: Part Three",
-    "studio": "Warner Bros.",
-    "people": [],
+    "film": "Michael",
+    "studio": "Lionsgate",
+    "people": [
+     "Bill Corso",
+     "Carla Joi Farmer",
+     "Christien Tinsley"
+    ],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [],
+    "people": [
+     "Luisa Abel",
+     "Gloria Casny",
+     "Conor O’Sullivan",
+     "Rox Hodenfield"
+    ],
     "winner": false
    },
    {
     "film": "Werwulf",
     "studio": "Focus Features",
-    "people": [],
+    "people": [
+     "Christine Blundell",
+     "David White",
+     "Lesa Warrener"
+    ],
     "winner": false
    },
    {
     "film": "Wicker",
     "studio": "Black Bear Pictures",
-    "people": [],
-    "winner": true
+    "people": [
+     "Joe Dunckley",
+     "Sarah Rubano"
+    ],
+    "winner": false
    }
   ],
   "Sound": [
    {
     "film": "Behemoth!",
     "studio": "Searchlight Pictures",
-    "people": [],
+    "people": [
+     "David Acord",
+     "Margit Pfeiffer",
+     "Chris Scarabosio",
+     "Steven A. Morrow",
+     "John Finklea",
+     "Dennis Sands"
+    ],
     "winner": false
    },
    {
     "film": "Digger",
     "studio": "Warner Bros.",
-    "people": [],
+    "people": [
+     "Lloyd Dudley",
+     "Richard King",
+     "Johnnie Burn",
+     "Jon Taylor",
+     "Tony Lamberti"
+    ],
     "winner": false
    },
    {
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
-    "people": [],
+    "people": [
+     "Gareth John",
+     "Richard King",
+     "Ron Bartlett",
+     "Doug Hemphill",
+     "Clint Bennett"
+    ],
     "winner": true
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [],
+    "people": [
+     "Willie Burton",
+     "Craig Henighan",
+     "Gary A. Rizzo",
+     "Kevin O’Connell"
+    ],
     "winner": false
    },
    {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
-    "people": [],
+    "people": [
+     "Erik Aadahl",
+     "Ethan Van der Ryn",
+     "Michael Semanick",
+     "Juan Peralta",
+     "Stuart Wilson"
+    ],
     "winner": false
    }
   ],
@@ -682,43 +728,60 @@
    {
     "film": "Dune: Part Three",
     "studio": "Warner Bros.",
-    "people": [],
+    "people": [
+     "Paul Lambert",
+     "Mag Sarnowska",
+     "Rhys Salcombe",
+     "Gerd Nefzer"
+    ],
     "winner": true
    },
    {
     "film": "Godzilla Minus Zero",
     "studio": "GKids",
-    "people": [],
+    "people": [
+     "Takashi Yamazaki",
+     "Takayuki Ueki",
+     "Eisin Okubo",
+     "Tatsuji Nojima"
+    ],
     "winner": false
    },
    {
     "film": "The Odyssey",
     "studio": "Universal Pictures",
-    "people": [],
+    "people": [
+     "Andrew Jackson",
+     "Andrew Lockley",
+     "Giacomo Mineo",
+     "Scott R. Fisher"
+    ],
     "winner": false
    },
    {
     "film": "Project Hail Mary",
     "studio": "Amazon MGM Studios",
-    "people": [],
+    "people": [
+     "Paul Lambert",
+     "Mag Sarnowska",
+     "Neal Scanlan",
+     "Chris Corbould"
+    ],
     "winner": false
    },
    {
     "film": "Wildwood",
     "studio": "Laika",
-    "people": [],
+    "people": [
+     "Steve Emerson",
+     "Guy Williams",
+     "Oliver Jones",
+     "Benoit Dubuc"
+    ],
     "winner": false
    }
   ],
   "Original Score": [
-   {
-    "film": "Artificial",
-    "studio": "Neon",
-    "people": [
-     "Damon Albarn"
-    ],
-    "winner": false
-   },
    {
     "film": "Disclosure Day",
     "studio": "Universal Pictures",
@@ -750,6 +813,14 @@
      "Daniel Pemberton"
     ],
     "winner": true
+   },
+   {
+    "film": "You Can See Everything",
+    "studio": "A24",
+    "people": [
+     "Ari Balouzian"
+    ],
+    "winner": false
    }
   ],
   "Original Song": [
@@ -806,14 +877,14 @@
     "winner": false
    },
    {
-    "film": "Birds of War",
-    "studio": "Dogwoof",
-    "people": [],
-    "winner": false
-   },
-   {
     "film": "Naza",
     "studio": "The Guardian, MK2 and Neon",
+    "people": [],
+    "winner": true
+   },
+   {
+    "film": "Once Upon a Time in Harlem",
+    "studio": "Neon",
     "people": [],
     "winner": false
    },
@@ -824,10 +895,10 @@
     "winner": false
    },
    {
-    "film": "You Can See Everything",
-    "studio": "A24",
+    "film": "Steal This Story, Please!",
+    "studio": "Submarine Entertainment",
     "people": [],
-    "winner": true
+    "winner": false
    }
   ],
   "International Feature": [
@@ -853,48 +924,48 @@
     "country": "Spain"
    },
    {
+    "film": "Minotaur",
+    "studio": "Mubi",
+    "people": [],
+    "winner": false,
+    "country": "France"
+   },
+   {
     "film": "Possible Love",
     "studio": "Netflix",
     "people": [],
     "winner": false,
     "country": "South Korea"
-   },
-   {
-    "film": "Rehearsals for a Revolution",
-    "studio": "Sony Pictures Classics",
-    "people": [],
-    "winner": false,
-    "country": "United Kingdom"
    }
   ],
-  "Live Action Short": [
+  "Animated Short": [
    {
-    "film": "Agnès",
-    "studio": "Nora Arnezeder",
+    "film": "Because Today Is Saturday",
+    "studio": "Alice Eça Guimarães",
     "people": [],
     "winner": false
    },
    {
-    "film": "Coyotes",
-    "studio": "Said Zagha",
-    "people": [],
-    "winner": false
-   },
-   {
-    "film": "Flesh Impact",
-    "studio": "Maggie Gyllenhaal",
+    "film": "Gauze",
+    "studio": "Noran Fikri Alezabi, Nicholas Arujah, Xinyue Ma, Yulin Yue and Xiaonan Zhou",
     "people": [],
     "winner": true
    },
    {
-    "film": "I Will Be Alright",
-    "studio": "Cyrus Neshvad",
+    "film": "God Is Shy",
+    "studio": "Jocelyn Charles",
     "people": [],
     "winner": false
    },
    {
-    "film": "We Were Here",
-    "studio": "Pranav Bhasin",
+    "film": "Living with a Visionary",
+    "studio": "Stephen P. Neary",
+    "people": [],
+    "winner": false
+   },
+   {
+    "film": "Please",
+    "studio": "Anna Mantzaris",
     "people": [],
     "winner": false
    }
@@ -931,34 +1002,34 @@
     "winner": false
    }
   ],
-  "Animated Short": [
+  "Live Action Short": [
    {
-    "film": "Because Today Is Saturday",
-    "studio": "Alice Eça Guimarães",
+    "film": "Agnès",
+    "studio": "Nora Arnezeder",
     "people": [],
     "winner": false
    },
    {
-    "film": "Gauze",
-    "studio": "Noran Fikri Alezabi, Nicholas Arujah, Xinyue Ma, Yulin Yue and Xiaonan Zhou",
+    "film": "Coyotes",
+    "studio": "Said Zagha",
+    "people": [],
+    "winner": false
+   },
+   {
+    "film": "Flesh Impact",
+    "studio": "Maggie Gyllenhaal",
     "people": [],
     "winner": true
    },
    {
-    "film": "God Is Shy",
-    "studio": "Jocelyn Charles",
+    "film": "I Will Be Alright",
+    "studio": "Cyrus Neshvad",
     "people": [],
     "winner": false
    },
    {
-    "film": "Living with a Visionary",
-    "studio": "Stephen P. Neary",
-    "people": [],
-    "winner": false
-   },
-   {
-    "film": "Please",
-    "studio": "Anna Mantzaris",
+    "film": "We Were Here",
+    "studio": "Pranav Bhasin",
     "people": [],
     "winner": false
    }

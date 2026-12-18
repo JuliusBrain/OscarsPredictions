@@ -1,19 +1,19 @@
 {
- "from": "2026-12-09",
- "to": "2026-12-16",
+ "from": "2026-12-11",
+ "to": "2026-12-18",
  "entries": {
   "Best Picture|The Debut": "same",
+  "Best Picture|Digger": "new",
   "Best Picture|Dune: Part Three": "same",
   "Best Picture|I Play Rocky": "same",
   "Best Picture|The Invite": "same",
   "Best Picture|La Bola Negra": "same",
   "Best Picture|The Odyssey": "same",
-  "Best Picture|Possible Love": "same",
   "Best Picture|Project Hail Mary": "same",
   "Best Picture|Wild Horse Nine": "same",
   "Best Picture|You Can See Everything": "same",
   "Directing|La Bola Negra": "same",
-  "Directing|Project Hail Mary": "new",
+  "Directing|Digger": "new",
   "Directing|Wild Horse Nine": "same",
   "Directing|The Odyssey": "same",
   "Directing|The Invite": "same",
@@ -22,8 +22,8 @@
   "Actor|Wild Horse Nine": "same",
   "Actor|Elsinore": "same",
   "Actor|The Only Living Pickpocket in New York": "same",
+  "Actress|Disclosure Day": "same",
   "Actress|Possible Love": "same",
-  "Actress|Fatherland": "new",
   "Actress|The Debut": "same",
   "Actress|Obsession": "same",
   "Actress|The Invite": "same",
@@ -32,21 +32,21 @@
   "Supporting Actor|La Bola Negra": "same",
   "Supporting Actor|The Odyssey": "same",
   "Supporting Actor|Wild Horse Nine": "same",
-  "Supporting Actress|The Invite": "winner_gained",
+  "Supporting Actress|The Invite": "same",
   "Supporting Actress|The Odyssey": "same",
   "Supporting Actress|Mouse": "same",
-  "Supporting Actress|You Can See Everything": "winner_lost",
-  "Original Screenplay|Artificial": "same",
+  "Supporting Actress|You Can See Everything": "same",
   "Original Screenplay|The Debut": "same",
-  "Original Screenplay|Fjord": "same",
-  "Original Screenplay|Tender Loving Care": "new",
+  "Original Screenplay|Fjord": "new",
+  "Original Screenplay|Possible Love": "same",
+  "Original Screenplay|Tender Loving Care": "same",
   "Original Screenplay|Wild Horse Nine": "same",
   "Adapted Screenplay|I Play Rocky": "same",
   "Adapted Screenplay|The Invite": "same",
   "Adapted Screenplay|La Bola Negra": "same",
   "Adapted Screenplay|The Odyssey": "same",
   "Adapted Screenplay|Project Hail Mary": "new",
-  "Casting|Elsinore": "new",
+  "Casting|Fjord": "new",
   "Casting|I Play Rocky": "same",
   "Casting|La Bola Negra": "same",
   "Casting|The Odyssey": "same",
@@ -60,27 +60,27 @@
   "Production Design|Dune: Part Three": "same",
   "Production Design|La Bola Negra": "same",
   "Production Design|The Odyssey": "same",
-  "Production Design|Project Hail Mary": "same",
-  "Cinematography|Dune: Part Three": "same",
+  "Production Design|Wildwood": "new",
+  "Cinematography|Digger": "new",
   "Cinematography|Fatherland": "same",
   "Cinematography|La Bola Negra": "same",
   "Cinematography|The Odyssey": "same",
   "Cinematography|Project Hail Mary": "same",
   "Costume Design|Dune: Part Three": "same",
-  "Costume Design|I Love Boosters": "same",
-  "Costume Design|La Bola Negra": "same",
+  "Costume Design|I Love Boosters": "winner_lost",
+  "Costume Design|La Bola Negra": "winner_gained",
   "Costume Design|The Odyssey": "same",
-  "Costume Design|Wildwood": "new",
-  "Film Editing|The Invite": "same",
-  "Film Editing|La Bola Negra": "new",
+  "Costume Design|Wuthering Heights": "same",
+  "Film Editing|La Bola Negra": "same",
   "Film Editing|The Odyssey": "winner_lost",
-  "Film Editing|Project Hail Mary": "new",
+  "Film Editing|Project Hail Mary": "same",
+  "Film Editing|Wild Horse Nine": "new",
   "Film Editing|You Can See Everything": "winner_gained",
-  "Makeup and Hairstyling|Digger": "same",
-  "Makeup and Hairstyling|Dune: Part Three": "same",
+  "Makeup and Hairstyling|Digger": "winner_gained",
+  "Makeup and Hairstyling|Michael": "new",
   "Makeup and Hairstyling|The Odyssey": "same",
   "Makeup and Hairstyling|Werwulf": "same",
-  "Makeup and Hairstyling|Wicker": "same",
+  "Makeup and Hairstyling|Wicker": "winner_lost",
   "Sound|Behemoth!": "same",
   "Sound|Digger": "new",
   "Sound|Dune: Part Three": "same",
@@ -91,98 +91,121 @@
   "Visual Effects|The Odyssey": "new",
   "Visual Effects|Project Hail Mary": "same",
   "Visual Effects|Wildwood": "same",
-  "Original Score|Artificial": "same",
   "Original Score|Disclosure Day": "same",
   "Original Score|La Bola Negra": "same",
   "Original Score|The Odyssey": "same",
   "Original Score|Project Hail Mary": "same",
+  "Original Score|You Can See Everything": "new",
   "Original Song|Behemoth!": "same",
   "Original Song|The Debut": "same",
   "Original Song|Gregg Allman: The Music of My Soul": "new",
   "Original Song|La Bola Negra": "same",
   "Original Song|Toy Story 5": "same",
   "Documentary Feature|American Doctor": "same",
-  "Documentary Feature|Birds of War": "new",
-  "Documentary Feature|Naza": "same",
+  "Documentary Feature|Naza": "winner_gained",
+  "Documentary Feature|Once Upon a Time in Harlem": "same",
   "Documentary Feature|Rehearsals for a Revolution": "same",
-  "Documentary Feature|You Can See Everything": "same",
+  "Documentary Feature|Steal This Story, Please!": "new",
   "International Feature|All of a Sudden": "same",
   "International Feature|Fjord": "same",
   "International Feature|La Bola Negra": "same",
+  "International Feature|Minotaur": "same",
   "International Feature|Possible Love": "same",
-  "International Feature|Rehearsals for a Revolution": "new",
-  "Live Action Short|Agnès": "new",
-  "Live Action Short|Coyotes": "new",
-  "Live Action Short|Flesh Impact": "new",
-  "Live Action Short|I Will Be Alright": "new",
-  "Live Action Short|We Were Here": "new",
+  "Animated Short|Because Today Is Saturday": "new",
+  "Animated Short|Gauze": "new",
+  "Animated Short|God Is Shy": "new",
+  "Animated Short|Living with a Visionary": "new",
+  "Animated Short|Please": "new",
   "Documentary Short|Allies in Exile": "new",
   "Documentary Short|The Baddest Speechwriter of All": "new",
   "Documentary Short|The Hotline": "new",
   "Documentary Short|One Last Order": "new",
   "Documentary Short|The Tuners": "new",
-  "Animated Short|Because Today Is Saturday": "new",
-  "Animated Short|Gauze": "new",
-  "Animated Short|God Is Shy": "new",
-  "Animated Short|Living with a Visionary": "new",
-  "Animated Short|Please": "new"
+  "Live Action Short|Agnès": "new",
+  "Live Action Short|Coyotes": "new",
+  "Live Action Short|Flesh Impact": "new",
+  "Live Action Short|I Will Be Alright": "new",
+  "Live Action Short|We Were Here": "new"
  },
  "dropped": [
   {
-   "category": "Directing",
+   "category": "Best Picture",
    "film": "Possible Love",
-   "people": [
-    "Lee Chang-dong"
-   ],
+   "people": [],
    "winner": false
   },
   {
-   "category": "Actress",
-   "film": "Rose",
+   "category": "Directing",
+   "film": "You Can See Everything",
    "people": [
-    "Sandra Hüller"
+    "Nathan Fielder",
+    "Lance Oppenheim"
    ],
    "winner": false
   },
   {
    "category": "Original Screenplay",
-   "film": "Possible Love",
-   "people": [],
+   "film": "Artificial",
+   "people": [
+    "Simon Rich"
+   ],
    "winner": false
   },
   {
    "category": "Adapted Screenplay",
    "film": "All of a Sudden",
-   "people": [],
+   "people": [
+    "Ryusuke Hamaguchi",
+    "Léa Le Dimna"
+   ],
    "winner": false
   },
   {
    "category": "Casting",
-   "film": "Being Heumann",
-   "people": [],
+   "film": "Elsinore",
+   "people": [
+    "Jessica Ronane"
+   ],
    "winner": false
   },
   {
    "category": "Production Design",
-   "film": "Wildwood",
-   "people": [],
+   "film": "Project Hail Mary",
+   "people": [
+    "Charles Wood",
+    "John Bush"
+   ],
    "winner": false
   },
   {
-   "category": "Costume Design",
-   "film": "Wuthering Heights",
-   "people": [],
+   "category": "Production Design",
+   "film": "Werwulf",
+   "people": [
+    "Craig Lathrop",
+    "Anna Pinnock"
+   ],
    "winner": false
   },
   {
-   "category": "Film Editing",
+   "category": "Cinematography",
    "film": "Dune: Part Three",
-   "people": [],
+   "people": [
+    "Linus Sandgren"
+   ],
    "winner": false
   },
   {
    "category": "Film Editing",
-   "film": "Wild Horse Nine",
+   "film": "The Invite",
+   "people": [
+    "Yorgos Mavropsaridis",
+    "Anthony Boys"
+   ],
+   "winner": false
+  },
+  {
+   "category": "Makeup and Hairstyling",
+   "film": "Dune: Part Three",
    "people": [],
    "winner": false
   },
@@ -205,22 +228,26 @@
    "winner": false
   },
   {
+   "category": "Original Score",
+   "film": "Artificial",
+   "people": [
+    "Damon Albarn"
+   ],
+   "winner": false
+  },
+  {
    "category": "Original Song",
    "film": "Maserati: The Brothers",
-   "people": [],
+   "people": [
+    "One Right Here (Diane Warren)"
+   ],
    "winner": false
   },
   {
    "category": "Documentary Feature",
-   "film": "Once Upon a Time in Harlem",
+   "film": "You Can See Everything",
    "people": [],
-   "winner": false
-  },
-  {
-   "category": "International Feature",
-   "film": "Minotaur",
-   "people": [],
-   "winner": false
+   "winner": true
   }
  ]
 }

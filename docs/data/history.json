@@ -1,6 +1,276 @@
 {
  "updates": [
   {
+   "from": "2026-12-16",
+   "to": "2026-12-18",
+   "source_updated": "2026-12-18T00:08:19+00:00",
+   "new": [
+    {
+     "category": "Best Picture",
+     "film": "Digger",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Directing",
+     "film": "Digger",
+     "people": [
+      "Alejandro G. Iñárritu"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Actress",
+     "film": "Disclosure Day",
+     "people": [
+      "Emily Blunt"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Screenplay",
+     "film": "Possible Love",
+     "people": [
+      "Lee Chang-dong",
+      "Oh Jung-mi",
+      "Cristian Mungiu"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Casting",
+     "film": "Fjord",
+     "people": [
+      "Hannah Chocron Foldøy"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Production Design",
+     "film": "Wildwood",
+     "people": [
+      "Nelson Lowry"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Cinematography",
+     "film": "Digger",
+     "people": [
+      "Emmanuel Lubezki"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Costume Design",
+     "film": "Wuthering Heights",
+     "people": [
+      "Jacqueline Durran"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Film Editing",
+     "film": "Wild Horse Nine",
+     "people": [
+      "Mikkel E.G. Nielsen"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Makeup and Hairstyling",
+     "film": "Michael",
+     "people": [
+      "Bill Corso",
+      "Carla Joi Farmer",
+      "Christien Tinsley"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Score",
+     "film": "You Can See Everything",
+     "people": [
+      "Ari Balouzian"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Documentary Feature",
+     "film": "Once Upon a Time in Harlem",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Documentary Feature",
+     "film": "Steal This Story, Please!",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "International Feature",
+     "film": "Minotaur",
+     "people": [],
+     "winner": false
+    }
+   ],
+   "dropped": [
+    {
+     "category": "Best Picture",
+     "film": "Possible Love",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Directing",
+     "film": "Project Hail Mary",
+     "people": [
+      "Phil Lord",
+      "Christopher Miller"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Actress",
+     "film": "Fatherland",
+     "people": [
+      "Sandra Hüller"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Original Screenplay",
+     "film": "Artificial",
+     "people": [
+      "Simon Rich"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Casting",
+     "film": "Elsinore",
+     "people": [
+      "Jessica Ronane"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Production Design",
+     "film": "Project Hail Mary",
+     "people": [
+      "Charles Wood",
+      "John Bush"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Cinematography",
+     "film": "Dune: Part Three",
+     "people": [
+      "Linus Sandgren"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Costume Design",
+     "film": "Wildwood",
+     "people": [
+      "Deborah Cook"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Film Editing",
+     "film": "The Invite",
+     "people": [
+      "Yorgos Mavropsaridis",
+      "Anthony Boys"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Makeup and Hairstyling",
+     "film": "Dune: Part Three",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Original Score",
+     "film": "Artificial",
+     "people": [
+      "Damon Albarn"
+     ],
+     "winner": false
+    },
+    {
+     "category": "Documentary Feature",
+     "film": "Birds of War",
+     "people": [],
+     "winner": false
+    },
+    {
+     "category": "Documentary Feature",
+     "film": "You Can See Everything",
+     "people": [],
+     "winner": true
+    },
+    {
+     "category": "International Feature",
+     "film": "Rehearsals for a Revolution",
+     "people": [],
+     "winner": false
+    }
+   ],
+   "winners": [
+    {
+     "category": "Costume Design",
+     "from": {
+      "film": "I Love Boosters",
+      "people": [
+       "Shirley Kurata"
+      ],
+      "winner": true
+     },
+     "to": {
+      "film": "La Bola Negra",
+      "people": [
+       "Ana López Cobos"
+      ],
+      "winner": true
+     }
+    },
+    {
+     "category": "Makeup and Hairstyling",
+     "from": {
+      "film": "Wicker",
+      "people": [],
+      "winner": true
+     },
+     "to": {
+      "film": "Digger",
+      "people": [
+       "Kazu Hiro",
+       "Alessandro Bertolazzi"
+      ],
+      "winner": true
+     }
+    },
+    {
+     "category": "Documentary Feature",
+     "from": {
+      "film": "You Can See Everything",
+      "people": [],
+      "winner": true
+     },
+     "to": {
+      "film": "Naza",
+      "people": [],
+      "winner": true
+     }
+    }
+   ]
+  },
+  {
    "from": "2026-12-11",
    "to": "2026-12-16",
    "source_updated": "2026-12-15T22:10:29+00:00",
