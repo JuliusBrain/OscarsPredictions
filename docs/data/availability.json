@@ -1495,22 +1495,6 @@
   },
   "steal-this-story-please": {
    "tmdb_id": 1492865,
-   "tmdb_title": "Steal This Story, Please!",
-   "tmdb_release_date": "2026-04-10",
-   "providers": {
-    "flatrate": [],
-    "rent": [],
-    "buy": [],
-    "ads": [],
-    "free": []
-   },
-   "link": null,
-   "digital_hint": {
-    "date": "2026-10-20",
-    "country": "CA"
-   },
-   "pl_digital": null,
-   "checked": "2026-12-18",
    "estimate": {
     "rent_buy": [
      "2026-10-20",
@@ -1526,7 +1510,23 @@
      "date": "2026-10-20",
      "country": "CA"
     }
-   }
+   },
+   "tmdb_title": "Steal This Story, Please!",
+   "tmdb_release_date": "2026-04-10",
+   "providers": {
+    "flatrate": [],
+    "rent": [],
+    "buy": [],
+    "ads": [],
+    "free": []
+   },
+   "link": null,
+   "digital_hint": {
+    "date": "2026-10-20",
+    "country": "CA"
+   },
+   "pl_digital": null,
+   "checked": "2026-12-18"
   },
   "tangles": {
    "estimate": null,
