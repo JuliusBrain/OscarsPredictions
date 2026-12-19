@@ -367,3 +367,12 @@ h1{font-size:40px;overflow-wrap:anywhere}
 @media (max-width:600px){.awgrid{grid-template-columns:1fr}.awmatrix th,.awmatrix td{padding:7px 9px}}
 .awlegend{margin:8px 2px 12px;font-size:12px;color:var(--muted)}
 .awsrc{color:var(--muted);text-decoration-color:var(--dash)}
+
+.filmlink,.filmlnk{color:var(--accent);text-decoration:none}
+.filmlink{display:inline-block;margin-top:4px;font-size:.85em}
+.filmlink:hover,.filmlnk:hover{text-decoration:underline}
+.filmlnk b{color:inherit}
+.filmfocus{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 12px;padding:10px 14px;border:1px solid var(--border);border-radius:var(--r-card);background:var(--surface)}
+.filmfocus[hidden]{display:none}
+.filmfocus .ffl{font-weight:600;margin-right:auto}
+#films.focused .watchbar,#films.focused .legend{display:none}
