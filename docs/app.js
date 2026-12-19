@@ -6,7 +6,7 @@
   var PLAN_CATS = ['Best Picture', 'Directing', 'Actor', 'Actress', 'Supporting Actor', 'Supporting Actress', 'Original Screenplay', 'Adapted Screenplay'];
   var SUPPORTING = ['Supporting Actor', 'Supporting Actress'];
   var PEOPLE_CATS = ['Directing', 'Actor', 'Actress', 'Supporting Actor', 'Supporting Actress'];
-  var state = { lang: 'en', theme: 'modern', mode: 'predicted', tab: 'films', cat: 'All', filter: 'all', changed: false, open: {}, supp: true, share: null, nowKind: 'all', nowSeen: false, awardsTracked: false, cal: null };
+  var state = { lang: 'en', theme: 'modern', mode: 'predicted', tab: 'films', cat: 'All', filter: 'all', changed: false, open: {}, supp: true, share: null, nowKind: 'all', nowSeen: false, focus: null, awardsTracked: false, cal: null };
   var filmweb = {}, availability = { films: {}, tmdb_enabled: false };
   var data = null, registry = null, official = null, changes = { entries: {}, dropped: [] }, history = { updates: [] };
   var watched = {}, ops = [], remoteSha = null, saveTimer = null, saving = false;
@@ -522,6 +522,11 @@
     var line = f.studio + ' · ' + (f.active ? tn('film.nom', noms) + (wins ? ' · ' + tn('film.win', wins) : '') : t('film.dropped', { date: f.last_seen }));
     name.appendChild(el('span', 'detail', line));
     name.appendChild(watchLabel(f));
+    if (state.focus !== f.id) {
+      var pl = el('a', 'filmlink', t('film.link'));
+      pl.href = '#film=' + f.id;
+      name.appendChild(pl);
+    }
     var chips = filmChips(f);
     chips.appendChild(precBadges(f));
     row.appendChild(name); row.appendChild(chips); row.appendChild(availBlock(f));
@@ -554,6 +559,32 @@
     b.hidden = !shownIds.length;
   }
 
+  function parseFilmHash() {
+    var m = /^#film=([a-z0-9-]{1,80})$/.exec(location.hash || '');
+    return m ? m[1] : null;
+  }
+  function focusFilm(id) {
+    state.focus = id; state.tab = 'films'; state.mode = 'predicted'; state.open[id] = true;
+  }
+  function filmFocusBar(f) {
+    var bar = document.getElementById('filmfocus');
+    bar.textContent = '';
+    bar.hidden = !f;
+    if (!f) return;
+    bar.appendChild(el('span', 'ffl', t('film.focus')));
+    var copy = el('button', 'chip', t('film.copyLink'));
+    copy.type = 'button';
+    copy.onclick = function () {
+      function done(ok) { copy.textContent = t(ok ? 'film.copied' : 'plan.copyFail'); setTimeout(function () { copy.textContent = t('film.copyLink'); }, 3000); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(location.href).then(function () { done(true); }, function () { done(false); });
+      else done(false);
+    };
+    var back = el('button', 'chip', t('film.showAll'));
+    back.type = 'button';
+    back.onclick = function () { state.focus = null; history_replaceHash(); render(); };
+    bar.appendChild(copy); bar.appendChild(back);
+  }
+
   function renderFilms() {
     var all = Object.keys(registry.films).map(function (k) { return registry.films[k]; });
     var active = all.filter(function (f) { return f.active; }), gone = all.filter(function (f) { return !f.active; });
@@ -576,6 +607,18 @@
     }
     var box = document.getElementById('filmlist');
     box.textContent = '';
+    var focusF = state.focus && registry.films[state.focus] ? registry.films[state.focus] : null;
+    if (state.focus && !focusF) state.focus = null;
+    document.getElementById('films').classList.toggle('focused', !!focusF);
+    filmFocusBar(focusF);
+    document.title = focusF ? ftitle(focusF.name) + ' · ' + t('title') : t('title');
+    if (focusF) {
+      box.appendChild(filmRow(focusF));
+      shownIds = [focusF.id];
+      document.getElementById('dropped').textContent = '';
+      syncExpandAll();
+      return;
+    }
     var shown = active.filter(keep);
     if (!shown.length) box.appendChild(el('div', 'none', t(state.changed ? 'films.noneChanged' : state.filter === 'seen' ? 'films.noneSeen' : 'films.noneLeft')));
     shown.forEach(function (f) { box.appendChild(filmRow(f)); });
@@ -729,7 +772,10 @@
       card.appendChild(bar);
       source.categories[cat].forEach(function (e) {
         var li = el('li'), tt = el('span'), strong = el('b', '', e.song ? e.song : ftitle(e.film));
-        tt.appendChild(strong);
+        var fid = slug(e.film);
+        if (registry && registry.films[fid]) {
+          var lnk = el('a', 'filmlnk'); lnk.href = '#film=' + fid; lnk.appendChild(strong); tt.appendChild(lnk);
+        } else tt.appendChild(strong);
         if (e.winner) tt.appendChild(el('span', 'tag', t('tag.winner')));
         var m = source === data ? marker(status(cat, e.film)) : null;
         if (m && !e.winner) { tt.appendChild(document.createTextNode(' ')); tt.appendChild(m); }
@@ -1070,6 +1116,9 @@
   document.getElementById('sharelink').onclick = function () { copyText(shareLink(), 'plan.copied'); };
   document.getElementById('sharetext').onclick = function () { copyText(shareText(), 'plan.copied'); };
   window.addEventListener('hashchange', function () {
+    var fid = parseFilmHash();
+    if (fid && registry && registry.films[fid]) { focusFilm(fid); render(); window.scrollTo(0, 0); return; }
+    if (state.focus) { state.focus = null; render(); }
     var s = parseShare();
     if (s || state.share) { state.share = s; if (s) { state.tab = 'plan'; state.mode = 'predicted'; state.supp = s.supp; } render(); }
   });
@@ -1103,6 +1152,8 @@
     data = j[0]; changes = j[1]; registry = j[2]; official = j[3];
     filmweb = j[4] || {}; availability = j[5] || { films: {}, tmdb_enabled: false }; history = j[6] || { updates: [] };
     state.share = parseShare();
+    var fid0 = parseFilmHash();
+    if (fid0 && registry.films[fid0]) focusFilm(fid0);
     if (state.share) { state.tab = 'plan'; state.mode = 'predicted'; state.supp = state.share.supp; }
     return loadWatched();
   }).then(render).catch(function (e) {
