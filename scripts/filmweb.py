@@ -22,6 +22,7 @@ OUT = ROOT / "docs" / "data" / "filmweb.json"
 UA = "OscarsPredictionsTracker/1.0 (personal project; https://github.com/JuliusBrain/OscarsPredictions)"
 DELAY = 2.0
 REFRESH_DAYS = 7
+SCHEMA = 2  # bump to refetch every record once (2: description + rating)
 MONTHS = {"stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "czerwca": 6, "lipca": 7,
           "sierpnia": 8, "września": 9, "października": 10, "listopada": 11, "grudnia": 12}
 
@@ -33,17 +34,29 @@ def parse_pl_date(text):
     return date(int(m.group(3)), MONTHS[m.group(2)], int(m.group(1))).isoformat()
 
 
+def short_text(raw, limit=320):
+    """Filmweb's one-paragraph blurb, tags stripped, cut at a word boundary."""
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", raw))).strip()
+    if len(t) <= limit:
+        return t or None
+    return t[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
 def parse_main(page):
     g = re.search(r'globalPremiereDate:\s*"([^"]*)"', page)
     l = re.search(r'localPremiereDate:\s*"([^"]*)"', page)
     t = re.search(r'<h1 class="filmCoverSection__title[^"]*"[^>]*>([^<]*)<', page)
     o = re.search(r'filmCoverSection__originalTitle">([^<]*)<', page)
     y = re.search(r'filmCoverSection__year">(\d{4})', page)
+    d = re.search(r'itemprop="description">(.*?)</span>', page, re.S)
+    r = re.search(r'filmRating__rateValue">\s*([\d,\.]+)\s*<', page)
     return {"world_premiere": (g.group(1) or None) if g else None,
             "pl_cinema_main": (l.group(1) or None) if l else None,
             "title_pl": html.unescape(t.group(1)).strip() if t else None,
             "title_original": html.unescape(o.group(1)).strip() if o else None,
-            "year": int(y.group(1)) if y else None}
+            "year": int(y.group(1)) if y else None,
+            "description": short_text(d.group(1)) if d else None,
+            "rating": float(r.group(1).replace(",", ".")) if r else None}
 
 
 def parse_dates(page):
@@ -91,12 +104,12 @@ def build_record(url, main_html, dates_html, today):
     rec["dates_conflict"] = bool(rec["pl_cinema_main"] and rec["pl_cinema"] and rec["pl_cinema_main"] != rec["pl_cinema"])
     if not rec["world_premiere"] and dates:
         rec["world_premiere"] = min(d["date"] for d in dates)
-    rec.update({"url": url, "fetched": today.isoformat(), "stale": False})
+    rec.update({"url": url, "fetched": today.isoformat(), "stale": False, "schema": SCHEMA})
     return normalize(rec)
 
 
 def needs_refresh(rec, today):
-    if not rec or rec.get("stale") or not rec.get("pl_cinema"):
+    if not rec or rec.get("stale") or not rec.get("pl_cinema") or rec.get("schema") != SCHEMA:
         return True
     if rec["pl_cinema"] > today.isoformat():
         return True

@@ -238,6 +238,11 @@
       var sub = c2.querySelector('.psub'); sub.appendChild(document.createTextNode(' · ')); sub.appendChild(a);
     }
     panel.appendChild(c1); panel.appendChild(c2);
+    if (fw && fw.description) {
+      var ds = el('p', 'fwdesc', fw.description);
+      if (fw.rating) ds.appendChild(el('span', 'fwrate', ' ★ ' + String(fw.rating).replace('.', locale().indexOf('pl') === 0 ? ',' : '.') + '/10 Filmweb'));
+      panel.appendChild(ds);
+    }
 
     var w = cell(t('av.watch'), 'pwatch');
     w.appendChild(el('span', 'pstatus ' + ws.pill[1], t(ws.pill[0])));

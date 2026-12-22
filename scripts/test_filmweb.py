@@ -19,6 +19,15 @@ class FilmwebTests(unittest.TestCase):
         self.assertEqual((m["world_premiere"], m["pl_cinema_main"]), ("2026-03-09", "2026-03-20"))
         self.assertEqual((m["title_pl"], m["title_original"], m["year"]), ("Projekt Hail Mary", "Project Hail Mary", 2026))
 
+    def test_description_and_rating(self):
+        page = MAIN + '<span class="filmRating__rateValue">6,9</span><span class="description" itemprop="description">Pierwsze zdanie, kt&oacute;re ma sens. <b>Drugie</b>.</span>'
+        m = parse_main(page)
+        self.assertEqual(m["rating"], 6.9)
+        self.assertEqual(m["description"], "Pierwsze zdanie, które ma sens. Drugie .")
+        from filmweb import short_text
+        self.assertTrue(short_text("słowo " * 100).endswith("…"))
+        self.assertLessEqual(len(short_text("słowo " * 100)), 321)
+
     def test_dates_page_and_poland(self):
         d = parse_dates(DATES)
         self.assertTrue(any(x["country"] == "GB" and x["note"] for x in d))
@@ -41,9 +50,10 @@ class FilmwebTests(unittest.TestCase):
         today = date(2026, 11, 8)
         self.assertTrue(needs_refresh(None, today))
         self.assertTrue(needs_refresh({"pl_cinema": "2026-12-18", "fetched": "2026-11-08"}, today))   # upcoming
-        self.assertFalse(needs_refresh({"pl_cinema": "2026-03-20", "fetched": "2026-11-05"}, today))  # settled, fresh
-        self.assertTrue(needs_refresh({"pl_cinema": "2026-03-20", "fetched": "2026-10-20"}, today))   # settled, old
-        self.assertTrue(needs_refresh({"pl_cinema": "2026-03-20", "fetched": "2026-11-08", "stale": True}, today))
+        self.assertFalse(needs_refresh({"pl_cinema": "2026-03-20", "fetched": "2026-11-05", "schema": 2}, today))  # settled, fresh
+        self.assertTrue(needs_refresh({"pl_cinema": "2026-03-20", "fetched": "2026-10-20", "schema": 2}, today))   # settled, old
+        self.assertTrue(needs_refresh({"pl_cinema": "2026-03-20", "fetched": "2026-11-05"}, today))   # old record format
+        self.assertTrue(needs_refresh({"pl_cinema": "2026-03-20", "fetched": "2026-11-08", "stale": True, "schema": 2}, today))
 
 
 if __name__ == "__main__":
