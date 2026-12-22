@@ -5,11 +5,14 @@
   "title_pl": "Niespodziewane",
   "title_original": "Soudain",
   "year": 2026,
+  "description": "Dwie kobiety wymieniają listy o przypadku i ryzyku. Gdy jedna z nich zaczyna chorować, ich korespondencja stopniowo przeradza się w intymne rozmowy o śmiertelności, co stopniowo buduje między nimi więź.",
+  "rating": 7.7,
   "pl_cinema": "2026-10-15",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Niespodziewane-2026-10111206",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "american-doctor": {
   "world_premiere": "2026-01-23",
@@ -17,11 +20,14 @@
   "title_pl": "Amerykański doktor",
   "title_original": "American Doctor",
   "year": 2026,
+  "description": "Palestyńczyk, Żyd i zaratusztrianin, którzy są lekarzami i znaleźli się pod ostrzałem, ryzykują życiem, żeby ratować ludzi i ujawnić prawdę o ludobójstwie w Strefie Gazy.",
+  "rating": 8.0,
   "pl_cinema": "2026-05-08",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Ameryka%C5%84ski+doktor-2026-10110912",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "artificial": {
   "world_premiere": "2026-10-05",
@@ -29,11 +35,14 @@
   "title_pl": "Algorytm władzy",
   "title_original": "Artificial",
   "year": 2026,
+  "description": "Zawiły cykl zwolnienia i powrotu Sama Altmana w OpenAI – zarząd przejął kontrolę nad firmą oraz usunął go ze stanowiska, lecz mimo to Altman powrócił, a cała seria dramatycznych, przełomowych wydarzeń podbiła internet.",
+  "rating": null,
   "pl_cinema": "2027-02-05",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Artificial-2026-10089195",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "avengers-doomsday": {
   "world_premiere": "2026-12-14",
@@ -41,11 +50,14 @@
   "title_pl": "Avengers: Doomsday",
   "title_original": "Avengers: Doomsday",
   "year": 2026,
+  "description": "Bohaterowie z trzech różnych wszechświatów zmierzają ku śmiertelnie niebezpiecznej konfrontacji i stają w obliczu egzystencjalnego zagrożenia, z jakim nigdy wcześniej się nie spotkali.",
+  "rating": 5.8,
   "pl_cinema": "2026-12-16",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Avengers:+Doomsday-2026-10016660",
-  "fetched": "2026-12-18",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "behemoth": {
   "world_premiere": "2026-10-02",
@@ -53,11 +65,14 @@
   "title_pl": "Behemot!",
   "title_original": "Behemoth!",
   "year": 2026,
+  "description": "Po 20 latach spędzonych w trasie utalentowany wiolonczelista Alex Serian wraca do rodzinnego Los Angeles.",
+  "rating": 6.5,
   "pl_cinema": "2026-12-04",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Behemot-2026-10091549",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "being-heumann": {
   "world_premiere": "2026-09-10",
@@ -65,11 +80,14 @@
   "title_pl": "Być człowiekiem: historia Judy Heumann",
   "title_original": "Being Heumann",
   "year": 2026,
+  "description": "Judy Heumann wraz z innymi aktywistami walczy o równe prawa dla osób niepełnosprawnych.",
+  "rating": 6.3,
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/By%C4%87+cz%C5%82owiekiem:+historia+Judy+Heumann-2026-10130490",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "birds-of-war": {
   "world_premiere": "2026-01-24",
@@ -77,11 +95,14 @@
   "title_pl": "Ptaki wojny",
   "title_original": "Birds of War",
   "year": 2026,
+  "description": "Filmowy portret miłości Janay Boulos – libańskiej dziennikarki BBC mieszkającej w Londynie i Abd Alkadera Habaka – syryjskiego aktywisty i operatora, których historia...",
+  "rating": 6.4,
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Ptaki+wojny-2026-10111980",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "coyote-vs-acme": {
   "world_premiere": "2026-08-20",
@@ -89,11 +110,14 @@
   "title_pl": "Struś Pędziwiatr i zemsta Kojota",
   "title_original": "Coyote vs. Acme",
   "year": 2026,
+  "description": "Kojot, Struś Pędziwiatr i Królik Bugs rzucają wyzwanie bezdusznej korporacji, która jest zagrożeniem dla bohaterów kreskówek.",
+  "rating": 6.7,
   "pl_cinema": "2026-11-20",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Stru%C5%9B+P%C4%99dziwiatr+i+zemsta+Kojota-2026-867775",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "digger": {
   "world_premiere": "2026-09-22",
@@ -101,11 +125,14 @@
   "title_pl": "Digger",
   "title_original": "Digger",
   "year": 2026,
+  "description": "Najpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości, zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
+  "rating": 6.9,
   "pl_cinema": "2026-10-09",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Digger-2026-10104607",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "disclosure-day": {
   "world_premiere": "2026-06-10",
@@ -113,11 +140,14 @@
   "title_pl": "Dzień objawienia",
   "title_original": "Disclosure Day",
   "year": 2026,
+  "description": "Gdybyś dowiedział się, że nie jesteśmy sami, gdyby ktoś ci to pokazał i udowodnił, bałbyś się?",
+  "rating": 5.6,
   "pl_cinema": "2026-06-10",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Dzie%C5%84+objawienia-2026-10060793",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "dune-part-three": {
   "world_premiere": "2026-12-16",
@@ -125,11 +155,14 @@
   "title_pl": "Diuna: Część trzecia",
   "title_original": "Dune: Part Three",
   "year": 2026,
+  "description": "Muad'Dib, dziedzic niewyobrażalnej mocy, urzeczywistnia starożytny plan stworzenia superistoty, władcy wśród ludzi, a nie w niebiosach.",
+  "rating": 7.1,
   "pl_cinema": "2026-12-16",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Diuna%3A+Cz%C4%99%C5%9B%C4%87+trzecia-2026-10068059",
-  "fetched": "2026-12-18",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "ebenezer-a-christmas-carol": {
   "world_premiere": "2026-11-11",
@@ -137,11 +170,14 @@
   "title_pl": "Ebenezer Scrooge. Opowieść wigilijna",
   "title_original": "Ebenezer",
   "year": 2026,
+  "description": "Nadprzyrodzona podróż pewnego człowieka, który musi zmierzyć się ze swoją przeszłością, teraźniejszością i przyszłością, walcząc o drugą szansę na odkupienie.",
+  "rating": 7.4,
   "pl_cinema": "2026-11-13",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Ebenezer%3A+A+Christmas+Carol-2026-10103213",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "elsinore": {
   "world_premiere": "2026-09-04",
@@ -149,11 +185,14 @@
   "title_pl": "Ostatni Hamlet",
   "title_original": "Elsinore",
   "year": 2026,
+  "description": "Poruszająca i inspirująca historia aktora Iana Charlesona, który mimo ogromnych przeciwności przygotował rolę życia jako Hamlet w londyńskim National Theatre.",
+  "rating": 7.8,
   "pl_cinema": "2027-01-29",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Elsinore-2026-10112663",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "fatherland": {
   "world_premiere": "2026-05-14",
@@ -161,11 +200,14 @@
   "title_pl": "Ojczyzna",
   "title_original": "Ojczyzna",
   "year": 2026,
+  "description": "Thomas Mann i jego córka Erika przemierzają powojenną Europę.",
+  "rating": 6.8,
   "pl_cinema": "2026-06-19",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Ojczyzna-2026-10074985",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "fjord": {
   "world_premiere": "2026-05-18",
@@ -173,11 +215,14 @@
   "title_pl": "Fiord",
   "title_original": "Fjord",
   "year": 2026,
+  "description": "Rumuńska rodzina imigrantów mieszkająca w Norwegii staje się przedmiotem śledztwa i podlega kontroli lokalnego systemu sądowniczego.",
+  "rating": 7.2,
   "pl_cinema": "2027-01-29",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Fiord-2026-10100686",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "godzilla-minus-zero": {
   "world_premiere": "2026-09-26",
@@ -185,11 +230,14 @@
   "title_pl": "Godzilla Minus Zero",
   "title_original": "Godzilla -0.0",
   "year": 2026,
+  "description": "Akcja rozgrywa się w 1949 roku; rodzina Shikishimów stawia czoła nowej katastrofie dwa lata po przetrwaniu wcześniejszego starcia z legendarnym potworem.",
+  "rating": 6.8,
   "pl_cinema": "2026-11-06",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Godzilla+0.0-2026-10102012",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "i-love-boosters": {
   "world_premiere": "2026-03-12",
@@ -197,11 +245,14 @@
   "title_pl": "Królowe butików",
   "title_original": "I Love Boosters",
   "year": 2026,
+  "description": "Grupa złodziejek bierze na cel bezwzględną Christie Smith, prowadzącą sieć sklepów Metro Design, kradnąc jej ubrania i odsprzedając je po niższej cenie.",
+  "rating": 6.0,
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/I+Love+Boosters-2026-10062721",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "i-play-rocky": {
   "world_premiere": "2026-09-12",
@@ -209,11 +260,14 @@
   "title_pl": "Jestem Rocky",
   "title_original": "I Play Rocky",
   "year": 2026,
+  "description": "Nowy Jork, połowa lat 70. Sylvester Stallone jest nikomu nieznanym aktorem, który pisze scenariusz o bokserze z ubogiej dzielnicy Filadelfii.",
+  "rating": 8.0,
   "pl_cinema": "2026-11-20",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Jestem+Rocky-2026-10053105",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "iron-boy": {
   "world_premiere": "2026-05-19",
@@ -221,11 +275,14 @@
   "title_pl": "Żelazny chłopak",
   "title_original": "Le corset",
   "year": 2026,
+  "description": "Chłopiec wychowujący się na farmie zmaga się z tajemniczą chorobą, a przymusowa zmiana stylu życia otwiera przed nim świat przyjaźni i muzyki, a także daje szansę na nowe doświadczenia.",
+  "rating": 7.1,
   "pl_cinema": "2026-10-11",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/%C5%BBelazny+ch%C5%82opak-2026-10120934",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "la-bola-negra": {
   "world_premiere": "2026-05-21",
@@ -233,11 +290,14 @@
   "title_pl": "Czarna kula",
   "title_original": "La bola negra",
   "year": 2026,
+  "description": "Prowadzona w trzech planach czasowych opowieść — od republikańskiej Hiszpanii lat 30., przez okres wojny domowej w 1937 roku, po współczesną Hiszpanię roku 2017 — splata losy trzech bohaterów w refleksję nad miłością, tożsamością i pamięcią.",
+  "rating": 7.7,
   "pl_cinema": "2027-02-19",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Czarna+kula-2026-10099866",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "maserati-the-brothers": {
   "world_premiere": null,
@@ -245,11 +305,14 @@
   "title_pl": "Maserati: The Brothers",
   "title_original": "Maserati: The Brothers",
   "year": 2026,
+  "description": "Bracia Maserati rzucają wyzwanie największym producentom samochodów, by spełnić marzenie o stworzeniu własnej marki i zapisać się w historii światowych wyścigów.",
+  "rating": null,
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Maserati:+The+Brothers-2026-10063250",
-  "fetched": "2026-12-19",
+  "fetched": "2026-12-22",
   "stale": false,
+  "schema": 2,
   "world_premiere_year": 2026
  },
  "michael": {
@@ -258,11 +321,14 @@
   "title_pl": "Michael",
   "title_original": "Michael",
   "year": 2026,
+  "description": "Filmowa opowieść o życiu i dziedzictwie jednego z najbardziej wpływowych artystów w historii.",
+  "rating": 6.7,
   "pl_cinema": "2026-04-24",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Michael-2026-10008180",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "minotaur": {
   "world_premiere": "2026-05-19",
@@ -270,11 +336,14 @@
   "title_pl": "Minotaur",
   "title_original": "Minotaure",
   "year": 2026,
+  "description": "Dyrektor rosyjskiej firmy przygotowuje się do zwolnienia pracowników. Jednocześnie odkrywa, że ​​żona go zdradza.",
+  "rating": 6.8,
   "pl_cinema": "2027-02-05",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Minotaur-2026-10076774",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "mouse": {
   "world_premiere": "2026-02-13",
@@ -282,11 +351,14 @@
   "title_pl": "Mysz",
   "title_original": "Mouse",
   "year": 2026,
+  "description": "Callie i Minnie to uczennice ostatniej klasy liceum, które mimo wielu różnic są najlepszymi przyjaciółkami. Pewnego dnia jedno niespodziewane wydarzenie sprawia, że Minnie traci grunt pod nogami.",
+  "rating": 7.2,
   "pl_cinema": "2026-04-27",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Mouse-2026-10076537",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "musk": {
   "world_premiere": "2026-09-09",
@@ -294,11 +366,14 @@
   "title_pl": "Musk",
   "title_original": "Musk",
   "year": 2026,
+  "description": "Wnikliwe spojrzenie za kulisy legendy Elona Muska - jednego z najbardziej znanych na świecie \"przedsiębiorców-wynalazców\", który wywiera ogromny wpływ na otaczający nas świat.",
+  "rating": 6.6,
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Musk-2026-10131544",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "naza": {
   "world_premiere": "2026-09-10",
@@ -306,11 +381,14 @@
   "title_pl": "Naza",
   "title_original": "Naza",
   "year": 2026,
+  "description": "Film ukazuje mechanizmy działań zbrojnych izraelskich żołnierzy, będące zaplanowanym, masowym zabijaniem Palestyńczyków w Strefie Gazy.",
+  "rating": 8.0,
   "pl_cinema": "2026-10-23",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Naza-2026-10133039",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "obsession": {
   "world_premiere": "2025-09-06",
@@ -318,11 +396,14 @@
   "title_pl": "Obsesja",
   "title_original": "Obsession",
   "year": 2025,
+  "description": "Chłopak używa magicznej zabawki, by zdobyć serce przyjaciółki, lecz szybko przekonuje się, że spełnione życzenia mogą mieć niebezpieczne konsekwencje.",
+  "rating": 7.5,
   "pl_cinema": "2026-05-15",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Obsesja-2025-10094250",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "once-upon-a-time-in-harlem": {
   "world_premiere": "2026-01-25",
@@ -330,11 +411,14 @@
   "title_pl": "Pewnego razu w Harlemie",
   "title_original": "Once Upon a Time in Harlem",
   "year": 2026,
+  "description": "Historia spotkania legendarnych postaci Harlem Renaissance w domu Duke'a Ellingtona w 1972 roku, które stanowiło hołd dla afroamerykańskiej kultury i sztuki tamtego okresu.",
+  "rating": 6.5,
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Pewnego+razu+w+Harlemie-2026-10108005",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "one-in-a-million": {
   "world_premiere": "2026-01-23",
@@ -342,11 +426,14 @@
   "title_pl": "Jedna na milion",
   "title_original": "One in a Million",
   "year": 2026,
+  "description": "Młoda Syryjka Isra’a i jej rodzina uciekają z bombardowanego Aleppo do Niemiec, by rozpocząć nowe życie. Przez dekadę kamera towarzyszy im w doświadczeniach wojennych,...",
+  "rating": 7.1,
   "pl_cinema": "2026-05-10",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Jedna+na+milion-2026-10111761",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "possible-love": {
   "world_premiere": "2026-09-06",
@@ -354,11 +441,14 @@
   "title_pl": "Możliwa miłość",
   "title_original": "Ganeunghan sarang",
   "year": 2026,
+  "description": "Gdy zwolniony pracownik i jego żona poznają reżyserkę filmową i jej małżonka, muszą zmierzyć się ze swoimi ukrytymi pragnieniami.",
+  "rating": 6.9,
   "pl_cinema": "2026-11-06",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Mo%C5%BCliwa+mi%C5%82o%C5%9B%C4%87-2026-10105497",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "project-hail-mary": {
   "world_premiere": "2026-03-09",
@@ -366,11 +456,14 @@
   "title_pl": "Projekt Hail Mary",
   "title_original": "Project Hail Mary",
   "year": 2026,
+  "description": "Astronauta próbuje uratować Ziemię, będąc sam w przestrzeni kosmicznej.",
+  "rating": 7.8,
   "pl_cinema": "2026-03-20",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Projekt+Hail+Mary-2026-10047841",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "ray-gunn": {
   "world_premiere": "2026-10-10",
@@ -378,11 +471,14 @@
   "title_pl": "Ray Gunn",
   "title_original": "Ray Gunn",
   "year": 2026,
+  "description": "W retrofuturystycznym mieście prywatny detektyw Raymond Gunn zostaje wciągnięty w sprawę, w której pojawiają się kosmici, zagadkowe morderstwo oraz gwiazda znana jako Venus Nova.",
+  "rating": 7.1,
   "pl_cinema": "2026-12-04",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Ray+Gunn-2026-10008914",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "rehearsals-for-a-revolution": {
   "world_premiere": "2026-05-16",
@@ -390,11 +486,14 @@
   "title_pl": "Przygotowania do rewolucji",
   "title_original": "Khateraat e Iran",
   "year": 2026,
+  "description": "Losy pięciorga uczestników irańskiego ruchu oporu ukazują ponad czterdzieści lat historii kraju oraz nieustanną walkę o wolność na tle politycznych represji.",
+  "rating": 7.3,
   "pl_cinema": "2026-12-05",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Przygotowania+do+rewolucji-2026-10120986",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "rose": {
   "world_premiere": "2026-02-15",
@@ -402,11 +501,14 @@
   "title_pl": "Róża",
   "title_original": "Rose",
   "year": 2026,
+  "description": "Na początku XVII wieku, podczas wojny trzydziestoletniej, tajemniczy żołnierz pojawia się w odosobnionej wiosce, podając się za spadkobiercę dawno opuszczonego dworu.",
+  "rating": 7.2,
   "pl_cinema": "2026-10-09",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/R%C3%B3%C5%BCa-2026-10113205",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "sense-and-sensibility": {
   "world_premiere": "2026-09-23",
@@ -414,11 +516,14 @@
   "title_pl": "Rozważna i romantyczna",
   "title_original": "Sense and Sensibility",
   "year": 2026,
+  "description": "Po śmierci pana Dashwooda jego żona i trzy córki tracą majątek i przenoszą się na wieś, gdzie starsze siostry szukają miłości, mierząc się z uczuciowymi rozterkami i społecznymi ograniczeniami.",
+  "rating": 7.1,
   "pl_cinema": "2026-10-16",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Rozwa%C5%BCna+i+romantyczna-2026-10087170",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "star-wars-the-mandalorian-and-grogu": {
   "world_premiere": "2026-05-20",
@@ -426,11 +531,14 @@
   "title_pl": "Gwiezdne wojny: Mandalorian i Grogu",
   "title_original": "Star Wars: The Mandalorian and Grogu",
   "year": 2026,
+  "description": "Imperium upadło, a Nowa Republika, która stara się chronić wszystko, o co walczyła Rebelia, zwraca się o pomoc do legendarnego mandaloriańskiego łowcy nagród, Dina Djarina, i jego młodego ucznia, Grogu.",
+  "rating": 6.3,
   "pl_cinema": "2026-05-22",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Gwiezdne+wojny:+Mandalorian+i+Grogu-2026-10046150",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "steal-this-story-please": {
   "world_premiere": "2026-04-10",
@@ -438,11 +546,14 @@
   "title_pl": "Steal This Story, Please!",
   "title_original": "Steal This Story, Please!",
   "year": 2025,
+  "description": "Dokument przedstawia postać Amy Goodman, niezależnej dziennikarki śledczej.",
+  "rating": 5.5,
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Steal+This+Story%2C+Please-2025-10120512",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "tangles": {
   "world_premiere": "2026-05-14",
@@ -450,11 +561,14 @@
   "title_pl": "Tangles",
   "title_original": "Tangles",
   "year": 2026,
+  "description": "nr 1",
+  "rating": 7.7,
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Tangles-2026-10122092",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "tender-loving-care": {
   "world_premiere": "2026-09-04",
@@ -462,11 +576,14 @@
   "title_pl": "Tender Loving Care",
   "title_original": "Tender Loving Care",
   "year": 2026,
+  "description": "Amy próbuje poradzić sobie z codziennym życiem, gdy u jej ojca pojawiają się pierwsze oznaki demencji.",
+  "rating": 7.2,
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Tender+Loving+Care-2026-10123835",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "the-debut": {
   "world_premiere": "2026-09-05",
@@ -474,11 +591,14 @@
   "title_pl": "Debiut",
   "title_original": "The Debut",
   "year": 2026,
+  "description": "Zdominowana przez męża pani domu postanawia zawalczyć o swoje marzenia ubiegając się o rolę w musicalu.",
+  "rating": 7.1,
   "pl_cinema": "2026-12-25",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Debiut-2026-10127603",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "the-drama": {
   "world_premiere": "2026-04-01",
@@ -486,11 +606,14 @@
   "title_pl": "Drama",
   "title_original": "The Drama",
   "year": 2026,
+  "description": "Pozornie idealna para przechodzi kryzys, gdy na kilka dni przed ślubem na jaw wychodzą skrywane tajemnice.",
+  "rating": 7.0,
   "pl_cinema": "2026-04-10",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Drama-2026-10063474",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "the-further-mis-adventures-of-cliff-booth": {
   "world_premiere": "2026-11-25",
@@ -498,11 +621,14 @@
   "title_pl": "Dalsze perypetie Cliffa Bootha",
   "title_original": "The Further Mis-Adventures of Cliff Booth",
   "year": 2026,
+  "description": "Opowieść o dalszych losach Cliffa Bootha, który po skończeniu swojej kariery kaskadera decyduje się zostać fixerem w Hollywood.",
+  "rating": 7.1,
   "pl_cinema": "2026-11-25",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Dalsze+perypetie+Cliffa+Bootha-2026-10081911",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "the-invite": {
   "world_premiere": "2026-01-24",
@@ -510,11 +636,14 @@
   "title_pl": "Zaproszenie",
   "title_original": "The Invite.",
   "year": 2026,
+  "description": "Znudzone sobą małżeństwo zaprasza na kolację parę wyzwolonych sąsiadów.",
+  "rating": 7.3,
   "pl_cinema": "2026-07-03",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Zaproszenie-2026-10109168",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "the-mosquito-bowl": {
   "world_premiere": "2026-10-22",
@@ -522,11 +651,14 @@
   "title_pl": "The Mosquito Bowl",
   "title_original": "The Mosquito Bowl",
   "year": 2026,
+  "description": "Po ataku na Pearl Harbor czterech gwiazdorów futbolu uniwersyteckiego wstępuje do piechoty morskiej i poznaje siłę braterstwa oraz cenę, jaką płaci się za wojnę.",
+  "rating": 6.2,
   "pl_cinema": "2026-11-25",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/The+Mosquito+Bowl-2026-10092959",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "the-odyssey": {
   "world_premiere": "2026-07-06",
@@ -534,11 +666,14 @@
   "title_pl": "Odyseja",
   "title_original": "The Odyssey",
   "year": 2026,
+  "description": "Historia Odyseusza i jego niebezpiecznej podróży do domu po wojnie trojańskiej.",
+  "rating": 7.6,
   "pl_cinema": "2026-07-17",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Odyseja-2026-10068387",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "the-only-living-pickpocket-in-new-york": {
   "world_premiere": "2026-01-27",
@@ -546,11 +681,14 @@
   "title_pl": "Jedyny kieszonkowiec w Nowym Jorku",
   "title_original": "The Only Living Pickpocket in New York",
   "year": 2026,
+  "description": "Starzejący się kieszonkowiec kradnie torbę podróżną z samochodu. Zostaje namierzony przez właściciela, który grozi jego niepełnosprawnej żonie, domagając się zwrotu swojej własności.",
+  "rating": 6.2,
   "pl_cinema": null,
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/The+Only+Living+Pickpocket+in+New+York-2026-10111054",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "toy-story-5": {
   "world_premiere": "2026-05-28",
@@ -558,11 +696,14 @@
   "title_pl": "Toy Story 5",
   "title_original": "Toy Story 5",
   "year": 2026,
+  "description": "Kowboj Chudy wraz z przyjaciółmi mierzy się z nową technologią popularną wśród dzieci.",
+  "rating": 7.4,
   "pl_cinema": "2026-06-17",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Toy+Story+5-2026-10051461",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "werwulf": {
   "world_premiere": "2026-12-25",
@@ -570,11 +711,14 @@
   "title_pl": "Werwulf",
   "title_original": "Werwulf",
   "year": 2026,
+  "description": "W XIII-wiecznej Anglii tajemnicza istota przemierza spowite mgłą tereny, a lokalne legendy zaczynają przerażająco urzeczywistniać się na oczach mieszkańców.",
+  "rating": null,
   "pl_cinema": "2027-01-08",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Werwulf-2026-10074424",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "whalefall": {
   "world_premiere": "2026-10-14",
@@ -582,11 +726,14 @@
   "title_pl": "Upadek wieloryba",
   "title_original": "Whalefall",
   "year": 2026,
+  "description": "Podczas poszukiwań ojca, nurek zostaje połknięty przez ogromnego kaszalota. Zapas tlenu wystarczy mu tylko na godzinę.",
+  "rating": 5.6,
   "pl_cinema": "2026-10-16",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Whalefall-2026-10077417",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "wicker": {
   "world_premiere": "2026-01-24",
@@ -594,11 +741,14 @@
   "title_pl": "Wiklinowy mąż",
   "title_original": "Wicker",
   "year": 2026,
+  "description": "Wykluczona przez społeczność rybaczka zleca miejscowemu koszykarzowi wyplecenie dla niej męża. Gdy jednak wiklinowy człowiek okazuje się kimś niezwykłym, jego pojawienie się wywołuje zazdrość i chaos, które zagrażają spokojowi całej wioski.",
+  "rating": 6.8,
   "pl_cinema": "2026-12-11",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Wicker-2026-10108008",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "wild-horse-nine": {
   "world_premiere": "2026-09-03",
@@ -606,11 +756,14 @@
   "title_pl": "Dziki Koń Dziewięć",
   "title_original": "Wild Horse Nine",
   "year": 2026,
+  "description": "Rok 1973, Chile. Zaufanie dwóch agentów CIA - Chrisa i Lee zostaje wystawione na próbę podczas misji z Santiago na Wyspę Wielkanocną.",
+  "rating": 8.0,
   "pl_cinema": "2026-11-13",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Dziki+Ko%C5%84+Dziewi%C4%99%C4%87-2026-10075493",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "wildwood": {
   "world_premiere": "2026-10-11",
@@ -618,11 +771,14 @@
   "title_pl": "Kroniki lasu. Wildwood",
   "title_original": "Wildwood",
   "year": 2026,
+  "description": "Nastoletnia Prue wyrusza do magicznego lasu, by odnaleźć porwanego brata i odkryć świat, o którego istnieniu nie miała pojęcia.",
+  "rating": 7.9,
   "pl_cinema": "2027-01-01",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Kroniki+lasu.+Wildwood-2026-10062007",
-  "fetched": "2026-12-19",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "wuthering-heights": {
   "world_premiere": "2026-02-11",
@@ -630,11 +786,14 @@
   "title_pl": "Wichrowe wzgórza",
   "title_original": "Wuthering Heights",
   "year": 2026,
+  "description": "Historia miłosna osadzona na tle wrzosowisk Yorkshire, ukazująca intensywny i destrukcyjny związek między Heathcliffem a Catherine Earnshaw.",
+  "rating": 5.9,
   "pl_cinema": "2026-02-13",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Wichrowe+wzg%C3%B3rza-2026-10073357",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  },
  "you-can-see-everything": {
   "world_premiere": "2026-09-06",
@@ -642,10 +801,13 @@
   "title_pl": "Zobaczysz wszystko",
   "title_original": "You Can See Everything",
   "year": 2026,
+  "description": "Elizabeth Holmes, skazana za oszustwa twórczyni firmy Theranos, na 34 dni przed więzieniem zaprasza ekipę filmową, by dokumentowała jej życie.",
+  "rating": 8.1,
   "pl_cinema": "2026-11-06",
   "dates_conflict": false,
   "url": "https://www.filmweb.pl/film/Zobaczysz+wszystko-2026-10133825",
-  "fetched": "2026-12-16",
-  "stale": false
+  "fetched": "2026-12-22",
+  "stale": false,
+  "schema": 2
  }
 }
